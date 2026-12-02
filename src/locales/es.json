@@ -103,7 +103,7 @@
         "lockin": {
           "value": "Sin ataduras",
           "label": "Tu información siempre es tuya",
-          "desc": "Tus llaves, tu casa. Creces sin reconstruir todo"
+          "desc": "Tus llaves, tu casa: sistemas que trabajan solos mientras creces"
         }
       },
       "cta": {
@@ -118,7 +118,7 @@
       "description": "Creamos herramientas a tu medida, las mantenemos seguras y en línea, y las preparamos para crecer. Trabajan solas para que tu equipo venda. Todo explicado en palabras sencillas.",
       "hero": {
         "subtitle": "Creamos · Cuidamos · Escalamos",
-        "title": "Creamos tus sistemas a tu medida,<br />los cuidamos y los hacemos crecer",
+        "title": "Tus sistemas a tu medida,<br />cuidados y listos para crecer",
         "description": "No vendemos artilugios ni promesas vacías. Construimos las herramientas donde trabaja tu negocio, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Te lo explicamos en palabras sencillas: siempre sabrás qué tienes, cómo se usa y qué sigue."
       },
       "process": {
@@ -160,7 +160,7 @@
           },
           {
             "question": "¿Y si no sé nada de tecnología?",
-            "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y te la explicamos en palabras sencillas. Cuéntanos qué quieres lograr y lo construimos contigo."
+            "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y la dejamos trabajando sola para ti. Te la explicamos en palabras sencillas. Cuéntanos qué quieres lograr y lo construimos contigo."
           },
           {
             "question": "¿Quién hace el trabajo real?",
@@ -180,7 +180,7 @@
           },
           {
             "question": "¿Cuidan mis sistemas después de construir?",
-            "answer": "Sí. Nos quedamos contigo el tiempo que quieras: cuidamos, mantenemos y escalamos lo que construimos, al ritmo de tu negocio."
+            "answer": "Sí. Nos quedamos contigo el tiempo que quieras: cuidamos, mantenemos y escalamos lo que construimos, y todo sigue trabajando solo al ritmo de tu negocio."
           }
         ]
       },
@@ -196,19 +196,19 @@
       "description1": "Crow Systems nació para construir bien desde el inicio. Vimos negocios buenos pagar de más por software que no se ajusta a cómo trabajan. Uno de nosotros crea y cuida tus sistemas: conexiones, seguridad y respaldos. El otro construye las herramientas y los registros sobre los que corre tu negocio. Juntos, eso es todo lo que un negocio en crecimiento necesita: sin gerentes de cuenta, sin traspasos, solo las dos personas que hacen el trabajo.",
       "description2": "Trabajamos directo con dueños de negocio que quieren experiencia real, sin el costo ni las vueltas de una gran firma. Cuando llamas, hablas con un dueño, alguien que crea y cuida tus sistemas como si fueran suyos.",
       "meetTheTeam": "Conoce al equipo",
-      "meetTheTeamIntro": "Crow Systems son solo dos personas: los dueños.<br>Conócelos y sabrás exactamente quién crea y cuida tu negocio.",
+      "meetTheTeamIntro": "Crow Systems son solo dos personas: los dueños.<br>Conócelos y sabrás exactamente quién está detrás de la tecnología que trabaja por ti.",
       "founders": [
         {
           "name": "Carlos Cardona",
           "title": "Socio Gerente · Conectividad y Seguridad",
-          "role": "Crea y cuida tus sistemas: conexiones, seguridad y respaldos, para que vendas todos los días.",
+          "role": "Crea y cuida tus sistemas: conexiones, seguridad y respaldos que trabajan solos, para que vendas todos los días.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "Socio Gerente · Software a la medida",
-          "role": "Construye las herramientas y los registros sobre los que corre tu negocio, a la medida de cómo trabajas de verdad.",
+          "role": "Construye las herramientas y los registros sobre los que corre tu negocio, a tu medida, y que trabajan solos para que vendas.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -230,20 +230,20 @@
       "expertise": "Creamos, cuidamos y escalamos",
       "networking": {
         "title": "Conectividad y Seguridad",
-        "description": "Creamos conexiones, seguridad y almacenamiento confiables para que vendas todos los días.",
+        "description": "Creamos conexiones, seguridad y almacenamiento confiables: trabajan solos para que vendas todos los días.",
         "items": [
           "Siempre te pueden localizar: clientes, equipo, proveedores",
           "Conversaciones de tu equipo que se quedan entre tu equipo",
           "Cámaras y control de acceso que de verdad cumplen su trabajo",
           "Un sistema listo para crecer cuando agregues sucursales o personal",
           "Sistemas cuidados que te acompañan todos los días",
-          "Tecnología confiable que trabaja en silencio",
+          "Tecnología que trabaja sola, en silencio",
           "Tus registros protegidos y siempre disponibles"
         ]
       },
       "software": {
         "title": "Las Herramientas Donde Trabajas",
-        "description": "Los registros, los tableros y las herramientas que usan tus clientes, construidos a la medida de cómo trabajas de verdad.",
+        "description": "Los registros, los tableros y las herramientas que usan tus clientes, a tu medida, y que trabajan solos para que vendas.",
         "items": [
           "Las tareas repetitivas que ahora se hacen solas",
           "Herramientas construidas alrededor de tus procesos reales",
@@ -295,8 +295,8 @@
       "monFri": "Lun - Vie: 08:00 - 18:00 PDT",
       "sat": "Sáb: 10:00 - 14:00 PDT (Solo bajo demanda)",
       "regionsText": "México, Estados Unidos y Canadá",
-      "consultingHeading": "¿Prefieres empezar con un proyecto completo?",
-      "consultingLink": "Empieza a construir con nosotros →"
+      "consultingHeading": "¿Prefieres que tus sistemas trabajen por ti?",
+      "consultingLink": "Cuéntanos qué quieres lograr →"
     },
     "consulting": {
       "title": "Empieza tu proyecto - CROW SYSTEMS",
@@ -385,11 +385,11 @@
         },
         {
           "title": "La conversación de 15 minutos",
-          "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, en 15 minutos. Sin ofertas, sin tecnicismos."
+          "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, y te mostramos qué puede trabajar solo. En 15 minutos, sin ofertas ni tecnicismos."
         },
         {
           "title": "Recibes el Plan",
-          "desc": "Un Plan de una página con opciones de tarifa fija, en menos de 2 días. Tú decides qué sigue."
+          "desc": "Un Plan de una página con opciones de tarifa fija, en menos de 2 días. Tú decides qué sigue y tus sistemas empiezan a trabajar por ti."
         }
       ],
       "officeHours": "Horario de Atención",
@@ -402,7 +402,7 @@
       "securityDesc": "Todo lo que envías va cifrado y bajo llave, audios incluidos. Tus ideas son tuyas. Firmamos un NDA de una página antes de empezar si lo prefieres.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "Socio Gerente, Crow Systems",
-      "quote": "Creamos este proceso porque la mejor solución nace de una buena conversación. En 15 minutos entendemos cómo trabajas y qué quieres lograr.",
+      "quote": "Creamos este proceso porque la mejor solución nace de una buena conversación. En 15 minutos entendemos cómo trabajas y qué quieres lograr, y diseñamos los sistemas que trabajarán por ti.",
       "consultSuccess": "¡Gracias! Tu solicitud ha sido enviada. Nos comunicaremos dentro de 1 hora hábil.",
       "audioNoBlob": "Por favor, graba audio primero."
     },
@@ -590,7 +590,7 @@
         "service1Title": "Herramientas que trabajan juntas",
         "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces. Sin tiempo perdido",
         "service2Title": "Siempre Abierto",
-        "service2Desc": "Un sistema confiable con respaldos y monitoreo, para que vendas todos los días cuando los clientes te buscan",
+        "service2Desc": "Un sistema confiable, con respaldos y monitoreo, para que vendas todos los días",
         "service3Title": "Herramientas a Tu Medida",
         "service3Desc": "Software construido alrededor de tus procesos, no un paquete genérico",
         "service4Title": "Decisiones Inteligentes",
@@ -600,7 +600,7 @@
         "service6Title": "Ponlo en Piloto Automático",
         "service6Desc": "Las tareas repetitivas corren solas mientras tu equipo piensa",
         "footerHeadline": "Creamos, cuidamos y escalamos.<br>Construimos sistemas que aguantan.",
-        "footerSubheadline": "Empieza con una conversación gratis. Te mostramos qué podemos construir contigo.",
+        "footerSubheadline": "Empieza con una conversación gratis. Te mostramos qué puede trabajar solo en tu negocio.",
         "qrLabel": "ESCANÉAME"
       }
     },
@@ -653,7 +653,7 @@
         "Claridad sobre qué herramientas conservar, actualizar o eliminar",
         "Reportes confiables a partir de datos consolidados"
       ],
-      "idealFor": "Negocios que quieren que sus herramientas trabajen juntas: un solo registro, datos que fluyen solos y reportes que salen sin unir hojas de cálculo.",
+      "idealFor": "Negocios que quieren que sus herramientas trabajen juntas: un solo registro, datos conectados y reportes que salen sin unir hojas de cálculo.",
       "technologies": [
         {
           "label": "Sistemas que se comunican entre sí",
@@ -676,19 +676,19 @@
           "term": "Reportes y Analítica de Datos"
         }
       ],
-      "cta": "Quiero que mi equipo trabaje mejor"
+      "cta": "Quiero vender más y capturar menos"
     },
     "itInfrastructure": {
-      "title": "Cuidamos tus sistemas todos los días",
+      "title": "Tus sistemas cuidados, todos los días",
       "shortTitle": "Sistemas en línea",
-      "description": "Cuidamos tus sistemas para que vendas todos los días.",
-      "fullDescription": "Creamos y cuidamos la base de tu negocio: servidores, redes, almacenamiento y seguridad. Con monitoreo, respaldos automáticos y recuperación rápida, tus sistemas están en línea y tus datos protegidos. Lo cuidamos nosotros para que tú vendas tranquilo.",
+      "description": "Sistemas cuidados para que vendas todos los días.",
+      "fullDescription": "La base de tu negocio — servidores, redes, almacenamiento y seguridad — trabajando sola, con nosotros vigilando: monitoreo, respaldos automáticos y recuperación rápida. Tus sistemas están en línea, tus datos protegidos y tú vendes tranquilo.",
       "features": [
         "Tu negocio en línea cuando importa, con alta disponibilidad",
         "Datos cifrados, almacenamiento seguro y acceso controlado",
         "Capacidad que crece con tu negocio sin reconstruir todo",
         "Monitoreo constante con respuesta en menos de una hora",
-        "Cuidado constante que mantiene todo funcionando"
+        "Vigilancia constante: todo funciona sin que lo toques"
       ],
       "idealFor": "Negocios que venden todos los días, manejan datos sensibles o están creciendo y quieren capacidad confiable.",
       "technologies": [
@@ -715,11 +715,11 @@
       "title": "Software a tu medida",
       "shortTitle": "Software a tu medida",
       "description": "Herramientas a la medida de tu negocio, no al revés.",
-      "fullDescription": "El software genérico rara vez se ajusta a cómo funciona tu negocio. Creamos aplicaciones web y herramientas internas a la medida de tus procesos: portales para clientes, tableros, sistemas internos e integraciones. Usamos tecnología moderna y comprobada para que el resultado sea confiable, seguro y fácil de usar para tu equipo y tus clientes.",
+      "fullDescription": "El software genérico rara vez se ajusta a cómo funciona tu negocio. Creamos aplicaciones web y herramientas internas a la medida de tus procesos: portales para clientes, tableros, sistemas internos e integraciones. Usamos tecnología moderna y comprobada para que el resultado sea confiable y seguro: trabajan solas para que tu equipo venda.",
       "features": [
         "Software construido alrededor de tus procesos reales, no al revés",
         "Portales e interfaces sencillos para tus clientes",
-        "El trabajo manual se automatiza dentro del sistema",
+        "Sin trabajo manual dentro del sistema",
         "Sistemas estables, probados antes de cada actualización",
         "Arquitectura diseñada para crecer con tu uso"
       ],
@@ -742,12 +742,12 @@
           "term": "Python"
         }
       ],
-      "cta": "Quiero una herramienta que funcione para mí"
+      "cta": "Quiero herramientas que trabajen por mí"
     },
     "technicalStrategy": {
       "title": "Decisiones claras para crecer",
       "shortTitle": "Decisiones claras",
-      "description": "Decide tu tecnología con números claros y un plan.",
+      "description": "Decide tu tecnología con números que salen solos y un plan claro.",
       "fullDescription": "Cada decisión de tecnología abre o cierra caminos a futuro. Te ayudamos a comparar construir vs. comprar, a saber cuánto cuesta de verdad cada opción y a elegir herramientas que dejan espacio para crecer. El resultado es un plan práctico: qué crear, qué conservar y dónde invertir. Recomendaciones directas basadas en experiencia real construyendo sistemas.",
       "features": [
         "Sabes dónde invertir y dónde el gasto no lleva a nada",
@@ -784,11 +784,11 @@
     "digitalTransformation": {
       "title": "Modernizar lo que importa",
       "shortTitle": "Modernización",
-      "description": "Moderniza lo que importa y toma decisiones con números reales.",
-      "fullDescription": "Modernizar no tiene que significar reemplazar todo de golpe. Modernizamos los sistemas que más importan y consolidamos tus datos en una sola fuente confiable, para que tus informes reflejen la realidad y las decisiones se tomen en horas, no en semanas. Trabajamos por fases, sin detener tu operación.",
+      "description": "Moderniza lo que importa y decide con números que salen solos.",
+      "fullDescription": "Modernizar no tiene que significar reemplazar todo de golpe. Modernizamos los sistemas que más importan y consolidamos tus datos en una sola fuente confiable, para que tus informes salgan solos y las decisiones se tomen en horas, no en semanas. Trabajamos por fases, sin detener tu operación.",
       "features": [
         "Decisiones respaldadas por datos consolidados y precisos",
-        "Informes en los que todos pueden confiar y entender",
+        "Informes que salen solos y todos entienden",
         "Tus fuentes de datos conectadas en un solo lugar, sin buscar entre herramientas",
         "La información correcta llega a las personas correctas a tiempo",
         "Menos tiempo juntando datos, más tiempo actuando sobre ellos"
@@ -817,8 +817,8 @@
     "automationConsulting": {
       "title": "El trabajo repetitivo en piloto automático",
       "shortTitle": "Automatización",
-      "description": "Creamos flujos automáticos para el trabajo repetitivo, para que tu equipo piense, no copie.",
-      "fullDescription": "Creamos flujos automáticos para el trabajo repetitivo: captura de datos, archivos, informes y movimientos entre herramientas. Identificamos qué vale la pena automatizar y lo construimos con herramientas comprobadas. Tu equipo deja la rutina y se enfoca en los clientes y las decisiones que de verdad mueven el negocio.",
+      "description": "El trabajo repetitivo corre solo, para que tu equipo piense, no copie.",
+      "fullDescription": "El trabajo repetitivo — captura de datos, archivos, informes y movimientos entre herramientas — se hace solo. Identificamos qué vale la pena automatizar y lo dejamos corriendo con herramientas comprobadas. Tu equipo deja la rutina y se enfoca en los clientes y las decisiones que de verdad mueven el negocio.",
       "features": [
         "Horas que vuelven a tu semana",
         "Procesos críticos que salen bien a la primera",

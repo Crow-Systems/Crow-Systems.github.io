@@ -103,7 +103,7 @@
         "lockin": {
           "value": "No lock-in",
           "label": "Your information is always yours",
-          "desc": "Your keys, your house. Grow without rebuilding everything"
+          "desc": "Your keys, your house: systems that run on their own while you grow"
         }
       },
       "cta": {
@@ -118,7 +118,7 @@
       "description": "We create tools built for you, keep them secure and online, and ready them to grow. They run on their own so your team can sell. All explained in plain words.",
       "hero": {
         "subtitle": "Create · Care · Scale",
-        "title": "We create your systems for you,<br />we care for them, and we grow them",
+        "title": "Your systems, built for you,<br />cared for and ready to grow",
         "description": "We don't sell gadgets or make promises we can't keep. We build the tools your business runs on, keep them secure and online, and ready them to grow with you. Plain words: you always know what you have, how it's used, and what's next."
       },
       "process": {
@@ -160,7 +160,7 @@
           },
           {
             "question": "What if I don't know anything about technology?",
-            "answer": "Perfect. That's our job. We create the technical side and explain it in plain words. Tell us what you want to achieve and we build it with you."
+            "answer": "Perfect. That's our job. We create the technical side and leave it working on its own for you. We explain it in plain words. Tell us what you want to achieve and we build it with you."
           },
           {
             "question": "Who actually does the work?",
@@ -180,13 +180,13 @@
           },
           {
             "question": "Do you care for my systems after building?",
-            "answer": "Yes. We stay on as long as you want us: we care for, maintain, and scale what we build, at your business's pace."
+            "answer": "Yes. We stay on as long as you want us: we care for, maintain, and scale what we build, and everything keeps running on its own, at your business's pace."
           }
         ]
       },
       "carlosRabago": "Carlos Rabago",
       "carlosRabagoTitle": "Managing Partner, Crow Systems",
-      "carlosRabagoQuote": "The best fix is often the simple one. Listening, understanding, and building something that holds up beats clever every time."
+      "carlosRabagoQuote": "The best solution is usually the simplest. Listen, understand, and build something that holds up beats clever every time."
     },
     "about": {
       "title": "About - CROW SYSTEMS",
@@ -196,19 +196,19 @@
       "description1": "Crow Systems was born to build things right from the start. We watched good businesses overpay for software that doesn't fit how they work. One of us creates and cares for your systems: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: no account managers, no handoffs, just the two people who do the work.",
       "description2": "We work directly with business owners who want real expertise without the big-firm price tag and handoffs. When you call, you get an owner on the line, someone who creates and cares for your systems like their own.",
       "meetTheTeam": "Meet the team",
-      "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who creates and cares for your business.",
+      "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who's behind the technology that works for you.",
       "founders": [
         {
           "name": "Carlos Cardona",
           "title": "Managing Partner · Connectivity & Security",
-          "role": "Creates and cares for your systems: connections, security, and backups, so you sell every day.",
+          "role": "Creates and cares for your systems: connections, security, and backups that run on their own, so you sell every day.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "Managing Partner · Custom Software",
-          "role": "Builds the tools and records your business runs on, tailored to how you actually work. Created, cared for, and ready to grow.",
+          "role": "Builds the tools and records your business runs on, tailored to how you actually work — and they run on their own so you can sell.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -230,20 +230,20 @@
       "expertise": "We create, care for, and scale",
       "networking": {
         "title": "Connectivity & Security",
-        "description": "We create reliable connections, security, and storage so you sell every day.",
+        "description": "We create reliable connections, security, and storage that work on their own so you sell every day.",
         "items": [
           "You're always reachable: customers, staff, suppliers",
           "Team conversations that stay between your team",
           "Cameras and access control that actually do their job",
           "Setup that grows as you add locations or people",
           "Systems cared for, with you every day",
-          "Quiet, reliable technology you never think about",
+          "Technology that works on its own, quietly",
           "Your records protected and always available"
         ]
       },
       "software": {
         "title": "The Tools You Work In",
-        "description": "The records, dashboards, and customer-facing tools your business runs on, built to fit how you actually work.",
+        "description": "The records, dashboards, and customer-facing tools your business runs on, built for you, running on their own so you can sell.",
         "items": [
           "Repetitive chores that now handle themselves",
           "Tools built around your real processes",
@@ -295,8 +295,8 @@
       "monFri": "Mon - Fri: 08:00 - 18:00 PDT",
       "sat": "Sat: 10:00 - 14:00 PDT (On-call only)",
       "regionsText": "México, United States & Canada",
-      "consultingHeading": "Want to start with a full project instead?",
-      "consultingLink": "Start building with us →"
+      "consultingHeading": "Want systems that work for you instead?",
+      "consultingLink": "Tell us what you want to achieve →"
     },
     "consulting": {
       "title": "Start your project - CROW SYSTEMS",
@@ -387,11 +387,11 @@
         },
         {
           "title": "The 15-minute conversation",
-          "desc": "Together we walk through how you work and what you want to achieve, in 15 minutes. No pitch, no jargon."
+          "desc": "Together we walk through how you work and what you want to achieve, and we show you what can run on its own. In 15 minutes, no pitch, no jargon."
         },
         {
           "title": "You get the Plan",
-          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next."
+          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next, and your systems start working for you."
         }
       ],
       "officeHours": "Office Hours",
@@ -404,7 +404,7 @@
       "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas stay yours. We'll sign a one-page NDA before starting if you'd like.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "Managing Partner, Crow Systems",
-      "quote": "We built this process because the best solution is born from a good conversation. In 15 minutes we understand how you work and what you want to achieve."
+      "quote": "We built this process because the best solution is born from a good conversation. In 15 minutes we understand how you work and what you want to achieve, and we design the systems that will work for you."
     },
     "privacy": {
       "title": "Privacy Policy - CROW SYSTEMS",
@@ -590,7 +590,7 @@
         "service1Title": "Tools That Work Together",
         "service1Desc": "Your systems share data, so nothing is typed twice. No more lost time",
         "service2Title": "Always Open",
-        "service2Desc": "Reliable setup with backups and monitoring, so you sell every day when customers show up",
+        "service2Desc": "A reliable setup with backups and monitoring, so you sell every day",
         "service3Title": "Tools Built to Fit You",
         "service3Desc": "Software built around your processes, not a generic package",
         "service4Title": "Smart Tech Choices",
@@ -600,7 +600,7 @@
         "service6Title": "Put It on Autopilot",
         "service6Desc": "The repetitive chores run themselves while your team does the thinking",
         "footerHeadline": "We create, care for, and scale.<br>We build systems that hold up.",
-        "footerSubheadline": "Start with a free conversation. We'll show you what we can build with you.",
+        "footerSubheadline": "Start with a free conversation. We'll show you what can run on its own in your business.",
         "qrLabel": "SCAN ME"
       }
     },
@@ -653,7 +653,7 @@
         "A clear view of which tools to keep, upgrade, or remove",
         "Reliable reporting from consolidated data"
       ],
-      "idealFor": "Businesses that want their tools working together: one record, data flowing on its own, and reports without stitching spreadsheets.",
+      "idealFor": "Businesses that want their tools working together: one record, connected data, and reports without stitching spreadsheets.",
       "technologies": [
         {
           "label": "Systems that talk to each other",
@@ -676,19 +676,19 @@
           "term": "Data Reporting & Analytics"
         }
       ],
-      "cta": "I want my team to work better"
+      "cta": "I want to sell more and type less"
     },
     "itInfrastructure": {
-      "title": "We care for your systems every day",
+      "title": "Your systems cared for, every day",
       "shortTitle": "Systems Always Online",
-      "description": "We care for your systems so you sell every day.",
-      "fullDescription": "We create and care for your business foundation: servers, networks, storage, and security. With monitoring, automated backups, and fast recovery, your systems stay online and your data stays protected. We care for it so you can sell with peace of mind.",
+      "description": "Cared-for systems so you sell every day.",
+      "fullDescription": "Your business foundation — servers, networks, storage, and security — running on its own, with us watching: monitoring, automatic backups, and fast recovery. Your systems stay online, your data stays protected, and you sell with peace of mind.",
       "features": [
         "Your business online when it matters, with high availability",
         "Encrypted data, secure storage, and controlled access",
         "Capacity that grows with your business, without rebuilding",
         "Monitoring with response in under an hour",
-        "Constant care that keeps everything running"
+        "Constant watch: everything runs without you touching it"
       ],
       "idealFor": "Businesses that sell every day, handle sensitive data, or are growing and want reliable capacity.",
       "technologies": [
@@ -715,11 +715,11 @@
       "title": "Software That Fits You",
       "shortTitle": "Custom Software",
       "description": "Tools that fit your business, not the other way around.",
-      "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We create custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology, so the result is dependable, secure, and easy for both your team and your customers to use.",
+      "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We create custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology so the result is dependable and secure: they run on their own so your team can sell.",
       "features": [
         "Software built around your real processes, not the other way around",
         "Customer portals and interfaces that are simple to use",
-        "Manual work automated within the system",
+        "No manual work inside the system",
         "Stable systems, tested before every release",
         "Architecture designed to grow with your usage"
       ],
@@ -742,12 +742,12 @@
           "term": "Python"
         }
       ],
-      "cta": "I want a tool that works for me"
+      "cta": "I want tools that work for me"
     },
     "technicalStrategy": {
       "title": "Clear Decisions to Grow",
       "shortTitle": "Clear Tech Decisions",
-      "description": "Decide your technology with clear numbers and a plan.",
+      "description": "Decide your technology with numbers that come out on their own and a clear plan.",
       "fullDescription": "Every technology decision opens or closes future paths. We help you weigh build vs. buy, know what each option really costs over time, and choose tools that leave room to grow. The result is a practical roadmap: what to create, what to keep, and where to invest next. Straight recommendations based on real experience building systems.",
       "features": [
         "You know where to invest and where spending leads nowhere",
@@ -784,11 +784,11 @@
     "digitalTransformation": {
       "title": "Modernizing What Matters",
       "shortTitle": "Modernization",
-      "description": "Modernize what matters and make decisions based on real numbers.",
-      "fullDescription": "Modernizing doesn't have to mean replacing everything at once. We modernize the systems that matter most and consolidate your data into a single reliable source, so your reports reflect reality and decisions happen in hours instead of weeks. We work in phases and keep your operations running throughout.",
+      "description": "Modernize what matters and decide with numbers that come out on their own.",
+      "fullDescription": "Modernizing doesn't have to mean replacing everything at once. We modernize the systems that matter most and consolidate your data into a single reliable source, so your reports come out on their own and decisions happen in hours instead of weeks. We work in phases and keep your operations running throughout.",
       "features": [
         "Decisions backed by consolidated, accurate data",
-        "Reports that everyone can trust and understand",
+        "Reports that come out on their own and everyone understands",
         "Data sources connected in one place, no more hunting across tools",
         "The right information reaches the right people on time",
         "Less time gathering data, more time acting on it"
@@ -817,8 +817,8 @@
     "automationConsulting": {
       "title": "Repetitive Work on Autopilot",
       "shortTitle": "Automation",
-      "description": "We create automatic flows for repetitive work, so your team thinks, not copies.",
-      "fullDescription": "We create automatic flows for repetitive work: data entry, files, reports, and moves between tools. We find what's worth automating and build it with proven tooling. Your team leaves routine behind and focuses on customers and decisions.",
+      "description": "Repetitive work runs itself, so your team thinks, not copies.",
+      "fullDescription": "Repetitive work — data entry, files, reports, and moves between tools — handles itself. We find what's worth automating and leave it running on proven tooling. Your team leaves routine behind and focuses on customers and decisions.",
       "features": [
         "Hours returned to your week",
         "Critical processes that come out right the first time",
