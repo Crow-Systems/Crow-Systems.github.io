@@ -22,7 +22,7 @@
   "common": {
     "changeLanguage": "Cambiar idioma",
     "selectLanguage": "Seleccionar idioma",
-    "whatsappMessage": "Hola, quiero que mi negocio trabaje mejor y sin sustos: más clientes, menos errores y dormir tranquilo. ¿Me pueden ayudar?",
+    "whatsappMessage": "Hola, quiero que mi negocio trabaje mejor: más clientes, sistemas a mi medida y un equipo enfocado en vender. ¿Me pueden ayudar?",
     "whatsappLabel": "Escríbenos por WhatsApp",
     "whatsappSend": "Enviar por WhatsApp",
     "whatsappPlaceholder": "Escribe tu mensaje…",
@@ -30,27 +30,27 @@
     "whatsappSuggestions": [
       {
         "label": "🙌 Nada de doble trabajo",
-        "message": "Hola, quiero nada de doble trabajo: mis sistemas no se hablan entre sí y mi equipo captura lo mismo dos veces. Quiero que los datos fluyan solos y que mi gente se dedique a atender clientes."
+        "message": "Hola, quiero que mis sistemas trabajen juntos: que los datos fluyan solos y mi gente se dedique a atender clientes."
       },
       {
-        "label": "😴 Dormir tranquilo",
-        "message": "Hola, quiero dormir tranquilo sin preocuparme de que mi negocio se quede sin servicio un día. Necesito que todo siga funcionando sin sustos."
+        "label": "🌙 Vender todos los días",
+        "message": "Hola, quiero sistemas cuidados que me acompañen todos los días: conexiones, seguridad y respaldos para vender tranquilo."
       },
       {
         "label": "🛠️ A nuestra manera",
-        "message": "Hola, quiero trabajar a nuestra manera: la herramienta que uso ahora me obliga a hacerlo a su forma y me estorba. Necesito algo que se adapte a cómo trabajamos."
+        "message": "Hola, quiero una herramienta a nuestra manera: algo construido alrededor de cómo trabajamos, no un paquete genérico."
       },
       {
-        "label": "🧭 Decidir sin adivinar",
-        "message": "Hola, quiero decidir sin adivinar: estoy a punto de tomar decisiones de tecnología y no quiero gastar de más ni quedarme atrapado. Necesito saber exactamente dónde conviene invertir."
+        "label": "🧭 Decidir con claridad",
+        "message": "Hola, quiero decidir con claridad: estoy por invertir en tecnología y quiero saber exactamente dónde conviene, con un plan claro."
       },
       {
-        "label": "🚀 Modernizar sin detener nada",
-        "message": "Hola, quiero modernizar sin detener nada: mis sistemas se sienten viejos y lentos, pero no quiero parar mi negocio para cambiarlos. Quiero avanzar por etapas sin frenar la operación."
+        "label": "🚀 Modernizar por etapas",
+        "message": "Hola, quiero modernizar por etapas: actualizar mis sistemas y unificar mis datos sin detener mi negocio."
       },
       {
-        "label": "⏳ Recuperar el tiempo perdido",
-        "message": "Hola, quiero recuperar el tiempo perdido: mi equipo pierde horas en tareas repetitivas que nadie debería hacer a mano. Necesito que el negocio crezca sin contratar de más."
+        "label": "⏳ Recuperar tiempo",
+        "message": "Hola, quiero recuperar el tiempo de mi equipo: automatizar lo repetitivo para crecer sin contratar de más."
       }
     ]
   },
@@ -75,73 +75,73 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - Tu negocio en línea y funcionando, sin dolores de cabeza",
-      "description": "Mantenemos la parte técnica de tu negocio en forma para que más clientes te encuentren, tus sistemas no se detengan y nunca despiertes con una llamada de pánico. Sin tecnicismos, sin ataduras.",
-      "subtitle": "Tu tecnología, instalada y segura",
+      "title": "CROW SYSTEMS - Creamos, cuidamos y escalamos los sistemas de tu negocio",
+      "description": "Creamos tus herramientas a tu medida, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Trabajan solas para que tú vendas. Te lo explicamos en palabras sencillas, sin tecnicismos ni ataduras.",
+      "subtitle": "Creamos, cuidamos y escalamos tu tecnología",
       "hero": {
-        "title": "Anticipando los problemas antes de que duelan,<br />tu negocio siempre funcionando",
-        "description": "Tu sitio web y tus sistemas influyen en cómo te ven los clientes y en que tu negocio siga funcionando. Los mantenemos confiables y seguros, para que te veas profesional, estés en línea y sigas creciendo. Nada de tecnicismos: preferimos explicarlo en palabras sencillas.",
-        "startConsultation": "Quiero mi revisión gratis",
+        "title": "Tecnología que trabaja por ti,<br />mientras tu negocio crece",
+        "description": "Tu sitio web y tus herramientas influyen en cómo te ven los clientes y en cuánto vendes. Las creamos a tu medida, las cuidamos para que siempre estén en línea y las preparamos para crecer contigo: trabajan solas para que tú vendas. Te lo explicamos en palabras sencillas: siempre sabrás qué pasa y por qué.",
+        "startConsultation": "Quiero construir con ustedes",
         "exploreServices": "Ver qué hacemos"
       },
       "stats": {
         "uptime": {
-          "value": "99%",
-          "label": "Tu negocio siempre en línea",
-          "desc": "Tus luces quedan encendidas, aunque en la cuadra se apaguen"
+          "value": "A tu medida",
+          "label": "Creamos tus herramientas",
+          "desc": "Software y conexiones hechos alrededor de cómo trabajas"
         },
         "triage": {
           "value": "< 1 hr",
           "label": "Respuesta en menos de 1 hora",
-          "desc": "Un ingeniero de verdad responde en menos de una hora, no una fila de tickets"
+          "desc": "Hablas directo con el dueño que construyó tu sistema, sin filas"
         },
         "team": {
-          "value": "2 Personas",
-          "label": "Siempre hablas con el dueño",
+          "value": "2 Dueños",
+          "label": "Quienes construyen, responden",
           "desc": "Sin gerentes de cuenta, sin traspasos, sin perder tiempo"
         },
         "lockin": {
-          "value": "Zero Lock-In",
+          "value": "Sin ataduras",
           "label": "Tu información siempre es tuya",
-          "desc": "Tus llaves, tu casa. Sin contratos que aten"
+          "desc": "Tus llaves, tu casa. Creces sin reconstruir todo"
         }
       },
       "cta": {
-        "title": "¿Te preocupa que algo de tu stack <br />tecnologíco vaya a fallar?",
-        "description": "Un audio rápido, un formulario breve, un correo. Lo que te sea más fácil. Un ingeniero de verdad lo lee en una hora hábil y te muestra dónde están los riesgos. Sin compromiso, solo respuestas.",
-        "consultation": "Quiero mi revisión gratis",
+        "title": "¿Listo para tener sistemas<br />hechos a tu medida?",
+        "description": "Cuéntanos qué quieres lograr con tus palabras: un audio, un formulario breve o un correo. Te respondemos en una hora hábil con los siguientes pasos y un plan claro. Sin compromiso.",
+        "consultation": "Quiero construir con ustedes",
         "services": "Conocer al equipo"
       }
     },
     "services": {
-      "title": "Servicios - CROW SYSTEMS",
-      "description": "Encontramos los problemas de tus sistemas antes de que te cuesten: más clientes te encuentran, nada falla en el peor momento y creces con confianza.",
+      "title": "Servicios: creamos, cuidamos y escalamos tus sistemas - CROW SYSTEMS",
+      "description": "Creamos herramientas a tu medida, las mantenemos seguras y en línea, y las preparamos para crecer. Trabajan solas para que tu equipo venda. Todo explicado en palabras sencillas.",
       "hero": {
-        "subtitle": "Qué obtienes",
-        "title": "Mantenemos tu tecnología en forma,<br />para que tu negocio funcione bien",
-        "description": "No vendemos artilugios ni promesas vacías. Encontramos los puntos débiles de tus sistemas y arreglamos lo que importa: para que los clientes te encuentren, confíen en ti y trabajes sin fricción. Ingenieros de verdad, palabras sencillas, sin ataduras."
+        "subtitle": "Creamos · Cuidamos · Escalamos",
+        "title": "Creamos tus sistemas a tu medida,<br />los cuidamos y los hacemos crecer",
+        "description": "No vendemos artilugios ni promesas vacías. Construimos las herramientas donde trabaja tu negocio, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Te lo explicamos en palabras sencillas: siempre sabrás qué tienes, cómo se usa y qué sigue."
       },
       "process": {
-        "title": "Cómo lo logramos",
+        "title": "Cómo creamos contigo",
         "steps": [
           {
-            "title": "Cuéntanos qué te trae",
-            "description": "Con tus propias palabras: un audio, un formulario rápido, un correo. Un ingeniero de verdad lo lee en una hora hábil."
+            "title": "Cuéntanos qué quieres lograr",
+            "description": "Con tus palabras: un audio, un formulario rápido o un correo. Te respondemos en una hora hábil."
           },
           {
-            "title": "La revisión de 15 minutos",
-            "description": "Recorremos tu instalación contigo en 15 minutos y te mostramos dónde están los riesgos. Sin discursos de venta, sin tecnicismos."
+            "title": "La conversación de 15 minutos",
+            "description": "Recorremos contigo cómo trabajas hoy y qué quieres lograr, en 15 minutos. Sin discursos de venta, sin tecnicismos."
           },
           {
             "title": "Recibes el Plan",
-            "description": "Un Plan de una página: qué está mal, qué arreglaríamos y cuánto cuesta, en menos de 2 días. Tú decides el siguiente paso."
+            "description": "Un Plan de una página: qué construiremos, cómo lo cuidaremos y cuánto cuesta, en menos de 2 días. Tú decides el siguiente paso."
           }
         ]
       },
       "cta": {
-        "title": "Entérate de lo que está mal<br />antes de que te cueste",
-        "description": "Cuéntanos qué te preocupa con tus propias palabras: un audio, un formulario breve o un correo. Un ingeniero de verdad lo lee y te muestra dónde están los riesgos, en una hora hábil.",
-        "startConsultation": "Quiero mi revisión gratis"
+        "title": "Empieza con algo construido<br />a tu medida",
+        "description": "Cuéntanos qué quieres lograr con tus palabras: un audio, un formulario breve o un correo. Te respondemos en una hora hábil con los siguientes pasos y un plan claro.",
+        "startConsultation": "Quiero construir con ustedes"
       },
       "included": "Qué obtienes",
       "idealFor": "Para quién es",
@@ -151,24 +151,24 @@
         "title": "Preguntas, en palabras sencillas",
         "items": [
           {
-            "question": "¿Cuánto tarda en responder?",
-            "answer": "En una hora hábil, de un ingeniero de verdad, no de un bot ni de una fila de tickets. Si envías un audio o formulario fuera de horario, te respondemos a la mañana siguiente."
+            "question": "¿Cuánto tardan en responder?",
+            "answer": "En una hora hábil, directo del dueño que construye tu sistema. Sin bots, sin filas de tickets. Si escribes fuera de horario, te respondemos la mañana siguiente."
           },
           {
-            "question": "¿Qué necesito proporcionar para empezar?",
-            "answer": "Solo tus propias palabras. Un audio, un formulario de un minuto o un correo. Sin documentos, sin especificaciones, sin preparación. Nosotros preguntamos lo que necesitemos durante la revisión."
+            "question": "¿Qué necesito para empezar?",
+            "answer": "Solo tus palabras. Un audio, un formulario de un minuto o un correo. Sin documentos, sin especificaciones, sin preparación. Nosotros preguntamos lo que necesitemos durante la conversación."
           },
           {
             "question": "¿Y si no sé nada de tecnología?",
-            "answer": "Perfecto. Ese es nuestro trabajo. No necesitas saber de tecnología: nosotros nos encargamos de la parte técnica y te lo explicamos en palabras sencillas. Cuéntanos qué necesita tu negocio y lo hacemos realidad."
+            "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y te la explicamos en palabras sencillas. Cuéntanos qué quieres lograr y lo construimos contigo."
           },
           {
             "question": "¿Quién hace el trabajo real?",
-            "answer": "Los dos dueños. Sin gerentes de cuenta, sin traspasos: la persona que toma tu llamada es la misma que construye y arregla. Siempre sabes quién se encarga de tu tecnología."
+            "answer": "Los dos dueños. Sin gerentes de cuenta, sin traspasos: la persona que toma tu llamada es la misma que crea y cuida. Siempre sabes quién construye tu tecnología."
           },
           {
             "question": "¿Qué pasa después del primer contacto?",
-            "answer": "Revisamos lo que compartiste, te invitamos a una revisión de 15 minutos y te entregamos un Plan de una página con tus opciones y precios, en menos de 2 días. Sin compromiso. Tú decides el siguiente paso."
+            "answer": "Escuchamos lo que compartiste, te invitamos a una conversación de 15 minutos y te entregamos un Plan de una página con tus opciones y precios, en menos de 2 días. Sin compromiso. Tú decides el siguiente paso."
           },
           {
             "question": "¿Trabajan con negocios fuera de México?",
@@ -179,8 +179,8 @@
             "answer": "Sí. Sin cláusulas de permanencia ni compromisos ocultos: cada fase tiene un alcance y un precio claros, y tú decides si quieres continuar con la siguiente."
           },
           {
-            "question": "¿Hay soporte después de que se entregue el proyecto?",
-            "answer": "Sí. Nos quedamos contigo el tiempo que quieras, con soporte y mantenimiento que se ajustan a tu forma de trabajar. No terminamos el proyecto y desaparecemos."
+            "question": "¿Cuidan mis sistemas después de construir?",
+            "answer": "Sí. Nos quedamos contigo el tiempo que quieras: cuidamos, mantenemos y escalamos lo que construimos, al ritmo de tu negocio."
           }
         ]
       },
@@ -190,18 +190,18 @@
     },
     "about": {
       "title": "Nosotros - CROW SYSTEMS",
-      "description": "Dos ingenieros dueños de la empresa, manteniendo tu tecnología en forma para que tu negocio crezca, en México, Estados Unidos y Canadá.",
+      "description": "Dos dueños que crean, cuidan y escalan la tecnología de tu negocio, en México, Estados Unidos y Canadá.",
       "whoWeAre": "Quiénes Somos",
       "heading": "Dos dueños que hacen el trabajo, sin intermediarios",
-      "description1": "Crow Systems nació de la frustración. Veíamos negocios buenos pagar de más por consultores y software que se tambalea y necesita atención constante. Uno de nosotros mantiene tus sistemas funcionando: conexiones, seguridad y respaldos. El otro construye las herramientas y los registros sobre los que corre tu negocio. Juntos, eso es todo lo que un negocio en crecimiento necesita: sin gerentes de cuenta, sin traspasos, solo las dos personas que realmente hacen el trabajo.",
-      "description2": "Trabajamos directo con dueños de negocio que quieren experiencia real, sin el costo ni las vueltas de una gran firma. Cuando llamas, hablas con un dueño, alguien que cuida tus sistemas como si fueran suyos.",
+      "description1": "Crow Systems nació para construir bien desde el inicio. Vimos negocios buenos pagar de más por software que no se ajusta a cómo trabajan. Uno de nosotros crea y cuida tus sistemas: conexiones, seguridad y respaldos. El otro construye las herramientas y los registros sobre los que corre tu negocio. Juntos, eso es todo lo que un negocio en crecimiento necesita: sin gerentes de cuenta, sin traspasos, solo las dos personas que hacen el trabajo.",
+      "description2": "Trabajamos directo con dueños de negocio que quieren experiencia real, sin el costo ni las vueltas de una gran firma. Cuando llamas, hablas con un dueño, alguien que crea y cuida tus sistemas como si fueran suyos.",
       "meetTheTeam": "Conoce al equipo",
-      "meetTheTeamIntro": "Crow Systems son solo dos personas: los dueños.<br>Conócelos y sabrás exactamente quién cuida tu negocio.",
+      "meetTheTeamIntro": "Crow Systems son solo dos personas: los dueños.<br>Conócelos y sabrás exactamente quién crea y cuida tu negocio.",
       "founders": [
         {
           "name": "Carlos Cardona",
           "title": "Socio Gerente · Conectividad y Seguridad",
-          "role": "Mantiene tus sistemas funcionando: conexiones, seguridad y respaldos. Si algo falla, lo detecta temprano y lo resuelve antes de que tus clientes lo noten.",
+          "role": "Crea y cuida tus sistemas: conexiones, seguridad y respaldos, para que vendas todos los días.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
@@ -227,18 +227,18 @@
         "Siempre sabes lo que pasa, en palabras sencillas",
         "Construido para durar, no para vender"
       ],
-      "expertise": "Cómo te ayudamos",
+      "expertise": "Creamos, cuidamos y escalamos",
       "networking": {
         "title": "Conectividad y Seguridad",
-        "description": "Conexiones, seguridad y almacenamiento confiables que mantienen tu negocio localizable, pase lo que pase.",
+        "description": "Creamos conexiones, seguridad y almacenamiento confiables para que vendas todos los días.",
         "items": [
           "Siempre te pueden localizar: clientes, equipo, proveedores",
           "Conversaciones de tu equipo que se quedan entre tu equipo",
           "Cámaras y control de acceso que de verdad cumplen su trabajo",
           "Un sistema listo para crecer cuando agregues sucursales o personal",
-          "Sin caídas sorpresa en el peor momento",
-          "Tecnología confiable que nunca te da de qué preocuparte",
-          "Tus registros protegidos, no a la intemperie"
+          "Sistemas cuidados que te acompañan todos los días",
+          "Tecnología confiable que trabaja en silencio",
+          "Tus registros protegidos y siempre disponibles"
         ]
       },
       "software": {
@@ -249,7 +249,7 @@
           "Herramientas construidas alrededor de tus procesos reales",
           "Una interfaz sencilla que tus clientes disfrutan usar",
           "Sin capturar lo mismo en tres lugares",
-          "Herramientas que no fallan un viernes ajetreado",
+          "Herramientas que responden un viernes ajetreado",
           "Espacio para crecer sin reconstruir todo",
           "Herramientas que tu equipo usa sin manual"
         ]
@@ -257,12 +257,12 @@
     },
     "contact": {
       "title": "Contacto - CROW SYSTEMS",
-      "description": "¿Algo de tu negocio no está bien? Cuéntanoslo con tus propias palabras. Un ingeniero de verdad responde en una hora hábil.",
+      "description": "Cuéntanos qué quieres lograr con tus palabras. Te respondemos en una hora hábil.",
       "getInTouch": "Lo leemos",
       "heading": "Contáctenos",
-      "description2": "¿No sabes qué está mal? Es normal. Cuéntanos qué te molesta y te ayudamos a ponerle nombre.",
+      "description2": "Cuéntanos qué quieres lograr y te ayudamos a ponerle nombre al primer paso.",
       "startConversation": "Conversemos",
-      "inquiryDescription": "Cuéntanos qué te trae. Un ingeniero de verdad responde en una hora hábil con una respuesta clara.",
+      "inquiryDescription": "Cuéntanos qué quieres lograr. Te respondemos en una hora hábil con una respuesta clara.",
       "inquiries": "Consultas",
       "businessHours": "Horario de Atención",
       "regions": "Regiones de Atención",
@@ -276,7 +276,7 @@
       "subjectRequired": "El asunto es obligatorio",
       "messageRequired": "El mensaje es obligatorio (mínimo 10 caracteres)",
       "sending": "Enviando...",
-      "success": "¡Gracias! Un ingeniero de verdad revisará tu mensaje y te responderá en una hora hábil.",
+      "success": "¡Gracias! Revisaremos tu mensaje y te responderemos en una hora hábil.",
       "failed": "Error al enviar. Por favor, inténtelo de nuevo.",
       "draftRestored": "Guardado en este dispositivo. Continúa donde lo dejaste cuando quieras.",
       "draftClear": "Borrar borrador",
@@ -295,23 +295,23 @@
       "monFri": "Lun - Vie: 08:00 - 18:00 PDT",
       "sat": "Sáb: 10:00 - 14:00 PDT (Solo bajo demanda)",
       "regionsText": "México, Estados Unidos y Canadá",
-      "consultingHeading": "¿Prefieres que le demos una revisada completa?",
-      "consultingLink": "Empieza con una revisión gratis →"
+      "consultingHeading": "¿Prefieres empezar con un proyecto completo?",
+      "consultingLink": "Empieza a construir con nosotros →"
     },
     "consulting": {
-      "title": "Tu Revisión Gratis - CROW SYSTEMS",
-      "description": "Cuéntanos qué está mal con tus propias palabras: un audio o un formulario rápido. Un ingeniero de verdad lo revisa en una hora hábil y te muestra dónde están los riesgos.",
-      "portal": "La Revisión",
-      "heading": "Cuéntanos qué está mal. Encontraremos lo que se esconde.",
-      "description2": "Describe qué te preocupa con tus propias palabras. Graba un audio rápido para los detalles difíciles de escribir, o usa el formulario. Lo que te sea más cómodo. Es una revisión de 15 minutos, no un examen.",
+      "title": "Empieza tu proyecto - CROW SYSTEMS",
+      "description": "Cuéntanos qué quieres lograr con tus palabras: un audio o un formulario rápido. Te respondemos en una hora hábil con los siguientes pasos.",
+      "portal": "El Primer Paso",
+      "heading": "Cuéntanos qué quieres lograr. Lo construimos contigo.",
+      "description2": "Describe qué quieres lograr con tus palabras. Graba un audio rápido para los detalles difíciles de escribir, o usa el formulario. Lo que te sea más cómodo. Es una conversación de 15 minutos, no un examen.",
       "audioSubmission": "Grabar un Audio",
       "additionalContext": "¿Algo más? ",
       "additionalContextOptional": "(Opcional)",
-      "placeholder": "Describe qué te preocupa o qué resultado buscas...",
+      "placeholder": "Describe qué quieres lograr o qué resultado buscas...",
       "submitAudio": "Enviar Audio",
       "uploading": "Subiendo...",
       "submitted": "✓ ¡Enviado!",
-      "audioSuccess": "✓ ¡Tu audio ha sido enviado! Lo revisaremos dentro de 1 hora hábil.",
+      "audioSuccess": "✓ ¡Tu audio ha sido enviado! Lo escucharemos y te responderemos dentro de 1 hora hábil.",
       "recordDeleteLabel": "Eliminar grabación",
       "recordStartLabel": "Iniciar grabación",
       "recordStopLabel": "Detener grabación",
@@ -333,7 +333,7 @@
         "email": "Correo Electrónico",
         "emailPlaceholder": "j.pe@acme.com",
         "phone": "Teléfono",
-        "problem": "¿Qué necesitas resolver?",
+        "problem": "¿Qué quieres lograr?",
         "goals": "¿Cómo se vería el éxito?",
         "budget": "Rango de Presupuesto",
         "submit": "Enviar Solicitud",
@@ -346,7 +346,7 @@
         "companyRequired": "El nombre de la empresa es obligatorio",
         "emailRequired": "Se requiere un correo electrónico válido",
         "emailInvalid": "Ingresa un correo electrónico válido (ej., nombre@dominio.com)",
-        "problemRequired": "Por favor, selecciona qué necesitas resolver",
+        "problemRequired": "Por favor, selecciona qué quieres lograr",
         "phoneRequired": "El número de teléfono es obligatorio",
         "phoneInvalid": "Ingresa un número telefónico válido (ej., +52 555 000 0000)",
         "descriptionMin": "Describe tu proyecto en al menos 10 caracteres"
@@ -368,10 +368,10 @@
         "VALIDATION_DESCRIPTION_MIN": "Describe tu proyecto en al menos 10 caracteres"
       },
       "problems": [
-        "¿Qué necesitas resolver?",
+        "¿Qué quieres lograr?",
         "Que más clientes me encuentren",
-        "Actualizar mis sistemas sin dolores de cabeza",
-        "Dejar de preocuparme por quedarme sin servicio",
+        "Renovar mis sistemas por etapas, sin detener mi negocio",
+        "Tener sistemas cuidados que me acompañen todos los días",
         "Poner el trabajo repetitivo en piloto automático",
         "Una herramienta a la medida de mi negocio",
         "Otro"
@@ -380,12 +380,12 @@
       "method": "Qué sigue",
       "steps": [
         {
-          "title": "Le damos el primer vistazo",
-          "desc": "Un ingeniero de verdad revisa lo que compartiste en una hora hábil."
+          "title": "Escuchamos tu idea",
+          "desc": "Escuchamos lo que compartiste y te respondemos en una hora hábil."
         },
         {
-          "title": "La revisión de 15 minutos",
-          "desc": "Recorremos tu instalación juntos en 15 minutos y señalamos dónde están los riesgos. Sin ofertas, sin tecnicismos."
+          "title": "La conversación de 15 minutos",
+          "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, en 15 minutos. Sin ofertas, sin tecnicismos."
         },
         {
           "title": "Recibes el Plan",
@@ -396,13 +396,13 @@
       "monFriHours": "Lun - Vie: 9:00 AM - 6:00 PM",
       "satHours": "Sábado: Por cita",
       "consultingEmail": "crow.systemsmx@gmail.com",
-      "consultingSubject": "Solicitud de Tech Review",
-      "consultingBody": "Hola, me gustaría agendar el Tech Review gratuito. Mi nombre es [nombre], mi empresa es [empresa], y me gustaría hablar sobre [describe brevemente tu situación].",
+      "consultingSubject": "Solicitud de proyecto",
+      "consultingBody": "Hola, me gustaría empezar un proyecto. Mi nombre es [nombre], mi empresa es [empresa], y me gustaría hablar sobre [describe brevemente lo que quieres lograr].",
       "securityTitle": "Tu información está segura",
-      "securityDesc": "Todo lo que envías va cifrado y bajo llave, audios incluidos. Tus ideas son tuyas. Firmamos un NDA de una página antes de la revisión si lo prefieres.",
+      "securityDesc": "Todo lo que envías va cifrado y bajo llave, audios incluidos. Tus ideas son tuyas. Firmamos un NDA de una página antes de empezar si lo prefieres.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "Socio Gerente, Crow Systems",
-      "quote": "Creamos este proceso porque el problema real casi nunca está en la hoja de cálculo. Una conversación corta nos muestra qué frena a tu negocio, y casi siempre te sorprende también a ti.",
+      "quote": "Creamos este proceso porque la mejor solución nace de una buena conversación. En 15 minutos entendemos cómo trabajas y qué quieres lograr.",
       "consultSuccess": "¡Gracias! Tu solicitud ha sido enviada. Nos comunicaremos dentro de 1 hora hábil.",
       "audioNoBlob": "Por favor, graba audio primero."
     },
@@ -585,12 +585,12 @@
         "hiringBadge": "Estamos contratando ✦",
         "eyebrow": "Tu negocio, sobre terreno firme",
         "heading": "Tecnología que hace que <em>tu negocio</em> funcione mejor",
-        "heroDescription": "Más clientes te encuentran, nada falla en el peor momento y la tecnología trabaja en silencio en segundo plano.",
-        "cta": "Empieza con tu revisión de 15 minutos gratis",
+        "heroDescription": "Más clientes te encuentran, tus sistemas trabajan en silencio y tu equipo vende más.",
+        "cta": "Empieza con una conversación de 15 minutos",
         "service1Title": "Herramientas que trabajan juntas",
         "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces. Sin tiempo perdido",
         "service2Title": "Siempre Abierto",
-        "service2Desc": "Un sistema confiable con respaldos y monitoreo, para que nunca cierres cuando los clientes te buscan",
+        "service2Desc": "Un sistema confiable con respaldos y monitoreo, para que vendas todos los días cuando los clientes te buscan",
         "service3Title": "Herramientas a Tu Medida",
         "service3Desc": "Software construido alrededor de tus procesos, no un paquete genérico",
         "service4Title": "Decisiones Inteligentes",
@@ -599,8 +599,8 @@
         "service5Desc": "Sistemas actualizados y un solo registro de la verdad. Decisiones con números reales, no corazonadas",
         "service6Title": "Ponlo en Piloto Automático",
         "service6Desc": "Las tareas repetitivas corren solas mientras tu equipo piensa",
-        "footerHeadline": "No solo parchamos problemas.<br>Construimos sistemas que aguantan.",
-        "footerSubheadline": "Empieza con una revisión gratis. Te mostramos los riesgos de tus sistemas.",
+        "footerHeadline": "Creamos, cuidamos y escalamos.<br>Construimos sistemas que aguantan.",
+        "footerSubheadline": "Empieza con una conversación gratis. Te mostramos qué podemos construir contigo.",
         "qrLabel": "ESCANÉAME"
       }
     },
@@ -644,8 +644,8 @@
     "systemsConsulting": {
       "title": "Hacer que tus herramientas hablen entre sí",
       "shortTitle": "Conectar tus sistemas",
-      "description": "Tu equipo deja de perder tiempo entre herramientas que no se hablan entre sí.",
-      "fullDescription": "Tu negocio seguramente corre con piezas que no se comunican entre sí: el sistema de pedidos, el software de contabilidad, el inventario en una hoja de cálculo. Ahí es donde se van las horas y el dinero. Conectamos esas piezas, eliminamos la captura manual y automatizamos lo repetitivo. El resultado: menos errores, reportes claros y un equipo que atiende clientes en lugar de mantener hojas de cálculo.",
+      "description": "Creamos conexiones para que tu equipo venda más y capture menos.",
+      "fullDescription": "Creamos las conexiones entre las piezas de tu negocio: pedidos, contabilidad e inventario hablando el mismo idioma. Eliminamos la captura manual y automatizamos lo repetitivo, para que tu equipo atienda clientes y tus reportes salgan solos.",
       "features": [
         "Tu equipo deja de escribir lo mismo dos veces",
         "Tus sistemas integrados, para que los datos se muevan sin captura manual",
@@ -653,7 +653,7 @@
         "Claridad sobre qué herramientas conservar, actualizar o eliminar",
         "Reportes confiables a partir de datos consolidados"
       ],
-      "idealFor": "Negocios donde el personal captura los mismos datos en varias herramientas, los equipos duplican el trabajo o los reportes dependen de unir hojas de cálculo.",
+      "idealFor": "Negocios que quieren que sus herramientas trabajen juntas: un solo registro, datos que fluyen solos y reportes que salen sin unir hojas de cálculo.",
       "technologies": [
         {
           "label": "Sistemas que se comunican entre sí",
@@ -679,29 +679,29 @@
       "cta": "Quiero que mi equipo trabaje mejor"
     },
     "itInfrastructure": {
-      "title": "Mantener tu negocio en línea",
+      "title": "Cuidamos tus sistemas todos los días",
       "shortTitle": "Sistemas en línea",
-      "description": "Tu negocio permanece abierto, entre tormentas, oleadas y sorpresas de las 3 de la mañana.",
-      "fullDescription": "Tu negocio depende de servidores, redes, almacenamiento y seguridad que la mayoría solo nota cuando dejan de funcionar. Una oleada de clientes, un recibo olvidado o una caída en tu región pueden dejarte sin servicio en el peor momento. Diseñamos y mantenemos todo el conjunto: monitoreo, copias de respaldo automáticas, recuperación rápida y seguridad que protege tus datos. Si algo falla, lo detectamos temprano y lo resolvemos antes de que tus clientes lo noten.",
+      "description": "Cuidamos tus sistemas para que vendas todos los días.",
+      "fullDescription": "Creamos y cuidamos la base de tu negocio: servidores, redes, almacenamiento y seguridad. Con monitoreo, respaldos automáticos y recuperación rápida, tus sistemas están en línea y tus datos protegidos. Lo cuidamos nosotros para que tú vendas tranquilo.",
       "features": [
-        "Alta disponibilidad: tu negocio se mantiene en línea cuando importa",
+        "Tu negocio en línea cuando importa, con alta disponibilidad",
         "Datos cifrados, almacenamiento seguro y acceso controlado",
         "Capacidad que crece con tu negocio sin reconstruir todo",
         "Monitoreo constante con respuesta en menos de una hora",
-        "Mantenimiento preventivo que evita fallas antes de que ocurran"
+        "Cuidado constante que mantiene todo funcionando"
       ],
-      "idealFor": "Negocios que no pueden darse el lujo de dejar de operar ni una tarde, que manejan datos sensibles o que están creciendo y necesitan capacidad confiable.",
+      "idealFor": "Negocios que venden todos los días, manejan datos sensibles o están creciendo y quieren capacidad confiable.",
       "technologies": [
         {
           "label": "Siempre en línea",
           "term": "Servidores AWS, Azure o Google Cloud"
         },
         {
-          "label": "Resguardado de caídas",
+          "label": "Siempre respaldado",
           "term": "Respaldos y Recuperación (Backup y DR)"
         },
         {
-          "label": "Protegido contra ataques",
+          "label": "Seguro por diseño",
           "term": "Ciberseguridad y Monitoreo"
         },
         {
@@ -709,13 +709,13 @@
           "term": "Administración de Linux"
         }
       ],
-      "cta": "No quiero cerrar ni un solo día"
+      "cta": "Quiero vender todos los días"
     },
     "softwareSolutions": {
       "title": "Software a tu medida",
       "shortTitle": "Software a tu medida",
       "description": "Herramientas a la medida de tu negocio, no al revés.",
-      "fullDescription": "El software genérico rara vez se ajusta a cómo funciona tu negocio. Construimos aplicaciones web y herramientas internas a la medida de tus procesos: portales para clientes, tableros, sistemas internos e integraciones. Usamos tecnología moderna y comprobada para que el resultado sea confiable, seguro y fácil de usar para tu equipo y tus clientes.",
+      "fullDescription": "El software genérico rara vez se ajusta a cómo funciona tu negocio. Creamos aplicaciones web y herramientas internas a la medida de tus procesos: portales para clientes, tableros, sistemas internos e integraciones. Usamos tecnología moderna y comprobada para que el resultado sea confiable, seguro y fácil de usar para tu equipo y tus clientes.",
       "features": [
         "Software construido alrededor de tus procesos reales, no al revés",
         "Portales e interfaces sencillos para tus clientes",
@@ -723,7 +723,7 @@
         "Sistemas estables, probados antes de cada actualización",
         "Arquitectura diseñada para crecer con tu uso"
       ],
-      "idealFor": "Negocios con procesos únicos que el software de paquete no cubre, o que necesitan reemplazar sistemas viejos y frágiles.",
+      "idealFor": "Negocios con procesos únicos que el software de paquete no cubre, o que quieren herramientas nuevas hechas a su medida.",
       "technologies": [
         {
           "label": "Aplicaciones web a tu medida",
@@ -745,18 +745,18 @@
       "cta": "Quiero una herramienta que funcione para mí"
     },
     "technicalStrategy": {
-      "title": "Decisiones claras, sin arrepentimientos",
+      "title": "Decisiones claras para crecer",
       "shortTitle": "Decisiones claras",
-      "description": "Decide sobre tecnología con los ojos abiertos, no con un volado.",
-      "fullDescription": "Cada decisión de tecnología tiene consecuencias a largo plazo, y la mayoría de los dueños las toman sin tener toda la información. Te ayudamos a comparar construir vs. comprar, estimar el costo real a lo largo del tiempo y evitar herramientas que te dejen atrapado. El resultado es un plan práctico: qué adoptar, qué retirar y en qué conviene invertir. Recomendaciones directas basadas en experiencia real de ingeniería, no en modas ni discursos de venta.",
+      "description": "Decide tu tecnología con números claros y un plan.",
+      "fullDescription": "Cada decisión de tecnología abre o cierra caminos a futuro. Te ayudamos a comparar construir vs. comprar, a saber cuánto cuesta de verdad cada opción y a elegir herramientas que dejan espacio para crecer. El resultado es un plan práctico: qué crear, qué conservar y dónde invertir. Recomendaciones directas basadas en experiencia real construyendo sistemas.",
       "features": [
         "Sabes dónde invertir y dónde el gasto no lleva a nada",
         "Recomendaciones directas: construir, comprar o mantener como está",
-        "Menos sorpresas costosas a futuro",
-        "Decisiones que dejan espacio para crecer en lugar de atarte",
+        "Costos claros a futuro, sin sorpresas",
+        "Decisiones que dejan espacio para crecer",
         "Herramientas elegidas para tu situación real, no para el discurso de venta"
       ],
-      "idealFor": "Dueños y líderes que toman decisiones de tecnología sin un equipo técnico completo en la empresa.",
+      "idealFor": "Dueños y líderes que deciden su tecnología y quieren un plan claro sin un equipo técnico completo en casa.",
       "technologies": [
         {
           "label": "Un plan claro para tu tecnología",
@@ -767,7 +767,7 @@
           "term": "Evaluación de Herramientas"
         },
         {
-          "label": "Construir o comprar, sin arriesgar",
+          "label": "Construir o comprar, con claridad",
           "term": "Análisis Construir vs. Comprar"
         },
         {
@@ -779,13 +779,13 @@
           "term": "Arquitectura de Datos"
         }
       ],
-      "cta": "Quiero dejar de adivinar en tecnología"
+      "cta": "Quiero decidir con claridad"
     },
     "digitalTransformation": {
       "title": "Modernizar lo que importa",
       "shortTitle": "Modernización",
       "description": "Moderniza lo que importa y toma decisiones con números reales.",
-      "fullDescription": "Modernizar no tiene que significar reemplazar todo de golpe. Modernizamos los sistemas que más importan y consolidamos tus datos en una sola fuente confiable, para que tus informes reflejen la realidad y las decisiones se tomen en horas, no en semanas. Trabajamos por fases, con riesgo bajo y sin detener tu operación.",
+      "fullDescription": "Modernizar no tiene que significar reemplazar todo de golpe. Modernizamos los sistemas que más importan y consolidamos tus datos en una sola fuente confiable, para que tus informes reflejen la realidad y las decisiones se tomen en horas, no en semanas. Trabajamos por fases, sin detener tu operación.",
       "features": [
         "Decisiones respaldadas por datos consolidados y precisos",
         "Informes en los que todos pueden confiar y entender",
@@ -817,16 +817,16 @@
     "automationConsulting": {
       "title": "El trabajo repetitivo en piloto automático",
       "shortTitle": "Automatización",
-      "description": "Pon el trabajo repetitivo en piloto automático, para que tu equipo piense, no copie.",
-      "fullDescription": "Muchos equipos pierden horas cada semana en trabajo repetitivo: captura de datos, procesamiento de archivos, informes y traslados manuales entre herramientas. Identificamos qué tareas vale la pena automatizar y construimos flujos automáticos confiables con herramientas comprobadas. Tu equipo se libera de la rutina y se enfoca en los clientes y decisiones que de verdad mueven el negocio.",
+      "description": "Creamos flujos automáticos para el trabajo repetitivo, para que tu equipo piense, no copie.",
+      "fullDescription": "Creamos flujos automáticos para el trabajo repetitivo: captura de datos, archivos, informes y movimientos entre herramientas. Identificamos qué vale la pena automatizar y lo construimos con herramientas comprobadas. Tu equipo deja la rutina y se enfoca en los clientes y las decisiones que de verdad mueven el negocio.",
       "features": [
         "Horas que vuelven a tu semana",
-        "Menos errores humanos en procesos críticos",
-        "Despliegues y actualizaciones que corren solos, sin problemas",
+        "Procesos críticos que salen bien a la primera",
+        "Despliegues y actualizaciones que corren solos",
         "Datos registrados una vez y sincronizados entre tus sistemas",
         "Tu equipo se enfoca en criterio y atención, no en captura de datos"
       ],
-      "idealFor": "Equipos que dedican demasiadas horas a tareas repetitivas, o negocios que quieren crecer sin contratar más personal en la misma proporción.",
+      "idealFor": "Equipos que quieren recuperar horas de tareas repetitivas, o negocios que quieren crecer sin contratar más personal en la misma proporción.",
       "technologies": [
         {
           "label": "Tareas que se automatizan",

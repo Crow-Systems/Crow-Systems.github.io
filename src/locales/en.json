@@ -22,7 +22,7 @@
   "common": {
     "changeLanguage": "Change Language",
     "selectLanguage": "Select Language",
-    "whatsappMessage": "Hi, I want my business to run better without surprises: more customers, fewer errors, and a good night's sleep. Can you help me?",
+    "whatsappMessage": "Hi, I want my business to run better: more customers, systems built for us, and a team focused on selling. Can you help me?",
     "whatsappLabel": "Chat with us on WhatsApp",
     "whatsappSend": "Send via WhatsApp",
     "whatsappPlaceholder": "Type your message…",
@@ -30,27 +30,27 @@
     "whatsappSuggestions": [
       {
         "label": "🙌 No double work",
-        "message": "Hi, I want no double work: my systems don't talk to each other and my team types the same thing twice. I want data to flow on its own so my people can focus on customers."
+        "message": "Hi, I want my systems working together: data flowing on its own so my people can focus on customers."
       },
       {
-        "label": "😴 Sleep easy",
-        "message": "Hi, I want to sleep easy without worrying that my business will go down one day. I need everything to keep working without surprises."
+        "label": "🌙 Selling every day",
+        "message": "Hi, I want systems that are cared for every day: connections, security, and backups so I can sell with peace of mind."
       },
       {
         "label": "🛠️ Our way of working",
-        "message": "Hi, I want to work our way: the tool I use now makes me work its way, and it's in the way. I need something that fits how we work."
+        "message": "Hi, I want a tool built our way: something shaped around how we work, not a generic package."
       },
       {
-        "label": "🧭 Decide without guessing",
-        "message": "Hi, I want to decide without guessing: I'm about to make technology decisions and I don't want to overspend or get locked in. I need to know exactly where it's worth investing."
+        "label": "🧭 Decide with clarity",
+        "message": "Hi, I want to decide with clarity: I'm about to invest in technology and want to know exactly where it's worth it, with a clear plan."
       },
       {
-        "label": "🚀 Modernize without downtime",
-        "message": "Hi, I want to modernize without downtime: my systems feel old and slow, but I don't want to stop my business to change them. I want to move forward in stages without slowing things down."
+        "label": "🚀 Modernize in stages",
+        "message": "Hi, I want to modernize in stages: update my systems and unify my data without stopping my business."
       },
       {
-        "label": "⏳ Get your time back",
-        "message": "Hi, I want to get our time back: my team wastes hours on repetitive tasks that shouldn't be done by hand. I need the business to grow without hiring more."
+        "label": "⏳ Win back time",
+        "message": "Hi, I want to win back my team's time: automate the repetitive work so we can grow without hiring more."
       }
     ]
   },
@@ -75,73 +75,73 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - Your Business Online and Running, Without the Headaches",
-      "description": "We keep the tech behind your business in shape so more customers find you, your systems don't stop, and you never wake up to a panic call. No jargon, no lock-in.",
-      "subtitle": "Your technology, installed and secure",
+      "title": "CROW SYSTEMS - We create, care for, and scale your business systems",
+      "description": "We create tools built for you, keep them secure and online, and ready them to grow with you. They run on their own so you can sell. Plain words, no jargon, no lock-in.",
+      "subtitle": "We create, care for, and scale your technology",
       "hero": {
-        "title": "Anticipating problems before they hurt,<br />your business always up and running",
-        "description": "Your website and systems affect how customers see you and whether your business keeps working. We keep them reliable and secure, so you look professional, stay online, and keep growing. No jargon: we'd rather explain things in plain words than impress you.",
-        "startConsultation": "Get my free Tech Review",
+        "title": "Technology that works for you,<br />while your business grows",
+        "description": "Your website and tools shape how customers see you and how much you sell. We create them for you, keep them online, and ready them to grow with you: they run on their own so you can sell. We explain everything in plain words: you'll always know what's there, how it's used, and what's next.",
+        "startConsultation": "I want to build with you",
         "exploreServices": "See what we do"
       },
       "stats": {
         "uptime": {
-          "value": "99%",
-          "label": "Your business always online",
-          "desc": "Your lights stay on, even when the rest of the block doesn't"
+          "value": "Built for you",
+          "label": "We create your tools",
+          "desc": "Software and connections shaped around how you work"
         },
         "triage": {
           "value": "< 1hr",
           "label": "Response in under 1 hour",
-          "desc": "A real engineer picks up within the hour, not a ticket queue"
+          "desc": "You talk directly with the owner who built your system, no queues"
         },
         "team": {
-          "value": "2 People",
-          "label": "You always talk to the owner",
+          "value": "2 Owners",
+          "label": "The builders answer",
           "desc": "No account managers, no handoffs, no wasted time"
         },
         "lockin": {
-          "value": "Zero Lock-In",
+          "value": "No lock-in",
           "label": "Your information is always yours",
-          "desc": "Your keys, your house. No contracts that handcuff you"
+          "desc": "Your keys, your house. Grow without rebuilding everything"
         }
       },
       "cta": {
-        "title": "Worried something in your <br />tech stack is about to break?",
-        "description": "A voice note, a short form, an email. Whatever's easiest. A real engineer reads it within one business hour and shows you where the risks are. No commitments, just answers.",
-        "consultation": "Get my free Tech Review",
+        "title": "Ready for systems<br />built for you?",
+        "description": "Tell us what you want to achieve in your own words: a voice note, a short form, or an email. We reply within one business hour with next steps and a clear plan. No commitment.",
+        "consultation": "I want to build with you",
         "services": "Meet the team"
       }
     },
     "services": {
-      "title": "Services - CROW SYSTEMS",
-      "description": "We find the problems in your systems before they cost you: more customers find you, nothing breaks at the worst moment, and you grow with confidence.",
+      "title": "Services: we create, care for, and scale your systems - CROW SYSTEMS",
+      "description": "We create tools built for you, keep them secure and online, and ready them to grow. They run on their own so your team can sell. All explained in plain words.",
       "hero": {
-        "subtitle": "What you get",
-        "title": "We keep your tech in shape, so your business runs right",
-        "description": "We don't sell gadgets or make promises we can't keep. We find the weak spots in your systems and fix what matters: so customers find you, trust you, and your work runs more smoothly. Real engineers, plain words, no lock-in."
+        "subtitle": "Create · Care · Scale",
+        "title": "We create your systems for you,<br />we care for them, and we grow them",
+        "description": "We don't sell gadgets or make promises we can't keep. We build the tools your business runs on, keep them secure and online, and ready them to grow with you. Plain words: you always know what you have, how it's used, and what's next."
       },
       "process": {
-        "title": "How we get there",
+        "title": "How we create with you",
         "steps": [
           {
-            "title": "Tell us what's nagging you",
-            "description": "In your own words: a voice note, a quick form, an email. A real engineer reads it within one business hour."
+            "title": "Tell us what you want to achieve",
+            "description": "In your own words: a voice note, a quick form, or an email. We reply within one business hour."
           },
           {
-            "title": "The 15-minute Tech Review",
-            "description": "We walk through your setup with you and point out where trouble likes to hide. No sales pitch, no jargon."
+            "title": "The 15-minute conversation",
+            "description": "We walk through how you work today and what you want to achieve, in 15 minutes. No sales pitch, no jargon."
           },
           {
-            "title": "You get the Tech Plan",
-            "description": "A one-page Tech Plan: what's wrong, what we'd fix, and what it costs, all in under 2 days. You decide from there."
+            "title": "You get the Plan",
+            "description": "A one-page Plan: what we'll build, how we'll care for it, and what it costs, all in under 2 days. You decide from there."
           }
         ]
       },
       "cta": {
-        "title": "Find out what's wrong<br />before it costs you",
-        "description": "Tell us what's bothering you in your own words: a voice note, a short form, an email. A real engineer reads it and shows you where the risks are, within one business hour.",
-        "startConsultation": "Get my free Tech Review"
+        "title": "Start with something built<br />for you",
+        "description": "Tell us what you want to achieve in your own words: a voice note, a short form, or an email. We reply within one business hour with next steps and a clear plan.",
+        "startConsultation": "I want to build with you"
       },
       "included": "What you get",
       "idealFor": "Who it fits",
@@ -152,23 +152,23 @@
         "items": [
           {
             "question": "How fast do you respond?",
-            "answer": "Within one business hour, from a real engineer, not a bot or a ticket queue. Send a voice note or form after hours, and you'll hear back the next business morning."
+            "answer": "Within one business hour, directly from the owner who builds your system. No bots, no ticket queues. Send a voice note or form after hours, and you'll hear back the next business morning."
           },
           {
-            "question": "What do I need to provide to get started?",
-            "answer": "Just your own words. A voice note, a one-minute form, or an email. No documents, no specs, no prep. We ask whatever we need during the Tech Review."
+            "question": "What do I need to get started?",
+            "answer": "Just your own words. A voice note, a one-minute form, or an email. No documents, no specs, no prep. We ask whatever we need during the conversation."
           },
           {
             "question": "What if I don't know anything about technology?",
-            "answer": "Perfect. That's our job. You don't need to understand technology: we handle the technical side and explain it in plain words. Tell us what your business needs; we make it happen."
+            "answer": "Perfect. That's our job. We create the technical side and explain it in plain words. Tell us what you want to achieve and we build it with you."
           },
           {
             "question": "Who actually does the work?",
-            "answer": "The two owners. No account managers, no handoffs: the person who takes your call is the person who builds and fixes. You always know who's in charge of your technology."
+            "answer": "The two owners. No account managers, no handoffs: the person who takes your call is the person who creates and cares. You always know who builds your technology."
           },
           {
             "question": "What happens after the first contact?",
-            "answer": "We review what you shared, invite you to a 15-minute Tech Review, and hand you a one-page Tech Plan with your options and prices in under 2 days. No commitment. You decide the next step."
+            "answer": "We listen to what you shared, invite you to a 15-minute conversation, and hand you a one-page Plan with your options and prices in under 2 days. No commitment. You decide the next step."
           },
           {
             "question": "Do you work with businesses outside Mexico?",
@@ -179,8 +179,8 @@
             "answer": "Yes. No retention clauses or hidden commitments: each phase has a clear scope and a clear price, and you decide whether to continue with the next one."
           },
           {
-            "question": "Is there support after project delivery?",
-            "answer": "Yes. We stay on as long as you want us, with support and maintenance that fit how you work. We don't finish the project and disappear."
+            "question": "Do you care for my systems after building?",
+            "answer": "Yes. We stay on as long as you want us: we care for, maintain, and scale what we build, at your business's pace."
           }
         ]
       },
@@ -190,25 +190,25 @@
     },
     "about": {
       "title": "About - CROW SYSTEMS",
-      "description": "Two engineers who own the company, keeping your technology in shape so your business can grow, in Mexico, the United States, and Canada.",
+      "description": "Two owners who create, care for, and scale your business technology, in Mexico, the United States, and Canada.",
       "whoWeAre": "Who We Are",
       "heading": "Two owners who do the work, with no middlemen",
-      "description1": "Crow Systems started out of frustration. We kept watching good businesses overpay for consultants and software that totters and needs constant attention. One of us keeps your systems running: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: no account managers, no handoffs, just the two people who actually do the work.",
-      "description2": "We work directly with business owners who want real expertise without the big-firm price tag and handoffs. When you call, you get an owner on the line, someone who treats your systems like their own.",
+      "description1": "Crow Systems was born to build things right from the start. We watched good businesses overpay for software that doesn't fit how they work. One of us creates and cares for your systems: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: no account managers, no handoffs, just the two people who do the work.",
+      "description2": "We work directly with business owners who want real expertise without the big-firm price tag and handoffs. When you call, you get an owner on the line, someone who creates and cares for your systems like their own.",
       "meetTheTeam": "Meet the team",
-      "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who's looking after your business.",
+      "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who creates and cares for your business.",
       "founders": [
         {
           "name": "Carlos Cardona",
           "title": "Managing Partner · Connectivity & Security",
-          "role": "Keeps your systems running: connections, security, and backups. If something fails, he catches it early and resolves it before your customers notice.",
+          "role": "Creates and cares for your systems: connections, security, and backups, so you sell every day.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "Managing Partner · Custom Software",
-          "role": "Builds the tools and records your business runs on, tailored to how you actually work.",
+          "role": "Builds the tools and records your business runs on, tailored to how you actually work. Created, cared for, and ready to grow.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -227,18 +227,18 @@
         "You always know what's happening, in plain words",
         "Built to last, not to flip"
       ],
-      "expertise": "How we help you",
+      "expertise": "We create, care for, and scale",
       "networking": {
         "title": "Connectivity & Security",
-        "description": "Reliable connections, security, and storage that keep your business reachable, whatever happens.",
+        "description": "We create reliable connections, security, and storage so you sell every day.",
         "items": [
           "You're always reachable: customers, staff, suppliers",
           "Team conversations that stay between your team",
           "Cameras and access control that actually do their job",
           "Setup that grows as you add locations or people",
-          "No surprise outages at the wrong moment",
+          "Systems cared for, with you every day",
           "Quiet, reliable technology you never think about",
-          "Your records protected, not left out in the open"
+          "Your records protected and always available"
         ]
       },
       "software": {
@@ -249,7 +249,7 @@
           "Tools built around your real processes",
           "A simple interface your customers enjoy using",
           "No re-typing the same thing into three places",
-          "Tools that don't break on a busy Friday",
+          "Tools that answer on a busy Friday",
           "Room to grow without a rebuild",
           "Tools your team can use without a manual"
         ]
@@ -257,12 +257,12 @@
     },
     "contact": {
       "title": "Contact - CROW SYSTEMS",
-      "description": "Something about your business isn't right? Tell us in your own words. A real engineer responds within one business hour.",
+      "description": "Tell us what you want to achieve in your own words. We reply within one business hour.",
       "getInTouch": "Get In Touch",
       "heading": "Contact Us",
-      "description2": "Not sure what's wrong? That's normal. Tell us what's bothering you and we'll help you name it.",
+      "description2": "Tell us what you want to achieve and we'll help you name the first step.",
       "startConversation": "Let's talk",
-      "inquiryDescription": "Tell us what's nagging you. A real engineer responds within one business hour with a plain answer.",
+      "inquiryDescription": "Tell us what you want to achieve. We reply within one business hour with a plain answer.",
       "inquiries": "Inquiries",
       "businessHours": "Business Hours",
       "regions": "Regions Served",
@@ -276,7 +276,7 @@
       "subjectRequired": "Subject is required",
       "messageRequired": "Message is required (min 10 characters)",
       "sending": "Sending...",
-      "success": "Thanks! A real engineer will review your message and get back to you within one business hour.",
+      "success": "Thanks! We'll review your message and get back to you within one business hour.",
       "failed": "Submission failed. Please try again.",
       "draftRestored": "Saved on this device. Resume where you left off anytime.",
       "draftClear": "Clear draft",
@@ -295,23 +295,23 @@
       "monFri": "Mon - Fri: 08:00 - 18:00 PDT",
       "sat": "Sat: 10:00 - 14:00 PDT (On-call only)",
       "regionsText": "México, United States & Canada",
-      "consultingHeading": "Want the full once-over instead?",
-      "consultingLink": "Start with a free Tech Review →"
+      "consultingHeading": "Want to start with a full project instead?",
+      "consultingLink": "Start building with us →"
     },
     "consulting": {
-      "title": "Your Free Tech Review - CROW SYSTEMS",
-      "description": "Tell us what's wrong in your own words: a voice note or a quick form. A real engineer reviews it within one business hour and shows you where the risks are.",
-      "portal": "The Tech Review",
-      "heading": "Tell us what's wrong. We'll find what's hiding.",
-      "description2": "Describe what's bothering you in your own words. Record a quick voice note for the messy details, or use the form. Whichever feels easiest. It's a free 15-minute Tech Review, not an exam.",
+      "title": "Start your project - CROW SYSTEMS",
+      "description": "Tell us what you want to achieve in your own words: a voice note or a quick form. We reply within one business hour with next steps.",
+      "portal": "The First Step",
+      "heading": "Tell us what you want to achieve. We build it with you.",
+      "description2": "Describe what you want to achieve in your own words. Record a quick voice note for the messy details, or use the form. Whichever feels easiest. It's a 15-minute conversation, not an exam.",
       "audioSubmission": "Record a Voice Note",
       "additionalContext": "Anything Else? ",
       "additionalContextOptional": "(Optional)",
-      "placeholder": "Describe what's bothering you or what result you're aiming for...",
+      "placeholder": "Describe what you want to achieve or what result you're aiming for...",
       "submitAudio": "Send Voice Note",
       "uploading": "Uploading...",
       "submitted": "✓ Submitted!",
-      "audioSuccess": "✓ Your voice note has been submitted! We'll review it within 1 business hour.",
+      "audioSuccess": "✓ Your voice note has been submitted! We'll listen and reply within 1 business hour.",
       "recordDeleteLabel": "Delete recording",
       "recordStartLabel": "Start recording",
       "recordStopLabel": "Stop recording",
@@ -335,7 +335,7 @@
         "email": "Email",
         "emailPlaceholder": "j.doe@acme.com",
         "phone": "Phone",
-        "problem": "What do you need to solve?",
+        "problem": "What do you want to achieve?",
         "goals": "What would success look like?",
         "budget": "Budget Range",
         "submit": "Send Request",
@@ -348,7 +348,7 @@
         "companyRequired": "Company name is required",
         "emailRequired": "Valid email required",
         "emailInvalid": "Enter a valid email address (e.g., name@domain.com)",
-        "problemRequired": "Please select what you need to solve",
+        "problemRequired": "Please select what you want to achieve",
         "phoneRequired": "Phone number is required",
         "phoneInvalid": "Enter a valid phone number (e.g., +1 555 000 0000)",
         "descriptionMin": "Describe your project in at least 10 characters"
@@ -370,10 +370,10 @@
         "VALIDATION_DESCRIPTION_MIN": "Describe your project in at least 10 characters"
       },
       "problems": [
-        "What do you need to solve?",
+        "What do you want to achieve?",
         "Get found by more customers",
-        "Update my systems without the headaches",
-        "Stop worrying about going down",
+        "Renew my systems in stages, without stopping my business",
+        "Have cared-for systems with me every day",
         "Put the repetitive work on autopilot",
         "Get a tool that fits my business",
         "Other"
@@ -382,29 +382,29 @@
       "method": "What happens next",
       "steps": [
         {
-          "title": "We take the first look",
-          "desc": "A real engineer reviews what you shared within one business hour."
+          "title": "We listen to your idea",
+          "desc": "We listen to what you shared and reply within one business hour."
         },
         {
-          "title": "The 15-minute Tech Review",
-          "desc": "Together we walk your setup and spot where trouble hides. No pitch, no jargon."
+          "title": "The 15-minute conversation",
+          "desc": "Together we walk through how you work and what you want to achieve, in 15 minutes. No pitch, no jargon."
         },
         {
-          "title": "You get the Tech Plan",
-          "desc": "A one-page Tech Plan with fixed-fee options, in under 2 days. You decide what's next."
+          "title": "You get the Plan",
+          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next."
         }
       ],
       "officeHours": "Office Hours",
       "monFriHours": "Mon - Fri: 9:00 AM - 6:00 PM",
       "satHours": "Saturday: By appointment",
       "consultingEmail": "crow.systemsmx@gmail.com",
-      "consultingSubject": "Tech Review Request",
-      "consultingBody": "Hello, I'd like to schedule the free Tech Review. My name is [name], my company is [company], and I'm interested in discussing [briefly describe your situation].",
+      "consultingSubject": "Project request",
+      "consultingBody": "Hello, I'd like to start a project. My name is [name], my company is [company], and I'm interested in discussing [briefly describe what you want to achieve].",
       "securityTitle": "Your information is secure",
-      "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas stay yours. We'll sign a one-page NDA before the Tech Review if you'd like.",
+      "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas stay yours. We'll sign a one-page NDA before starting if you'd like.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "Managing Partner, Crow Systems",
-      "quote": "We built this process because the real problem is rarely on the spreadsheet. A short conversation shows us what's actually holding your business back, and it usually surprises you too."
+      "quote": "We built this process because the best solution is born from a good conversation. In 15 minutes we understand how you work and what you want to achieve."
     },
     "privacy": {
       "title": "Privacy Policy - CROW SYSTEMS",
@@ -585,12 +585,12 @@
         "hiringBadge": "We're hiring ✦",
         "eyebrow": "Your business, on solid ground",
         "heading": "Technology that makes <em>your business</em> work better",
-        "heroDescription": "More customers find you, nothing breaks at the worst moment, and the tech runs quietly in the background.",
-        "cta": "Start with a free 15-minute Tech Review",
+        "heroDescription": "More customers find you, your systems run quietly, and your team sells more.",
+        "cta": "Start with a 15-minute conversation",
         "service1Title": "Tools That Work Together",
         "service1Desc": "Your systems share data, so nothing is typed twice. No more lost time",
         "service2Title": "Always Open",
-        "service2Desc": "Reliable setup with backups and monitoring, so you're never closed when customers show up",
+        "service2Desc": "Reliable setup with backups and monitoring, so you sell every day when customers show up",
         "service3Title": "Tools Built to Fit You",
         "service3Desc": "Software built around your processes, not a generic package",
         "service4Title": "Smart Tech Choices",
@@ -599,8 +599,8 @@
         "service5Desc": "Updated systems and one set of records. Decisions from real numbers, not guesswork",
         "service6Title": "Put It on Autopilot",
         "service6Desc": "The repetitive chores run themselves while your team does the thinking",
-        "footerHeadline": "We don't just patch problems.<br>We build systems that hold up.",
-        "footerSubheadline": "Start with a free Tech Review. We'll show you the risks in your systems.",
+        "footerHeadline": "We create, care for, and scale.<br>We build systems that hold up.",
+        "footerSubheadline": "Start with a free conversation. We'll show you what we can build with you.",
         "qrLabel": "SCAN ME"
       }
     },
@@ -644,8 +644,8 @@
     "systemsConsulting": {
       "title": "Making Your Tools Talk to Each Other",
       "shortTitle": "Connect Your Systems",
-      "description": "Your team stops losing time between tools that don't talk to each other.",
-      "fullDescription": "Your business likely runs on pieces that don't talk to each other: the ordering system, the accounting software, the inventory sheet. That's where hours and money quietly disappear. We connect those pieces, remove the manual copying, and automate the repetitive parts. You end up with fewer errors, clearer reporting, and a team that spends its time serving customers instead of maintaining spreadsheets.",
+      "description": "We create connections so your team sells more and types less.",
+      "fullDescription": "We create the connections between the pieces of your business: ordering, accounting, and inventory speaking the same language. We remove manual copying and automate the repetitive parts, so your team serves customers and your reports come out on their own.",
       "features": [
         "Your team stops re-typing the same things twice",
         "Your systems are integrated, so data moves without manual copying",
@@ -653,7 +653,7 @@
         "A clear view of which tools to keep, upgrade, or remove",
         "Reliable reporting from consolidated data"
       ],
-      "idealFor": "Businesses where staff re-enter the same data across several tools, teams duplicate each other's work, or reporting depends on stitching spreadsheets together.",
+      "idealFor": "Businesses that want their tools working together: one record, data flowing on its own, and reports without stitching spreadsheets.",
       "technologies": [
         {
           "label": "Systems that talk to each other",
@@ -679,29 +679,29 @@
       "cta": "I want my team to work better"
     },
     "itInfrastructure": {
-      "title": "Keeping Your Business Online",
+      "title": "We care for your systems every day",
       "shortTitle": "Systems Always Online",
-      "description": "Your business stays open through storms, surges, and 3am surprises.",
-      "fullDescription": "Your business depends on servers, networks, storage, and security that most people only notice when they stop working. A surge of customers, a forgotten renewal, or an outage in your region can take you offline at the worst moment. We design and maintain the whole setup: monitoring, automated backups, fast recovery, and security that protects your data. If something does break, we detect it early and fix it before your customers ever notice.",
+      "description": "We care for your systems so you sell every day.",
+      "fullDescription": "We create and care for your business foundation: servers, networks, storage, and security. With monitoring, automated backups, and fast recovery, your systems stay online and your data stays protected. We care for it so you can sell with peace of mind.",
       "features": [
-        "High availability: your business stays online when it matters",
+        "Your business online when it matters, with high availability",
         "Encrypted data, secure storage, and controlled access",
         "Capacity that grows with your business, without rebuilding",
-        "24/7 monitoring with response in under an hour",
-        "Proactive maintenance that prevents failures before they happen"
+        "Monitoring with response in under an hour",
+        "Constant care that keeps everything running"
       ],
-      "idealFor": "Businesses that can't afford downtime even for an afternoon, handle sensitive data, or are growing and need reliable capacity.",
+      "idealFor": "Businesses that sell every day, handle sensitive data, or are growing and want reliable capacity.",
       "technologies": [
         {
           "label": "Always online",
           "term": "AWS, Azure, or Google Cloud servers"
         },
         {
-          "label": "Protected from outages",
+          "label": "Always backed up",
           "term": "Backup and Disaster Recovery"
         },
         {
-          "label": "Protected from attacks",
+          "label": "Secure by design",
           "term": "Cybersecurity and Monitoring"
         },
         {
@@ -709,13 +709,13 @@
           "term": "Linux Administration"
         }
       ],
-      "cta": "I never want to turn a customer away"
+      "cta": "I want to sell every day"
     },
     "softwareSolutions": {
       "title": "Software That Fits You",
       "shortTitle": "Custom Software",
       "description": "Tools that fit your business, not the other way around.",
-      "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We build custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology, so the result is dependable, secure, and easy for both your team and your customers to use.",
+      "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We create custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology, so the result is dependable, secure, and easy for both your team and your customers to use.",
       "features": [
         "Software built around your real processes, not the other way around",
         "Customer portals and interfaces that are simple to use",
@@ -723,7 +723,7 @@
         "Stable systems, tested before every release",
         "Architecture designed to grow with your usage"
       ],
-      "idealFor": "Businesses with unique processes that off-the-shelf tools can't cover, or that need to replace fragile legacy software.",
+      "idealFor": "Businesses with unique processes that off-the-shelf tools can't cover, or that want new tools built for them.",
       "technologies": [
         {
           "label": "Custom web applications",
@@ -745,18 +745,18 @@
       "cta": "I want a tool that works for me"
     },
     "technicalStrategy": {
-      "title": "Clear Tech Decisions, No Regrets",
+      "title": "Clear Decisions to Grow",
       "shortTitle": "Clear Tech Decisions",
-      "description": "Decide on technology with your eyes open, not a coin flip.",
-      "fullDescription": "Every technology decision has long-term consequences, and most owners make them without all the information. We help you weigh build vs. buy, estimate real costs over time, and avoid tools that box you in. The result is a practical roadmap: what to adopt, what to retire, and where to invest next. Straight recommendations based on engineering experience, not trends or sales pitches.",
+      "description": "Decide your technology with clear numbers and a plan.",
+      "fullDescription": "Every technology decision opens or closes future paths. We help you weigh build vs. buy, know what each option really costs over time, and choose tools that leave room to grow. The result is a practical roadmap: what to create, what to keep, and where to invest next. Straight recommendations based on real experience building systems.",
       "features": [
         "You know where to invest and where spending leads nowhere",
         "Direct recommendations on build, buy, or keep as is",
-        "Fewer costly surprises down the road",
-        "Decisions that leave room to grow instead of locking you in",
+        "Clear costs ahead, no surprises",
+        "Decisions that leave room to grow",
         "Tools selected for your actual situation, not for the sales pitch"
       ],
-      "idealFor": "Owners and leaders who make technology decisions without a full in-house technical team.",
+      "idealFor": "Owners and leaders who decide their technology and want a clear plan without a full in-house technical team.",
       "technologies": [
         {
           "label": "A clear plan for your technology",
@@ -767,7 +767,7 @@
           "term": "Tool Evaluation"
         },
         {
-          "label": "Build or buy, without the risk",
+          "label": "Build or buy, with clarity",
           "term": "Build vs. Buy Analysis"
         },
         {
@@ -779,13 +779,13 @@
           "term": "Data Architecture"
         }
       ],
-      "cta": "I want to stop guessing on tech"
+      "cta": "I want to decide with clarity"
     },
     "digitalTransformation": {
       "title": "Modernizing What Matters",
       "shortTitle": "Modernization",
       "description": "Modernize what matters and make decisions based on real numbers.",
-      "fullDescription": "Modernizing doesn't have to mean replacing everything at once. We modernize the systems that matter most and consolidate your data into a single reliable source, so your reports reflect reality and decisions happen in hours instead of weeks. We work in phases, keep risk low, and keep your operations running throughout.",
+      "fullDescription": "Modernizing doesn't have to mean replacing everything at once. We modernize the systems that matter most and consolidate your data into a single reliable source, so your reports reflect reality and decisions happen in hours instead of weeks. We work in phases and keep your operations running throughout.",
       "features": [
         "Decisions backed by consolidated, accurate data",
         "Reports that everyone can trust and understand",
@@ -817,16 +817,16 @@
     "automationConsulting": {
       "title": "Repetitive Work on Autopilot",
       "shortTitle": "Automation",
-      "description": "Put the repetitive work on autopilot, so your team thinks, not copies.",
-      "fullDescription": "Many teams lose hours every week to repetitive work: data entry, file processing, reporting, and manual handoffs between tools. We identify the tasks worth automating and build reliable automated workflows with proven tooling. Your team gets freed from busywork and focuses on the customers and decisions that actually move the business.",
+      "description": "We create automatic flows for repetitive work, so your team thinks, not copies.",
+      "fullDescription": "We create automatic flows for repetitive work: data entry, files, reports, and moves between tools. We find what's worth automating and build it with proven tooling. Your team leaves routine behind and focuses on customers and decisions.",
       "features": [
         "Hours returned to your week",
-        "Fewer human errors in critical processes",
-        "Deployments and updates that run smoothly, automatically",
+        "Critical processes that come out right the first time",
+        "Deployments and updates that run on their own",
         "Data recorded once and synchronized across your systems",
         "Your team focuses on judgment and customer work, not data entry"
       ],
-      "idealFor": "Teams spending excessive hours on repetitive tasks, or businesses that want to grow without hiring proportionally more staff.",
+      "idealFor": "Teams that want to win back hours from repetitive tasks, or businesses that want to grow without hiring proportionally more staff.",
       "technologies": [
         {
           "label": "Tasks that automate themselves",
