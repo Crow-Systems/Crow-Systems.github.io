@@ -7,7 +7,8 @@
     "contact": "/contacto",
     "privacy": "/privacidad",
     "terms": "/terminos",
-    "flyer": "/folleto"
+    "flyer": "/folleto",
+    "poweredBy": "/powered-by"
   },
   "anchors": {
     "team": "equipo",
@@ -602,6 +603,41 @@
         "footerSubheadline": "Empieza con una revisión gratis. Te mostramos los riesgos de tus sistemas.",
         "qrLabel": "ESCANÉAME"
       }
+    },
+    "poweredBy": {
+      "title": "Insignia Con tecnología de CROW SYSTEMS — instálala en un minuto - CROW SYSTEMS",
+      "description": "Copia y pega la insignia accesible Con tecnología de CROW SYSTEMS en tu sitio: variantes clara, oscura y compacta en español e inglés.",
+      "eyebrow": "Insignia de marca",
+      "heading": "Con tecnología de CROW SYSTEMS, en tu sitio en un minuto",
+      "intro": "Una insignia solo de texto, sin JavaScript, sin fuentes ni imágenes. Elige opciones, previsualiza, copia y pega. Enlaza a crowsystems.com.mx con parámetros de atribución.",
+      "previewTitle": "Vista previa",
+      "optionsTitle": "Opciones",
+      "themeLabel": "Tema",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "densityLabel": "Densidad",
+      "densityDefault": "Normal",
+      "densityCompact": "Compacta",
+      "langLabel": "Idioma de la insignia",
+      "langEn": "English",
+      "langEs": "Español",
+      "sourceLabel": "Nombre de tu sitio (utm_source)",
+      "sourcePlaceholder": "mi-sitio",
+      "sourceHelp": "Minúsculas, números y guiones. Solo se usa para estadísticas de atribución.",
+      "snippetTitle": "Fragmento para pegar",
+      "copyButton": "Copiar fragmento",
+      "copied": "Copiado ✓",
+      "copyFallback": "Portapapeles bloqueado — el fragmento quedó seleccionado arriba, cópialo manualmente (Ctrl/Cmd+C).",
+      "copyHint": "Pégalo antes de </body>. Sin configuración.",
+      "frameworkTitle": "Ejemplos por framework",
+      "frameworkHtml": "HTML",
+      "frameworkReact": "React",
+      "frameworkAstro": "Astro",
+      "hostedTitle": "¿Prefieres enlazar la hoja de estilos?",
+      "hostedIntro": "Usa el CSS hospedado en vez del bloque <style> en línea. Mismas reglas, actualización automática.",
+      "hostedCopy": "Copiar etiqueta link",
+      "versionNote": "Los fragmentos llevan un comentario de versión para saber cuándo actualizar.",
+      "a11yNote": "Contraste AA en ambos temas, objetivo táctil de 44px, foco visible, sin movimiento."
     }
   },
   "services": {

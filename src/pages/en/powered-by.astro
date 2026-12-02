@@ -1,0 +1,17 @@
+---
+import { getLocaleData } from "src/locales";
+import DefaultLayout from "../../components/layout/DefaultLayout.astro";
+import PoweredByDocs from "../../components/badge/PoweredByDocs.astro";
+
+const locale = "en";
+const data = getLocaleData(locale);
+---
+
+<DefaultLayout
+  title={data.pages.poweredBy.title}
+  description={data.pages.poweredBy.description}
+  activeNav=""
+  locale={locale}
+>
+  <PoweredByDocs strings={data.pages.poweredBy} locale={locale} />
+</DefaultLayout>

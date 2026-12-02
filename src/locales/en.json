@@ -7,7 +7,8 @@
     "contact": "/en/contact",
     "privacy": "/en/privacy",
     "terms": "/en/terms",
-    "flyer": "/en/flyer"
+    "flyer": "/en/flyer",
+    "poweredBy": "/en/powered-by"
   },
   "anchors": {
     "team": "team",
@@ -602,6 +603,41 @@
         "footerSubheadline": "Start with a free Tech Review. We'll show you the risks in your systems.",
         "qrLabel": "SCAN ME"
       }
+    },
+    "poweredBy": {
+      "title": "Powered by CROW SYSTEMS badge — embed in a minute - CROW SYSTEMS",
+      "description": "Copy-paste the accessible Powered by CROW SYSTEMS badge for your website: light, dark and compact variants in English and Spanish.",
+      "eyebrow": "Brand badge",
+      "heading": "Powered by CROW SYSTEMS, on your site in a minute",
+      "intro": "A text-only badge with no JavaScript, no fonts, and no images. Pick options, preview, copy, paste. It links to crowsystems.com.mx with attribution parameters.",
+      "previewTitle": "Live preview",
+      "optionsTitle": "Options",
+      "themeLabel": "Theme",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "densityLabel": "Density",
+      "densityDefault": "Default",
+      "densityCompact": "Compact",
+      "langLabel": "Badge language",
+      "langEn": "English",
+      "langEs": "Español",
+      "sourceLabel": "Your site name (utm_source)",
+      "sourcePlaceholder": "client-site",
+      "sourceHelp": "Lowercase letters, numbers, dashes. Used only for attribution stats.",
+      "snippetTitle": "Snippet to paste",
+      "copyButton": "Copy snippet",
+      "copied": "Copied ✓",
+      "copyFallback": "Clipboard blocked — the snippet is selected above, copy it manually (Ctrl/Cmd+C).",
+      "copyHint": "Paste before </body>. No setup needed.",
+      "frameworkTitle": "Framework examples",
+      "frameworkHtml": "HTML",
+      "frameworkReact": "React",
+      "frameworkAstro": "Astro",
+      "hostedTitle": "Prefer a stylesheet link?",
+      "hostedIntro": "Use the hosted CSS instead of the inline <style> block. Same rules, auto-updated.",
+      "hostedCopy": "Copy link tag",
+      "versionNote": "Snippets carry a version comment so you know when to refresh.",
+      "a11yNote": "AA contrast in both themes, 44px touch target, visible focus ring, no motion."
     }
   },
   "services": {

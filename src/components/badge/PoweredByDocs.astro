@@ -1,0 +1,444 @@
+---
+import {
+  BADGE_CSS,
+  BADGE_DOCS_URL,
+  BADGE_VERSION,
+  buildAstroExample,
+  buildBadgeAnchor,
+  buildBadgeSnippet,
+  buildReactExample,
+} from "./powered-by";
+
+interface PoweredByStrings {
+  eyebrow: string;
+  heading: string;
+  intro: string;
+  previewTitle: string;
+  optionsTitle: string;
+  themeLabel: string;
+  themeLight: string;
+  themeDark: string;
+  densityLabel: string;
+  densityDefault: string;
+  densityCompact: string;
+  langLabel: string;
+  langEn: string;
+  langEs: string;
+  sourceLabel: string;
+  sourcePlaceholder: string;
+  sourceHelp: string;
+  snippetTitle: string;
+  copyButton: string;
+  copied: string;
+  copyFallback: string;
+  copyHint: string;
+  frameworkTitle: string;
+  frameworkHtml: string;
+  frameworkReact: string;
+  frameworkAstro: string;
+  hostedTitle: string;
+  hostedIntro: string;
+  hostedCopy: string;
+  versionNote: string;
+  a11yNote: string;
+}
+
+interface Props {
+  strings: PoweredByStrings;
+  locale: string;
+}
+
+const { strings: s, locale } = Astro.props;
+const defaultBadgeLang = locale === "en" ? "en" : "es";
+const defaultSource = locale === "en" ? "client-site" : "mi-sitio";
+
+const initialSnippet = buildBadgeSnippet({
+  theme: "light",
+  density: "default",
+  lang: defaultBadgeLang as "en" | "es",
+  source: defaultSource,
+});
+const initialHtml = buildBadgeAnchor({
+  theme: "light",
+  density: "default",
+  lang: defaultBadgeLang as "en" | "es",
+  source: defaultSource,
+});
+const initialReact = buildReactExample({
+  theme: "light",
+  density: "default",
+  lang: defaultBadgeLang as "en" | "es",
+  source: defaultSource,
+});
+const initialAstro = buildAstroExample({
+  theme: "light",
+  density: "default",
+  lang: defaultBadgeLang as "en" | "es",
+  source: defaultSource,
+});
+const hostedTag = `<link rel="stylesheet" href="https://crowsystems.com.mx/badge/powered-by.css">`;
+---
+
+<style set:html={BADGE_CSS} />
+<div class="pb-24 px-6 max-w-4xl mx-auto" data-powered-by-docs>
+  <header class="mb-12">
+    <span
+      class="text-accent font-bold uppercase tracking-widest text-xs mb-2 block"
+      >{s.eyebrow}</span
+    >
+    <h1
+      class="font-heading text-4xl md:text-5xl font-bold text-on-surface tracking-tight mb-4"
+    >
+      {s.heading}
+    </h1>
+    <p class="text-on-surface-variant text-lg leading-relaxed font-body">
+      {s.intro}
+    </p>
+  </header>
+
+  <section aria-labelledby="pb-preview-title" class="mb-10">
+    <h2
+      id="pb-preview-title"
+      class="font-heading text-2xl font-bold text-on-surface mb-4"
+    >
+      {s.previewTitle}
+    </h2>
+    <div
+      id="pb-preview"
+      data-preview-theme="light"
+      class="rounded-2xl border border-outline-variant/30 p-10 flex items-center justify-center bg-white"
+    >
+      <div id="pb-preview-badge" set:html={initialHtml} />
+    </div>
+    <p class="text-sm text-on-surface-variant mt-3 font-body">{s.a11yNote}</p>
+  </section>
+
+  <section aria-labelledby="pb-options-title" class="mb-10">
+    <h2
+      id="pb-options-title"
+      class="font-heading text-2xl font-bold text-on-surface mb-4"
+    >
+      {s.optionsTitle}
+    </h2>
+    <div class="grid gap-6 sm:grid-cols-2">
+      <fieldset class="border border-outline-variant/30 rounded-xl p-4">
+        <legend class="font-body text-sm font-bold px-1">{s.themeLabel}</legend>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-theme"
+            value="light"
+            checked
+            class="accent-current"
+          />
+          {s.themeLight}
+        </label>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-theme"
+            value="dark"
+            class="accent-current"
+          />
+          {s.themeDark}
+        </label>
+      </fieldset>
+      <fieldset class="border border-outline-variant/30 rounded-xl p-4">
+        <legend class="font-body text-sm font-bold px-1">{s.densityLabel}</legend>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-density"
+            value="default"
+            checked
+            class="accent-current"
+          />
+          {s.densityDefault}
+        </label>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-density"
+            value="compact"
+            class="accent-current"
+          />
+          {s.densityCompact}
+        </label>
+      </fieldset>
+      <fieldset class="border border-outline-variant/30 rounded-xl p-4">
+        <legend class="font-body text-sm font-bold px-1">{s.langLabel}</legend>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-lang"
+            value="en"
+            checked={defaultBadgeLang === "en"}
+            class="accent-current"
+          />
+          {s.langEn}
+        </label>
+        <label class="flex items-center gap-2 font-body text-sm py-1">
+          <input
+            type="radio"
+            name="pb-lang"
+            value="es"
+            checked={defaultBadgeLang === "es"}
+            class="accent-current"
+          />
+          {s.langEs}
+        </label>
+      </fieldset>
+      <div class="border border-outline-variant/30 rounded-xl p-4">
+        <label
+          for="pb-source"
+          class="font-body text-sm font-bold block mb-2">{s.sourceLabel}</label
+        >
+        <input
+          id="pb-source"
+          type="text"
+          value={defaultSource}
+          placeholder={s.sourcePlaceholder}
+          maxlength="40"
+          autocomplete="off"
+          spellcheck="false"
+          class="w-full rounded-lg border border-outline-variant/40 px-3 py-2 font-body text-sm bg-transparent"
+        />
+        <p class="font-body text-xs text-on-surface-variant mt-2">{s.sourceHelp}</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pb-snippet-title" class="mb-10">
+    <h2
+      id="pb-snippet-title"
+      class="font-heading text-2xl font-bold text-on-surface mb-4"
+    >
+      {s.snippetTitle}
+    </h2>
+    <pre
+      class="rounded-xl border border-outline-variant/30 bg-surface-container p-4 overflow-x-auto text-xs leading-relaxed"><code id="pb-snippet" set:text={initialSnippet} /></pre>
+    <div class="flex items-center gap-3 mt-3 flex-wrap">
+      <button
+        id="pb-copy"
+        type="button"
+        data-copy-default={s.copyButton}
+        data-copy-done={s.copied}
+        class="bg-primary text-white font-bold px-5 py-3 rounded-xl hover:bg-primary/90 active:scale-[0.98] text-sm"
+      >
+        {s.copyButton}
+      </button>
+      <span class="font-body text-xs text-on-surface-variant">{s.copyHint}</span>
+    </div>
+    <p id="pb-status" role="status" aria-live="polite" class="font-body text-sm mt-2 min-h-[1.5em]"></p>
+  </section>
+
+  <section aria-labelledby="pb-framework-title" class="mb-10">
+    <h2
+      id="pb-framework-title"
+      class="font-heading text-2xl font-bold text-on-surface mb-4"
+    >
+      {s.frameworkTitle}
+    </h2>
+    <div class="space-y-6">
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="font-body text-sm font-bold">{s.frameworkHtml}</h3>
+          <button
+            type="button"
+            data-copy-target="pb-html"
+            data-copy-default={s.copyButton}
+            data-copy-done={s.copied}
+            class="border border-primary text-primary-dark font-bold px-4 py-2 rounded-xl hover:bg-primary/10 text-xs"
+          >
+            {s.copyButton}
+          </button>
+        </div>
+        <pre
+          class="rounded-xl border border-outline-variant/30 bg-surface-container p-4 overflow-x-auto text-xs leading-relaxed"><code id="pb-html" set:text={initialHtml} /></pre>
+      </div>
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="font-body text-sm font-bold">{s.frameworkReact}</h3>
+          <button
+            type="button"
+            data-copy-target="pb-react"
+            data-copy-default={s.copyButton}
+            data-copy-done={s.copied}
+            class="border border-primary text-primary-dark font-bold px-4 py-2 rounded-xl hover:bg-primary/10 text-xs"
+          >
+            {s.copyButton}
+          </button>
+        </div>
+        <pre
+          class="rounded-xl border border-outline-variant/30 bg-surface-container p-4 overflow-x-auto text-xs leading-relaxed"><code id="pb-react" set:text={initialReact} /></pre>
+      </div>
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="font-body text-sm font-bold">{s.frameworkAstro}</h3>
+          <button
+            type="button"
+            data-copy-target="pb-astro"
+            data-copy-default={s.copyButton}
+            data-copy-done={s.copied}
+            class="border border-primary text-primary-dark font-bold px-4 py-2 rounded-xl hover:bg-primary/10 text-xs"
+          >
+            {s.copyButton}
+          </button>
+        </div>
+        <pre
+          class="rounded-xl border border-outline-variant/30 bg-surface-container p-4 overflow-x-auto text-xs leading-relaxed"><code id="pb-astro" set:text={initialAstro} /></pre>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pb-hosted-title" class="mb-10">
+    <h2
+      id="pb-hosted-title"
+      class="font-heading text-2xl font-bold text-on-surface mb-4"
+    >
+      {s.hostedTitle}
+    </h2>
+    <p class="font-body text-sm text-on-surface-variant mb-3">{s.hostedIntro}</p>
+    <pre
+      class="rounded-xl border border-outline-variant/30 bg-surface-container p-4 overflow-x-auto text-xs leading-relaxed"><code id="pb-hosted" set:text={hostedTag} /></pre>
+    <div class="mt-3">
+      <button
+        id="pb-copy-hosted"
+        type="button"
+        data-copy-default={s.hostedCopy}
+        data-copy-done={s.copied}
+        class="border border-primary text-primary-dark font-bold px-4 py-2 rounded-xl hover:bg-primary/10 text-xs"
+      >
+        {s.hostedCopy}
+      </button>
+    </div>
+    <p class="font-body text-xs text-on-surface-variant mt-3">{s.versionNote} v{BADGE_VERSION} — {BADGE_DOCS_URL}</p>
+  </section>
+</div>
+
+<script is:inline data-pb-fallback={s.copyFallback} data-pb-copied={s.copied}>
+  (() => {
+    const root = document.querySelector("[data-powered-by-docs]");
+    if (!root || root.dataset.pbInit === "1") return;
+    root.dataset.pbInit = "1";
+    const script = document.querySelector("script[data-pb-fallback]");
+    const FALLBACK = script?.dataset.pbFallback ?? "Copy manually.";
+    const $ = (id) => document.getElementById(id);
+    const preview = $("pb-preview");
+    const badge = $("pb-preview-badge");
+    const snippet = $("pb-snippet");
+    const status = $("pb-status");
+    const sourceInput = $("pb-source");
+    const htmlCode = $("pb-html");
+    const reactCode = $("pb-react");
+    const astroCode = $("pb-astro");
+
+    const sanitize = (v) => {
+      const s = String(v ?? "")
+        .trim()
+        .toLowerCase()
+        .replace(/[\s_]+/g, "-")
+        .replace(/[^a-z0-9-]/g, "")
+        .replace(/-+/g, "-")
+        .replace(/^-|-$/g, "")
+        .slice(0, 40);
+      return /^[a-z0-9-]{1,40}$/.test(s) ? s : "client-site";
+    };
+    const checked = (name) => {
+      const el = root.querySelector(`input[name="${name}"]:checked`);
+      return el ? el.value : null;
+    };
+    const labelFor = (lang) =>
+      lang === "es" ? "con tecnología de" : "powered by";
+    const hrefFor = (source) => {
+      const p = new URLSearchParams({
+        utm_source: sanitize(source),
+        utm_medium: "badge",
+        utm_campaign: "powered-by",
+      });
+      return `https://crowsystems.com.mx/?${p.toString()}`;
+    };
+    const anchorFor = (o) => {
+      const href = hrefFor(o.source).replace(/&/g, "&amp;");
+      return `<a class="cs-powered-by" href="${href}" target="_blank" rel="noopener noreferrer" data-umami-event="powered-by-badge-click" data-cs-theme="${o.theme}" data-cs-density="${o.density}" lang="${o.lang}"><span>${labelFor(o.lang)}</span>&nbsp;<strong>CROW SYSTEMS</strong></a>`;
+    };
+    const reactFor = (o) =>
+      anchorFor(o)
+        .replace(/&amp;/g, "&")
+        .replace("class=", "className=");
+    const snippetFor = (o) =>
+      `<!-- Powered by CROW SYSTEMS v${"1.0.0"} — https://crowsystems.com.mx/powered-by -->\n<style>${document.querySelector("[data-powered-by-docs] style")?.textContent ?? ""}</style>\n${anchorFor(o)}`;
+
+    const options = () => ({
+      theme: checked("pb-theme") === "dark" ? "dark" : "light",
+      density: checked("pb-density") === "compact" ? "compact" : "default",
+      lang: checked("pb-lang") === "es" ? "es" : "en",
+      source: sourceInput ? sourceInput.value : "",
+    });
+
+    const render = () => {
+      const o = options();
+      const anchor = anchorFor(o);
+      if (badge) badge.innerHTML = anchor;
+      if (preview) {
+        preview.dataset.previewTheme = o.theme;
+        preview.classList.toggle("bg-white", o.theme === "light");
+        preview.classList.toggle("bg-slate-900", o.theme === "dark");
+      }
+      if (snippet) snippet.textContent = snippetFor(o);
+      if (htmlCode) htmlCode.textContent = anchor;
+      if (reactCode) reactCode.textContent = reactFor(o);
+      if (astroCode) astroCode.textContent = anchor;
+    };
+
+    const flash = (btn) => {
+      const done = btn.dataset.copyDone;
+      const orig = btn.dataset.copyDefault || btn.textContent;
+      btn.textContent = done;
+      setTimeout(() => {
+        btn.textContent = orig;
+      }, 2000);
+    };
+
+    const copyText = async (text, btn) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        if (status) status.textContent = btn.dataset.copyDone || "";
+        flash(btn);
+        return true;
+      } catch {
+        if (status) status.textContent = FALLBACK;
+        return false;
+      }
+    };
+
+    root.addEventListener("change", render);
+    root.addEventListener("input", (e) => {
+      if (e.target === sourceInput) render();
+    });
+    $("pb-copy")?.addEventListener("click", (e) => {
+      const btn = e.currentTarget;
+      const text = snippet?.textContent ?? "";
+      copyText(text, btn).then((ok) => {
+        if (!ok) {
+          const range = document.createRange();
+          range.selectNodeContents(snippet);
+          const sel = getSelection();
+          sel?.removeAllRanges();
+          sel?.addRange(range);
+        }
+      });
+    });
+    root.querySelectorAll("[data-copy-target]")?.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const code = document.getElementById(btn.dataset.copyTarget);
+        if (code) copyText(code.textContent ?? "", btn);
+      });
+    });
+    $("pb-copy-hosted")?.addEventListener("click", (e) => {
+      const code = $("pb-hosted");
+      if (code) copyText(code.textContent ?? "", e.currentTarget);
+    });
+    render();
+  })();
+</script>
