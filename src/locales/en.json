@@ -132,7 +132,7 @@
     },
     "services": {
       "title": "Services: from a voice note to working systems - CROW SYSTEMS",
-      "description": "Send an audio and get it back in writing. We create, care for, and scale your systems, all explained in plain words.",
+      "description": "Send an audio and get scope and price in writing. We create, care for, and scale your systems, all explained in plain words.",
       "hero": {
         "subtitle": "Create · Care · Scale",
         "title": "Your systems, built for you,<br />cared for and ready to grow",
@@ -142,7 +142,7 @@
         "title": "From audio to working systems",
         "steps": [
           {
-            "title": "Send an audio, get writing back",
+            "title": "Send an audio, get scope and price",
             "description": "One audio in, one written document back. We reply within one business hour."
           },
           {
@@ -150,14 +150,14 @@
             "description": "We walk through how you work today and what you want to achieve, in 15 minutes, in your words."
           },
           {
-            "title": "You get the Plan",
-            "description": "A one-page Plan: what we'll build, how we'll care for it, and what it costs, all in under 2 days. You decide from there."
+            "title": "You approve it first",
+            "description": "Everything in writing on one page: what we'll build, how we'll care for it, and what it costs, signed by the person who builds it, all in under 2 days. You decide from there."
           }
         ]
       },
       "cta": {
-        "title": "Bring the idea<br />and leave with the plan",
-        "description": "Talk for 5 minutes, get a Plan in 2 days. No commitment.",
+        "title": "Bring the idea<br />and leave knowing what it costs",
+        "description": "Talk for 5 minutes, get what's next in writing in 2 days, signed by the person who builds it. No commitment.",
         "startConsultation": "Send your audio"
       },
       "included": "What you get",

@@ -132,7 +132,7 @@
     },
     "services": {
       "title": "Servicios: del audio a sistemas que aguantan - CROW SYSTEMS",
-      "description": "Manda un audio y recíbelo por escrito. Creamos, cuidamos y escalamos tus sistemas, todo explicado en palabras sencillas.",
+      "description": "Manda un audio y recibe alcance y precio por escrito. Creamos, cuidamos y escalamos tus sistemas, todo explicado en palabras sencillas.",
       "hero": {
         "subtitle": "Creamos · Cuidamos · Escalamos",
         "title": "Tus sistemas a tu medida,<br />cuidados y listos para crecer",
@@ -142,7 +142,7 @@
         "title": "Del audio a sistemas que trabajan",
         "steps": [
           {
-            "title": "Manda un audio, recíbelo por escrito",
+            "title": "Manda un audio, recibe alcance y precio",
             "description": "Un audio enviado es un documento por escrito. Te respondemos en una hora hábil."
           },
           {
@@ -150,14 +150,14 @@
             "description": "Recorremos contigo cómo trabajas hoy y qué quieres lograr, en 15 minutos, en tus palabras."
           },
           {
-            "title": "Recibes el Plan",
-            "description": "Un Plan de una página: qué construiremos, cómo lo cuidaremos y cuánto cuesta, en menos de 2 días. Tú decides el siguiente paso."
+            "title": "Lo apruebas primero",
+            "description": "Todo por escrito en una página: qué construiremos, cómo lo cuidaremos y cuánto cuesta, firmado por quien lo construye, en menos de 2 días. Tú decides el siguiente paso."
           }
         ]
       },
       "cta": {
-        "title": "Trae la idea<br />y llévate el plan",
-        "description": "Hablas 5 minutos, recibes un Plan en 2 días. Sin compromiso.",
+        "title": "Trae la idea<br />y llévate qué cuesta",
+        "description": "Hablas 5 minutos, recibes por escrito qué sigue en 2 días, firmado por quien lo construye. Sin compromiso.",
         "startConsultation": "Mandar mi audio"
       },
       "included": "Qué obtienes",
