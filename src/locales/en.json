@@ -321,11 +321,11 @@
       "consultingLink": "Tell us what you want to achieve →"
     },
     "consulting": {
-      "title": "Send audio, get it in writing - CROW SYSTEMS",
-      "description": "Send one audio and get it back in writing. We reply within one business hour.",
+      "title": "Send audio, get scope and price - CROW SYSTEMS",
+      "description": "Send one audio and get scope and price in writing. We reply within one business hour.",
       "portal": "Your idea, in writing",
-      "heading": "Talk.<br />We'll put it in writing.",
-      "description2": "Send one audio and get back a document your business can build on. Prefer typing? The short form works the same. Reply within 1 business hour, one-page Plan in under 2 days.",
+      "heading": "Record your audio.<br />Get scope and price.",
+      "description2": "Send one audio and get a clear summary by email, with scope and price calculated for your case, for you to approve. Prefer typing? The short form works the same. Reply within 1 business hour, and you approve it in under 2 days, signed by the person who builds it.",
       "audioSubmission": "Record a Voice Note",
       "additionalContext": "Anything Else? ",
       "additionalContextOptional": "(Optional)",
@@ -412,8 +412,8 @@
           "desc": "Together we walk through how you work and what you want to achieve, and we show you what can run on its own. In 15 minutes, in your words."
         },
         {
-          "title": "You get the Plan",
-          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next."
+          "title": "You approve it first",
+          "desc": "Fixed-fee options in writing, in under 2 days. You decide what's next."
         }
       ],
       "officeHours": "Office Hours",

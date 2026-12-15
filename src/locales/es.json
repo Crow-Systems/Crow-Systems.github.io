@@ -321,11 +321,11 @@
       "consultingLink": "Cuéntanos qué quieres lograr →"
     },
     "consulting": {
-      "title": "Manda un audio, recíbelo por escrito - CROW SYSTEMS",
-      "description": "Manda un audio y recíbelo por escrito. Te respondemos en una hora hábil.",
+      "title": "Manda un audio, recibe alcance y precio - CROW SYSTEMS",
+      "description": "Manda un audio y recibe alcance y precio por escrito. Te respondemos en una hora hábil.",
       "portal": "Tu idea, por escrito",
-      "heading": "Habla.<br />Nosotros lo ponemos por escrito.",
-      "description2": "Manda un audio y recibe un documento sobre el que tu negocio puede construir. ¿Prefieres escribir? El formulario breve funciona igual. Respuesta en una hora hábil, Plan de una página en menos de 2 días.",
+      "heading": "Graba tu audio.<br />Recibe alcance y precio.",
+      "description2": "Manda un audio y recibe un resumen claro por correo, con alcance y precio calculados para tu caso, para que lo apruebes. ¿Prefieres escribir? El formulario breve funciona igual. Respuesta en una hora hábil, y lo apruebas en menos de 2 días, firmado por quien lo construye.",
       "audioSubmission": "Grabar un Audio",
       "additionalContext": "¿Algo más? ",
       "additionalContextOptional": "(Opcional)",
@@ -410,8 +410,8 @@
           "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, y te mostramos qué puede trabajar solo. En 15 minutos, en tus palabras."
         },
         {
-          "title": "Recibes el Plan",
-          "desc": "Un Plan de una página con opciones de tarifa fija, en menos de 2 días. Tú decides qué sigue."
+          "title": "Lo apruebas primero",
+          "desc": "Opciones de tarifa fija por escrito, en menos de 2 días. Tú decides qué sigue."
         }
       ],
       "officeHours": "Horario de Atención",
