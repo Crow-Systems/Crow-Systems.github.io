@@ -76,7 +76,7 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Send audio, get scope and price",
-      "description": "Record a voice note about what you want to achieve and get a clear summary by email, with scope and price calculated for your case. Reply within 1 business hour, and you approve it in under 2 days, signed by the person who builds it.",
+      "description": "Record a voice note about what you want to achieve and get a clear summary by email, with scope and price. Reply within 1 business hour, and you approve it in under 2 days, signed by the person who builds it.",
       "subtitle": "Custom systems for growing businesses",
       "hero": {
         "title": "Owners who build,<br />price in writing",
@@ -115,7 +115,7 @@
           },
           {
             "title": "We write",
-            "desc": "You get it back in writing, with scope and price."
+            "desc": "Get it back in a clear summary, with scope and price."
           },
           {
             "title": "We build",

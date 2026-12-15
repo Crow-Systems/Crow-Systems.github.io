@@ -76,7 +76,7 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Manda un audio, recibe alcance y precio",
-      "description": "Graba un audio sobre lo que quieres lograr y recibe un resumen claro por correo, con alcance y precio calculados para tu caso. Respondemos en una hora hábil, y lo apruebas en menos de 2 días, firmado por quien lo construye.",
+      "description": "Graba un audio sobre lo que quieres lograr y recibe un resumen claro por correo, con alcance y precio. Respondemos en una hora hábil, y lo apruebas en menos de 2 días, firmado por quien lo construye.",
       "subtitle": "Sistemas a tu medida para negocios en crecimiento",
       "hero": {
         "title": "Dueños que construyen,<br />precio por escrito",
@@ -115,7 +115,7 @@
           },
           {
             "title": "Escribimos",
-            "desc": "Lo recibes por escrito, con alcance y precio."
+            "desc": "Recíbelo en un resumen claro, con alcance y precio."
           },
           {
             "title": "Construimos",
