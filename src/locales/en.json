@@ -176,6 +176,10 @@
             "answer": "Just your voice: one audio is enough to start. Nothing to prepare. Reply within one business hour."
           },
           {
+            "question": "What exactly do I get?",
+            "answer": "A clear summary by email: what we understood from your audio, with scope and price, ready for you to approve."
+          },
+          {
             "question": "What if I don't know anything about technology?",
             "answer": "Perfect. That's our job. We create the technical side and leave it working on its own for you. We explain it in plain words, and your audio comes back in writing. Tell us what you want to achieve and we build it with you."
           },
@@ -185,7 +189,7 @@
           },
           {
             "question": "What happens after the first contact?",
-            "answer": "We confirm your audio and start putting it in writing, invite you to a 15-minute conversation, and hand you a one-page Plan with your options and prices in under 2 days. No commitment. You decide the next step."
+            "answer": "We confirm your audio and start putting it in writing, invite you to a 15-minute conversation, and hand you your options and prices in writing in under 2 days, signed by the person who builds it. No commitment. You decide the next step."
           },
           {
             "question": "Do you work with businesses outside Mexico?",

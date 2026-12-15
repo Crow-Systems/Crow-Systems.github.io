@@ -176,6 +176,10 @@
             "answer": "Solo tu voz: un audio basta para empezar. No tienes que preparar nada. Respuesta en una hora hábil."
           },
           {
+            "question": "¿Qué recibo exactamente?",
+            "answer": "Un resumen claro por correo: qué entendimos de tu audio, con alcance y precio, listo para que lo apruebes."
+          },
+          {
             "question": "¿Y si no sé nada de tecnología?",
             "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y la dejamos trabajando sola para ti. Te la explicamos en palabras sencillas, y tu audio regresa por escrito. Cuéntanos qué quieres lograr y lo construimos contigo."
           },
@@ -185,7 +189,7 @@
           },
           {
             "question": "¿Qué pasa después del primer contacto?",
-            "answer": "Confirmamos tu audio y empezamos a ponerlo por escrito, te invitamos a una conversación de 15 minutos y te entregamos un Plan de una página con tus opciones y precios, en menos de 2 días. Sin compromiso. Tú decides el siguiente paso."
+            "answer": "Confirmamos tu audio y empezamos a ponerlo por escrito, te invitamos a una conversación de 15 minutos y te entregamos tus opciones y precios por escrito, en menos de 2 días, firmado por quien lo construye. Sin compromiso. Tú decides el siguiente paso."
           },
           {
             "question": "¿Trabajan con negocios fuera de México?",
