@@ -60,7 +60,7 @@
     "about": "About",
     "consulting": "Consulting",
     "contact": "Contact",
-    "getStarted": "Get Started"
+    "getStarted": "Send your audio"
   },
   "footer": {
     "copyright": "© 2024 Crow Systems. Technology that works so your business can grow.",
@@ -75,13 +75,13 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - We create, care for, and scale your business systems",
-      "description": "We create tools built for you, keep them secure and online, and ready them to grow with you. They run on their own so you can sell. Plain words, no jargon, no lock-in.",
-      "subtitle": "We create, care for, and scale your technology",
+      "title": "CROW SYSTEMS - Send audio, get it in writing",
+      "description": "Record a voice note about what you want to achieve and get it back in writing, with scope and price. Reply within 1 business hour, one-page Plan in under 2 days.",
+      "subtitle": "Custom systems for growing businesses",
       "hero": {
-        "title": "Technology that works for you,<br />while your business grows",
+        "title": "Send an audio,<br />get it in writing",
         "description": "Your website and tools shape how customers see you and how much you sell. We create them for you, keep them online, and ready them to grow with you: they run on their own so you can sell. We explain everything in plain words: you'll always know what's there, how it's used, and what's next.",
-        "startConsultation": "I want to build with you",
+        "startConsultation": "Send your audio",
         "exploreServices": "See what we do"
       },
       "stats": {
@@ -93,12 +93,12 @@
         "triage": {
           "value": "< 1hr",
           "label": "Response in under 1 hour",
-          "desc": "You talk directly with the owner who built your system, no queues"
+          "desc": "You talk directly with the owner who built your system"
         },
         "team": {
           "value": "2 Owners",
           "label": "The builders answer",
-          "desc": "No account managers, no handoffs, no wasted time"
+          "desc": "The builders answer your call themselves"
         },
         "lockin": {
           "value": "No lock-in",
@@ -106,31 +106,48 @@
           "desc": "Your keys, your house: systems that run on their own while you grow"
         }
       },
+      "howItWorks": {
+        "title": "How we work",
+        "steps": [
+          {
+            "title": "We listen",
+            "desc": "Tell us in your voice what you want to achieve."
+          },
+          {
+            "title": "We write",
+            "desc": "You get it back in writing, with scope and price."
+          },
+          {
+            "title": "We build",
+            "desc": "We create, care for, and scale what you approved."
+          }
+        ]
+      },
       "cta": {
-        "title": "Ready for systems<br />built for you?",
-        "description": "Tell us what you want to achieve in your own words: a voice note, a short form, or an email. We reply within one business hour with next steps and a clear plan. No commitment.",
-        "consultation": "I want to build with you",
+        "title": "What if your idea<br />arrived with a plan?",
+        "description": "Send your audio and get it back in writing, plus a Plan in under 2 days. No commitment.",
+        "consultation": "Send your audio",
         "services": "Meet the team"
       }
     },
     "services": {
-      "title": "Services: we create, care for, and scale your systems - CROW SYSTEMS",
-      "description": "We create tools built for you, keep them secure and online, and ready them to grow. They run on their own so your team can sell. All explained in plain words.",
+      "title": "Services: from a voice note to working systems - CROW SYSTEMS",
+      "description": "Send an audio and get it back in writing. We create, care for, and scale your systems, all explained in plain words.",
       "hero": {
         "subtitle": "Create · Care · Scale",
         "title": "Your systems, built for you,<br />cared for and ready to grow",
-        "description": "We don't sell gadgets or make promises we can't keep. We build the tools your business runs on, keep them secure and online, and ready them to grow with you. Plain words: you always know what you have, how it's used, and what's next."
+        "description": "We build the tools your business runs on, keep them secure and online, and ready them to grow with you. Plain words: you always know what you have, how it's used, and what's next."
       },
       "process": {
-        "title": "How we create with you",
+        "title": "From audio to working systems",
         "steps": [
           {
-            "title": "Tell us what you want to achieve",
-            "description": "In your own words: a voice note, a quick form, or an email. We reply within one business hour."
+            "title": "Send an audio, get writing back",
+            "description": "One audio in, one written document back. We reply within one business hour."
           },
           {
             "title": "The 15-minute conversation",
-            "description": "We walk through how you work today and what you want to achieve, in 15 minutes. No sales pitch, no jargon."
+            "description": "We walk through how you work today and what you want to achieve, in 15 minutes, in your words."
           },
           {
             "title": "You get the Plan",
@@ -139,9 +156,9 @@
         ]
       },
       "cta": {
-        "title": "Start with something built<br />for you",
-        "description": "Tell us what you want to achieve in your own words: a voice note, a short form, or an email. We reply within one business hour with next steps and a clear plan.",
-        "startConsultation": "I want to build with you"
+        "title": "Bring the idea<br />and leave with the plan",
+        "description": "Talk for 5 minutes, get a Plan in 2 days. No commitment.",
+        "startConsultation": "Send your audio"
       },
       "included": "What you get",
       "idealFor": "Who it fits",
@@ -152,23 +169,23 @@
         "items": [
           {
             "question": "How fast do you respond?",
-            "answer": "Within one business hour, directly from the owner who builds your system. No bots, no ticket queues. Send a voice note or form after hours, and you'll hear back the next business morning."
+            "answer": "Within one business hour, directly from the owner who builds your system. Send a voice note or form after hours, and you'll hear back the next business morning."
           },
           {
             "question": "What do I need to get started?",
-            "answer": "Just your own words. A voice note, a one-minute form, or an email. No documents, no specs, no prep. We ask whatever we need during the conversation."
+            "answer": "Just your voice: one audio is enough to start. Nothing to prepare. Reply within one business hour."
           },
           {
             "question": "What if I don't know anything about technology?",
-            "answer": "Perfect. That's our job. We create the technical side and leave it working on its own for you. We explain it in plain words. Tell us what you want to achieve and we build it with you."
+            "answer": "Perfect. That's our job. We create the technical side and leave it working on its own for you. We explain it in plain words, and your audio comes back in writing. Tell us what you want to achieve and we build it with you."
           },
           {
             "question": "Who actually does the work?",
-            "answer": "The two owners. No account managers, no handoffs: the person who takes your call is the person who creates and cares. You always know who builds your technology."
+            "answer": "The two owners. The person who takes your call is the person who creates and cares. You always know who builds your technology."
           },
           {
             "question": "What happens after the first contact?",
-            "answer": "We listen to what you shared, invite you to a 15-minute conversation, and hand you a one-page Plan with your options and prices in under 2 days. No commitment. You decide the next step."
+            "answer": "We confirm your audio and start putting it in writing, invite you to a 15-minute conversation, and hand you a one-page Plan with your options and prices in under 2 days. No commitment. You decide the next step."
           },
           {
             "question": "Do you work with businesses outside Mexico?",
@@ -176,7 +193,7 @@
           },
           {
             "question": "Can I cancel at any time?",
-            "answer": "Yes. No retention clauses or hidden commitments: each phase has a clear scope and a clear price, and you decide whether to continue with the next one."
+            "answer": "Yes. Each phase has a clear scope and a clear price, and you decide whether to continue with the next one. No forced lock-in."
           },
           {
             "question": "Do you care for my systems after building?",
@@ -192,9 +209,9 @@
       "title": "About - CROW SYSTEMS",
       "description": "Two owners who create, care for, and scale your business technology, in Mexico, the United States, and Canada.",
       "whoWeAre": "Who We Are",
-      "heading": "Two owners who do the work, with no middlemen",
-      "description1": "Crow Systems was born to build things right from the start. We watched good businesses overpay for software that doesn't fit how they work. One of us creates and cares for your systems: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: no account managers, no handoffs, just the two people who do the work.",
-      "description2": "We work directly with business owners who want real expertise without the big-firm price tag and handoffs. When you call, you get an owner on the line, someone who creates and cares for your systems like their own.",
+      "heading": "Two owners who do the work. You always know who answers.",
+      "description1": "Crow Systems was born to build things right from the start. We watched good businesses overpay for software that doesn't fit how they work. One of us creates and cares for your systems: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: just the two people who do the work.",
+      "description2": "We work directly with business owners who want real expertise. The person who builds your systems is the person who answers. When you call, you get an owner on the line, someone who creates and cares for your systems like their own. Before anything is built, what you asked for exists in writing, and you approve it first.",
       "meetTheTeam": "Meet the team",
       "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who's behind the technology that works for you.",
       "founders": [
@@ -215,7 +232,7 @@
       ],
       "missionVision": "Mission, Vision & Values",
       "mission": "Mission",
-      "missionText": "Growing businesses deserve direct access to the people who own and build their systems. No waiting room, no middlemen, no excuses.",
+      "missionText": "Growing businesses deserve direct access to the people who own and build their systems.",
       "vision": "Vision",
       "visionText": "Technology should be like good plumbing: you never notice it, because it just works. Every business, whatever its size, deserves that.",
       "values": "Values",
@@ -225,7 +242,8 @@
         "Obsessed with what actually holds up",
         "Simple is better than clever",
         "You always know what's happening, in plain words",
-        "Built to last, not to flip"
+        "Written before built — you approve it on paper first",
+        "Built to last."
       ],
       "expertise": "We create, care for, and scale",
       "networking": {
@@ -299,11 +317,11 @@
       "consultingLink": "Tell us what you want to achieve →"
     },
     "consulting": {
-      "title": "Start your project - CROW SYSTEMS",
-      "description": "Tell us what you want to achieve in your own words: a voice note or a quick form. We reply within one business hour with next steps.",
-      "portal": "The First Step",
-      "heading": "Tell us what you want to achieve. We build it with you.",
-      "description2": "Describe what you want to achieve in your own words. Record a quick voice note for the messy details, or use the form. Whichever feels easiest. It's a 15-minute conversation, not an exam.",
+      "title": "Send audio, get it in writing - CROW SYSTEMS",
+      "description": "Send one audio and get it back in writing. We reply within one business hour.",
+      "portal": "Your idea, in writing",
+      "heading": "Talk.<br />We'll put it in writing.",
+      "description2": "Send one audio and get back a document your business can build on. Prefer typing? The short form works the same. Reply within 1 business hour, one-page Plan in under 2 days.",
       "audioSubmission": "Record a Voice Note",
       "additionalContext": "Anything Else? ",
       "additionalContextOptional": "(Optional)",
@@ -311,7 +329,7 @@
       "submitAudio": "Send Voice Note",
       "uploading": "Uploading...",
       "submitted": "✓ Submitted!",
-      "audioSuccess": "✓ Your voice note has been submitted! We'll listen and reply within 1 business hour.",
+      "audioSuccess": "✓ Your audio is in! We'll put it in writing and reply within 1 business hour.",
       "recordDeleteLabel": "Delete recording",
       "recordStartLabel": "Start recording",
       "recordStopLabel": "Stop recording",
@@ -382,16 +400,16 @@
       "method": "What happens next",
       "steps": [
         {
-          "title": "We listen to your idea",
-          "desc": "We listen to what you shared and reply within one business hour."
+          "title": "You send audio, we write it down",
+          "desc": "Get it back in writing, with scope and price. Reply within one business hour."
         },
         {
           "title": "The 15-minute conversation",
-          "desc": "Together we walk through how you work and what you want to achieve, and we show you what can run on its own. In 15 minutes, no pitch, no jargon."
+          "desc": "Together we walk through how you work and what you want to achieve, and we show you what can run on its own. In 15 minutes, in your words."
         },
         {
           "title": "You get the Plan",
-          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next, and your systems start working for you."
+          "desc": "A one-page Plan with fixed-fee options, in under 2 days. You decide what's next."
         }
       ],
       "officeHours": "Office Hours",
@@ -714,10 +732,10 @@
     "softwareSolutions": {
       "title": "Software That Fits You",
       "shortTitle": "Custom Software",
-      "description": "Tools that fit your business, not the other way around.",
+      "description": "Tools that fit your business.",
       "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We create custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology so the result is dependable and secure: they run on their own so your team can sell.",
       "features": [
-        "Software built around your real processes, not the other way around",
+        "Software built around your real processes",
         "Customer portals and interfaces that are simple to use",
         "No manual work inside the system",
         "Stable systems, tested before every release",

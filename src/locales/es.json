@@ -60,7 +60,7 @@
     "about": "Nosotros",
     "consulting": "Consultoría",
     "contact": "Contacto",
-    "getStarted": "Empezar"
+    "getStarted": "Mandar audio"
   },
   "footer": {
     "copyright": "© 2024 Crow Systems. Tecnología que funciona para que tu negocio crezca.",
@@ -75,13 +75,13 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - Creamos, cuidamos y escalamos los sistemas de tu negocio",
-      "description": "Creamos tus herramientas a tu medida, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Trabajan solas para que tú vendas. Te lo explicamos en palabras sencillas, sin tecnicismos ni ataduras.",
-      "subtitle": "Creamos, cuidamos y escalamos tu tecnología",
+      "title": "CROW SYSTEMS - Manda un audio, recíbelo por escrito",
+      "description": "Graba un audio sobre lo que quieres lograr y recíbelo por escrito, con alcance y precio. Respondemos en una hora hábil, Plan de una página en menos de 2 días.",
+      "subtitle": "Sistemas a tu medida para negocios en crecimiento",
       "hero": {
-        "title": "Tecnología que trabaja por ti,<br />mientras tu negocio crece",
+        "title": "Manda un audio,<br />recíbelo por escrito",
         "description": "Tu sitio web y tus herramientas influyen en cómo te ven los clientes y en cuánto vendes. Las creamos a tu medida, las cuidamos para que siempre estén en línea y las preparamos para crecer contigo: trabajan solas para que tú vendas. Te lo explicamos en palabras sencillas: siempre sabrás qué pasa y por qué.",
-        "startConsultation": "Quiero construir con ustedes",
+        "startConsultation": "Mandar mi audio",
         "exploreServices": "Ver qué hacemos"
       },
       "stats": {
@@ -93,12 +93,12 @@
         "triage": {
           "value": "< 1 hr",
           "label": "Respuesta en menos de 1 hora",
-          "desc": "Hablas directo con el dueño que construyó tu sistema, sin filas"
+          "desc": "Hablas directo con el dueño que construyó tu sistema"
         },
         "team": {
           "value": "2 Dueños",
           "label": "Quienes construyen, responden",
-          "desc": "Sin gerentes de cuenta, sin traspasos, sin perder tiempo"
+          "desc": "Quienes construyen responden tu llamada"
         },
         "lockin": {
           "value": "Sin ataduras",
@@ -106,31 +106,48 @@
           "desc": "Tus llaves, tu casa: sistemas que trabajan solos mientras creces"
         }
       },
+      "howItWorks": {
+        "title": "Cómo trabajamos",
+        "steps": [
+          {
+            "title": "Escuchamos",
+            "desc": "Cuéntanos con tu voz lo que quieres lograr."
+          },
+          {
+            "title": "Escribimos",
+            "desc": "Lo recibes por escrito, con alcance y precio."
+          },
+          {
+            "title": "Construimos",
+            "desc": "Creamos, cuidamos y escalamos lo aprobado."
+          }
+        ]
+      },
       "cta": {
-        "title": "¿Listo para tener sistemas<br />hechos a tu medida?",
-        "description": "Cuéntanos qué quieres lograr con tus palabras: un audio, un formulario breve o un correo. Te respondemos en una hora hábil con los siguientes pasos y un plan claro. Sin compromiso.",
-        "consultation": "Quiero construir con ustedes",
+        "title": "¿Y si tu idea llegara<br />con un plan?",
+        "description": "Manda tu audio y recíbelo por escrito, más un Plan en menos de 2 días. Sin compromiso.",
+        "consultation": "Mandar mi audio",
         "services": "Conocer al equipo"
       }
     },
     "services": {
-      "title": "Servicios: creamos, cuidamos y escalamos tus sistemas - CROW SYSTEMS",
-      "description": "Creamos herramientas a tu medida, las mantenemos seguras y en línea, y las preparamos para crecer. Trabajan solas para que tu equipo venda. Todo explicado en palabras sencillas.",
+      "title": "Servicios: del audio a sistemas que aguantan - CROW SYSTEMS",
+      "description": "Manda un audio y recíbelo por escrito. Creamos, cuidamos y escalamos tus sistemas, todo explicado en palabras sencillas.",
       "hero": {
         "subtitle": "Creamos · Cuidamos · Escalamos",
         "title": "Tus sistemas a tu medida,<br />cuidados y listos para crecer",
-        "description": "No vendemos artilugios ni promesas vacías. Construimos las herramientas donde trabaja tu negocio, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Te lo explicamos en palabras sencillas: siempre sabrás qué tienes, cómo se usa y qué sigue."
+        "description": "Construimos las herramientas donde trabaja tu negocio, las mantenemos seguras y en línea, y las preparamos para crecer contigo. Te lo explicamos en palabras sencillas: siempre sabrás qué tienes, cómo se usa y qué sigue."
       },
       "process": {
-        "title": "Cómo creamos contigo",
+        "title": "Del audio a sistemas que trabajan",
         "steps": [
           {
-            "title": "Cuéntanos qué quieres lograr",
-            "description": "Con tus palabras: un audio, un formulario rápido o un correo. Te respondemos en una hora hábil."
+            "title": "Manda un audio, recíbelo por escrito",
+            "description": "Un audio enviado es un documento por escrito. Te respondemos en una hora hábil."
           },
           {
             "title": "La conversación de 15 minutos",
-            "description": "Recorremos contigo cómo trabajas hoy y qué quieres lograr, en 15 minutos. Sin discursos de venta, sin tecnicismos."
+            "description": "Recorremos contigo cómo trabajas hoy y qué quieres lograr, en 15 minutos, en tus palabras."
           },
           {
             "title": "Recibes el Plan",
@@ -139,9 +156,9 @@
         ]
       },
       "cta": {
-        "title": "Empieza con algo construido<br />a tu medida",
-        "description": "Cuéntanos qué quieres lograr con tus palabras: un audio, un formulario breve o un correo. Te respondemos en una hora hábil con los siguientes pasos y un plan claro.",
-        "startConsultation": "Quiero construir con ustedes"
+        "title": "Trae la idea<br />y llévate el plan",
+        "description": "Hablas 5 minutos, recibes un Plan en 2 días. Sin compromiso.",
+        "startConsultation": "Mandar mi audio"
       },
       "included": "Qué obtienes",
       "idealFor": "Para quién es",
@@ -152,23 +169,23 @@
         "items": [
           {
             "question": "¿Cuánto tardan en responder?",
-            "answer": "En una hora hábil, directo del dueño que construye tu sistema. Sin bots, sin filas de tickets. Si escribes fuera de horario, te respondemos la mañana siguiente."
+            "answer": "En una hora hábil, directo del dueño que construye tu sistema. Si escribes fuera de horario, te respondemos la mañana siguiente."
           },
           {
             "question": "¿Qué necesito para empezar?",
-            "answer": "Solo tus palabras. Un audio, un formulario de un minuto o un correo. Sin documentos, sin especificaciones, sin preparación. Nosotros preguntamos lo que necesitemos durante la conversación."
+            "answer": "Solo tu voz: un audio basta para empezar. No tienes que preparar nada. Respuesta en una hora hábil."
           },
           {
             "question": "¿Y si no sé nada de tecnología?",
-            "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y la dejamos trabajando sola para ti. Te la explicamos en palabras sencillas. Cuéntanos qué quieres lograr y lo construimos contigo."
+            "answer": "Perfecto. Ese es nuestro trabajo. Nosotros creamos la parte técnica y la dejamos trabajando sola para ti. Te la explicamos en palabras sencillas, y tu audio regresa por escrito. Cuéntanos qué quieres lograr y lo construimos contigo."
           },
           {
             "question": "¿Quién hace el trabajo real?",
-            "answer": "Los dos dueños. Sin gerentes de cuenta, sin traspasos: la persona que toma tu llamada es la misma que crea y cuida. Siempre sabes quién construye tu tecnología."
+            "answer": "Los dos dueños. La persona que toma tu llamada es la misma que crea y cuida. Siempre sabes quién construye tu tecnología."
           },
           {
             "question": "¿Qué pasa después del primer contacto?",
-            "answer": "Escuchamos lo que compartiste, te invitamos a una conversación de 15 minutos y te entregamos un Plan de una página con tus opciones y precios, en menos de 2 días. Sin compromiso. Tú decides el siguiente paso."
+            "answer": "Confirmamos tu audio y empezamos a ponerlo por escrito, te invitamos a una conversación de 15 minutos y te entregamos un Plan de una página con tus opciones y precios, en menos de 2 días. Sin compromiso. Tú decides el siguiente paso."
           },
           {
             "question": "¿Trabajan con negocios fuera de México?",
@@ -176,7 +193,7 @@
           },
           {
             "question": "¿Puedo cancelar en cualquier momento?",
-            "answer": "Sí. Sin cláusulas de permanencia ni compromisos ocultos: cada fase tiene un alcance y un precio claros, y tú decides si quieres continuar con la siguiente."
+            "answer": "Sí. Cada fase tiene un alcance y un precio claros, y tú decides si quieres continuar con la siguiente. Sin permanencia forzada."
           },
           {
             "question": "¿Cuidan mis sistemas después de construir?",
@@ -192,9 +209,9 @@
       "title": "Nosotros - CROW SYSTEMS",
       "description": "Dos dueños que crean, cuidan y escalan la tecnología de tu negocio, en México, Estados Unidos y Canadá.",
       "whoWeAre": "Quiénes Somos",
-      "heading": "Dos dueños que hacen el trabajo, sin intermediarios",
-      "description1": "Crow Systems nació para construir bien desde el inicio. Vimos negocios buenos pagar de más por software que no se ajusta a cómo trabajan. Uno de nosotros crea y cuida tus sistemas: conexiones, seguridad y respaldos. El otro construye las herramientas y los registros sobre los que corre tu negocio. Juntos, eso es todo lo que un negocio en crecimiento necesita: sin gerentes de cuenta, sin traspasos, solo las dos personas que hacen el trabajo.",
-      "description2": "Trabajamos directo con dueños de negocio que quieren experiencia real, sin el costo ni las vueltas de una gran firma. Cuando llamas, hablas con un dueño, alguien que crea y cuida tus sistemas como si fueran suyos.",
+      "heading": "Dos dueños que hacen el trabajo. Siempre sabes quién responde.",
+      "description1": "Crow Systems nació para construir bien desde el inicio. Vimos negocios buenos pagar de más por software que no se ajusta a cómo trabajan. Uno de nosotros crea y cuida tus sistemas: conexiones, seguridad y respaldos. El otro construye las herramientas y los registros sobre los que corre tu negocio. Juntos, eso es todo lo que un negocio en crecimiento necesita: solo las dos personas que hacen el trabajo.",
+      "description2": "Trabajamos directo con dueños de negocio que quieren experiencia real. La persona que construye tus sistemas es la persona que responde. Cuando llamas, hablas con un dueño, alguien que crea y cuida tus sistemas como si fueran suyos. Antes de construir nada, lo que pediste ya existe por escrito, y tú lo apruebas primero.",
       "meetTheTeam": "Conoce al equipo",
       "meetTheTeamIntro": "Crow Systems son solo dos personas: los dueños.<br>Conócelos y sabrás exactamente quién está detrás de la tecnología que trabaja por ti.",
       "founders": [
@@ -215,7 +232,7 @@
       ],
       "missionVision": "Misión, Visión y Valores",
       "mission": "Misión",
-      "missionText": "Los negocios en crecimiento merecen acceso directo a las personas que son dueñas y construyen sus sistemas. Sin sala de espera, sin intermediarios, sin excusas.",
+      "missionText": "Los negocios en crecimiento merecen acceso directo a las personas que son dueñas y construyen sus sistemas.",
       "vision": "Visión",
       "visionText": "La tecnología debería ser como una buena plomería: no la notas, porque simplemente funciona. Todo negocio, sin importar su tamaño, lo merece.",
       "values": "Valores",
@@ -225,7 +242,8 @@
         "Obsesión por lo que de verdad aguanta",
         "Simple es mejor que ingenioso",
         "Siempre sabes lo que pasa, en palabras sencillas",
-        "Construido para durar, no para vender"
+        "Primero por escrito: lo apruebas en papel antes de pagar",
+        "Construido para durar."
       ],
       "expertise": "Creamos, cuidamos y escalamos",
       "networking": {
@@ -299,11 +317,11 @@
       "consultingLink": "Cuéntanos qué quieres lograr →"
     },
     "consulting": {
-      "title": "Empieza tu proyecto - CROW SYSTEMS",
-      "description": "Cuéntanos qué quieres lograr con tus palabras: un audio o un formulario rápido. Te respondemos en una hora hábil con los siguientes pasos.",
-      "portal": "El Primer Paso",
-      "heading": "Cuéntanos qué quieres lograr. Lo construimos contigo.",
-      "description2": "Describe qué quieres lograr con tus palabras. Graba un audio rápido para los detalles difíciles de escribir, o usa el formulario. Lo que te sea más cómodo. Es una conversación de 15 minutos, no un examen.",
+      "title": "Manda un audio, recíbelo por escrito - CROW SYSTEMS",
+      "description": "Manda un audio y recíbelo por escrito. Te respondemos en una hora hábil.",
+      "portal": "Tu idea, por escrito",
+      "heading": "Habla.<br />Nosotros lo ponemos por escrito.",
+      "description2": "Manda un audio y recibe un documento sobre el que tu negocio puede construir. ¿Prefieres escribir? El formulario breve funciona igual. Respuesta en una hora hábil, Plan de una página en menos de 2 días.",
       "audioSubmission": "Grabar un Audio",
       "additionalContext": "¿Algo más? ",
       "additionalContextOptional": "(Opcional)",
@@ -311,7 +329,7 @@
       "submitAudio": "Enviar Audio",
       "uploading": "Subiendo...",
       "submitted": "✓ ¡Enviado!",
-      "audioSuccess": "✓ ¡Tu audio ha sido enviado! Lo escucharemos y te responderemos dentro de 1 hora hábil.",
+      "audioSuccess": "✓ ¡Tu audio ya está con nosotros! Lo pondremos por escrito y te responderemos dentro de 1 hora hábil.",
       "recordDeleteLabel": "Eliminar grabación",
       "recordStartLabel": "Iniciar grabación",
       "recordStopLabel": "Detener grabación",
@@ -380,16 +398,16 @@
       "method": "Qué sigue",
       "steps": [
         {
-          "title": "Escuchamos tu idea",
-          "desc": "Escuchamos lo que compartiste y te respondemos en una hora hábil."
+          "title": "Tú mandas el audio, nosotros lo escribimos",
+          "desc": "Recíbelo por escrito, con alcance y precio. Respuesta en una hora hábil."
         },
         {
           "title": "La conversación de 15 minutos",
-          "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, y te mostramos qué puede trabajar solo. En 15 minutos, sin ofertas ni tecnicismos."
+          "desc": "Recorremos contigo cómo trabajas y qué quieres lograr, y te mostramos qué puede trabajar solo. En 15 minutos, en tus palabras."
         },
         {
           "title": "Recibes el Plan",
-          "desc": "Un Plan de una página con opciones de tarifa fija, en menos de 2 días. Tú decides qué sigue y tus sistemas empiezan a trabajar por ti."
+          "desc": "Un Plan de una página con opciones de tarifa fija, en menos de 2 días. Tú decides qué sigue."
         }
       ],
       "officeHours": "Horario de Atención",
@@ -588,7 +606,7 @@
         "heroDescription": "Más clientes te encuentran, tus sistemas trabajan en silencio y tu equipo vende más.",
         "cta": "Empieza con una conversación de 15 minutos",
         "service1Title": "Herramientas que trabajan juntas",
-        "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces. Sin tiempo perdido",
+        "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces.",
         "service2Title": "Siempre Abierto",
         "service2Desc": "Un sistema confiable, con respaldos y monitoreo, para que vendas todos los días",
         "service3Title": "Herramientas a Tu Medida",
@@ -596,7 +614,7 @@
         "service4Title": "Decisiones Inteligentes",
         "service4Desc": "Evaluamos opciones y costos antes de que te comprometas. Sin sorpresas después",
         "service5Title": "Moderniza lo que Importa",
-        "service5Desc": "Sistemas actualizados y un solo registro de la verdad. Decisiones con números reales, no corazonadas",
+        "service5Desc": "Sistemas actualizados y un solo registro de la verdad. Decisiones con números reales.",
         "service6Title": "Ponlo en Piloto Automático",
         "service6Desc": "Las tareas repetitivas corren solas mientras tu equipo piensa",
         "footerHeadline": "Creamos, cuidamos y escalamos.<br>Construimos sistemas que aguantan.",
@@ -668,7 +686,7 @@
           "term": "Integración de Datos"
         },
         {
-          "label": "En la nube, no en tu oficina",
+          "label": "En la nube",
           "term": "Migración a la Nube"
         },
         {
@@ -714,10 +732,10 @@
     "softwareSolutions": {
       "title": "Software a tu medida",
       "shortTitle": "Software a tu medida",
-      "description": "Herramientas a la medida de tu negocio, no al revés.",
+      "description": "Herramientas a la medida de tu negocio.",
       "fullDescription": "El software genérico rara vez se ajusta a cómo funciona tu negocio. Creamos aplicaciones web y herramientas internas a la medida de tus procesos: portales para clientes, tableros, sistemas internos e integraciones. Usamos tecnología moderna y comprobada para que el resultado sea confiable y seguro: trabajan solas para que tu equipo venda.",
       "features": [
-        "Software construido alrededor de tus procesos reales, no al revés",
+        "Software construido alrededor de tus procesos reales",
         "Portales e interfaces sencillos para tus clientes",
         "Sin trabajo manual dentro del sistema",
         "Sistemas estables, probados antes de cada actualización",
