@@ -75,11 +75,11 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - Manda un audio, recíbelo por escrito",
-      "description": "Graba un audio sobre lo que quieres lograr y recíbelo por escrito, con alcance y precio. Respondemos en una hora hábil, Plan de una página en menos de 2 días.",
+      "title": "CROW SYSTEMS - Manda un audio, recibe alcance y precio",
+      "description": "Graba un audio sobre lo que quieres lograr y recibe un resumen claro por correo, con alcance y precio calculados para tu caso. Respondemos en una hora hábil, y lo apruebas en menos de 2 días, firmado por quien lo construye.",
       "subtitle": "Sistemas a tu medida para negocios en crecimiento",
       "hero": {
-        "title": "Manda un audio,<br />recíbelo por escrito",
+        "title": "Dueños que construyen,<br />precio por escrito",
         "description": "Tu sitio web y tus herramientas influyen en cómo te ven los clientes y en cuánto vendes. Las creamos a tu medida, las cuidamos para que siempre estén en línea y las preparamos para crecer contigo: trabajan solas para que tú vendas. Te lo explicamos en palabras sencillas: siempre sabrás qué pasa y por qué.",
         "startConsultation": "Mandar mi audio",
         "exploreServices": "Ver qué hacemos"
@@ -124,8 +124,8 @@
         ]
       },
       "cta": {
-        "title": "¿Y si tu idea llegara<br />con un plan?",
-        "description": "Manda tu audio y recíbelo por escrito, más un Plan en menos de 2 días. Sin compromiso.",
+        "title": "¿Y si te contesta el dueño?",
+        "description": "Manda tu audio y recíbelo por escrito, con alcance y precio confirmados en menos de 2 días, firmado por quien lo construye. Sin compromiso.",
         "consultation": "Mandar mi audio",
         "services": "Conocer al equipo"
       }
