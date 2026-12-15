@@ -1,5 +1,13 @@
 schema: spec-driven
 
+context: |
+  Astro 6 + React 19 + TS strict + Tailwind; copy lives in src/locales/en.json + es.json (keep 1:1, no inline strings).
+  Forms: Zod + useFormFields + useDraft (consulting-draft) + React Query; name min 2, MX-possible phone required, email optional, text description min 10; map VALIDATION_* errorKeys to fields; PUBLIC_API_BASE_URL only, never hard-code hosts.
+  Audio: MediaRecorder mime fallback, 300s cap, guarded discard, mic/play localized errors.
+  a11y/SEO: AA contrast, 44px targets, visible focus, falsifiable titles/descriptions, no invented stats.
+  AI-DLC loop: explore before propose (non-trivial), continuous verification, archive via sync specs.
+  Gate before done: astro check, vitest run, affected playwright chromium, openspec validate --changes.
+
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
 # Include constraints an agent cannot infer by reading the code.
