@@ -22,35 +22,35 @@
   "common": {
     "changeLanguage": "Change Language",
     "selectLanguage": "Select Language",
-    "whatsappMessage": "Hi, I want my business to run better: more customers, systems built for us, and a team focused on selling. Can you help me?",
+    "whatsappMessage": "Hi, I built an app and need help with what comes next: deploying it, taking payments, and keeping my data and context. Can you help me?",
     "whatsappLabel": "Chat with us on WhatsApp",
     "whatsappSend": "Send via WhatsApp",
     "whatsappPlaceholder": "Type your message…",
     "whatsappQuestion": "What would you like to talk about?",
     "whatsappSuggestions": [
       {
-        "label": "🙌 No double work",
-        "message": "Hi, I want my systems working together: data flowing on its own so my people can focus on customers."
+        "label": "🚀 Put it live",
+        "message": "Hi, I have an app ready and need help deploying it, monitoring it, and keeping it online."
       },
       {
-        "label": "🌙 Selling every day",
-        "message": "Hi, I want systems that are cared for every day: connections, security, and backups so I can sell with peace of mind."
+        "label": "💳 Start charging",
+        "message": "Hi, I need to add payments and billing to the app I built."
       },
       {
-        "label": "🛠️ Our way of working",
-        "message": "Hi, I want a tool built our way: something shaped around how we work, not a generic package."
+        "label": "🗂️ Own my data",
+        "message": "Hi, I want my app, my data, and my context to stay under my control as we grow."
       },
       {
         "label": "🧭 Decide with clarity",
-        "message": "Hi, I want to decide with clarity: I'm about to invest in technology and want to know exactly where it's worth it, with a clear plan."
+        "message": "Hi, I want to decide what to invest in next for the systems behind my business, with a clear plan."
       },
       {
-        "label": "🚀 Modernize in stages",
-        "message": "Hi, I want to modernize in stages: update my systems and unify my data without stopping my business."
+        "label": "🔗 Connect my systems",
+        "message": "Hi, I want my app working with the rest of my tools so data moves without manual copying."
       },
       {
         "label": "⏳ Win back time",
-        "message": "Hi, I want to win back my team's time: automate the repetitive work so we can grow without hiring more."
+        "message": "Hi, I want to automate the repetitive work around my app so my team can focus on customers."
       }
     ]
   },
@@ -60,10 +60,10 @@
     "about": "About",
     "consulting": "Consulting",
     "contact": "Contact",
-    "getStarted": "Send your audio"
+    "getStarted": "Send voice or text"
   },
   "footer": {
-    "copyright": "© 2024 Crow Systems. Technology that works so your business can grow.",
+    "copyright": "© 2026 Crow Systems. Deployment, payments, and long-term ownership for what you build.",
     "about": "About",
     "services": "Services",
     "contact": "Contact",
@@ -75,90 +75,90 @@
   },
   "pages": {
     "index": {
-      "title": "CROW SYSTEMS - Send audio, get scope and price",
-      "description": "Record a voice note about what you want to achieve and get a clear summary by email, with scope and price. Reply within 1 business hour, and you approve it in under 2 days, signed by the person who builds it.",
-      "subtitle": "Custom systems for growing businesses",
+      "title": "CROW SYSTEMS - Scale, deploy, and own what you build",
+      "description": "Building the app is the easy part. Send a voice note or text about what comes next and get a written proposal by email when you share one, with real people responsible for getting your idea running.",
+      "subtitle": "What comes after the app is built",
       "hero": {
-        "title": "Owners who build,<br />price in writing",
-        "description": "Your website and tools shape how customers see you and how much you sell. We create them for you, keep them online, and ready them to grow with you: they run on their own so you can sell. We explain everything in plain words: you'll always know what's there, how it's used, and what's next.",
+        "title": "Built is the start.<br />We make it run and grow",
+        "description": "Building a niche app is quick these days. The work that follows is getting it deployed, taking payments, keeping your data and context yours, and having real people stay responsible while you put your idea into practice step by step. Send us a voice note or a few lines: we analyze every request and send a written proposal by email when you give us one.",
         "startConsultation": "Send your audio",
         "exploreServices": "See what we do"
       },
       "stats": {
         "uptime": {
-          "value": "Built for you",
-          "label": "We create your tools",
-          "desc": "Software and connections shaped around how you work"
+          "value": "Deployed",
+          "label": "Live and ready for customers",
+          "desc": "Your app running in production, with monitoring and backups in place"
         },
         "triage": {
-          "value": "< 1hr",
-          "label": "Response in under 1 hour",
-          "desc": "You talk directly with the owner who built your system"
+          "value": "1 business hr",
+          "label": "Receipt confirmed in one business hour",
+          "desc": "We confirm we received your request, then a real person follows up"
         },
         "team": {
-          "value": "2 Owners",
-          "label": "The builders answer",
-          "desc": "The builders answer your call themselves"
+          "value": "Real people",
+          "label": "Responsible for the next step",
+          "desc": "Named people stay with you while your idea moves forward"
         },
         "lockin": {
-          "value": "No lock-in",
-          "label": "Your information is always yours",
-          "desc": "Your keys, your house: systems that run on their own while you grow"
+          "value": "You own it",
+          "label": "Your code, data, and context",
+          "desc": "Your accounts and your records, so you can keep building without starting over"
         }
       },
       "howItWorks": {
         "title": "How we work",
         "steps": [
           {
-            "title": "We listen",
-            "desc": "Tell us in your voice what you want to achieve."
+            "title": "Send voice or text",
+            "desc": "Tell us what you built and what needs to work next."
           },
           {
-            "title": "We write",
-            "desc": "Get it back in a clear summary, with scope and price."
+            "title": "We analyze and write",
+            "desc": "Every request is analyzed. You get a written proposal by email when you provide one."
           },
           {
-            "title": "We build",
-            "desc": "We create, care for, and scale what you approved."
+            "title": "We move in steps",
+            "desc": "Real people stay responsible as deployment, payments, and growth are put in place."
           }
         ]
       },
       "cta": {
-        "title": "What if the owner picks up?",
-        "description": "Send your audio and get it back in writing, with scope and price confirmed in under 2 days, signed by the person who builds it. No commitment.",
+        "title": "Get your next step in writing",
+        "description": "Send a voice note or text about what comes after your app. We analyze every request and send a written proposal by email when you provide one.",
         "consultation": "Send your audio",
         "services": "Meet the team"
       }
     },
     "services": {
-      "title": "Services: from a voice note to working systems - CROW SYSTEMS",
-      "description": "Send an audio and get scope and price in writing. We create, care for, and scale your systems, all explained in plain words.",
+      "title": "Services: deploy, charge, and grow after the build - CROW SYSTEMS",
+      "description": "Send a voice note or text about what comes after building your app. Get a written proposal by email when you provide one, with real people responsible for the work.",
       "hero": {
-        "subtitle": "Create · Care · Scale",
-        "title": "Your systems, built for you,<br />cared for and ready to grow",
-        "description": "We build the tools your business runs on, keep them secure and online, and ready them to grow with you. Plain words: you always know what you have, how it's used, and what's next."
+        "subtitle": "Deploy · Charge · Own",
+        "title": "Your app is built.<br />Now make it work for your business",
+        "description": "We handle what follows: deployment, payments, connections to the rest of your tools, owning your data and context, and real people staying responsible as you put your idea into practice in steps. Plain words, so you always know what you have and what comes next."
       },
       "process": {
-        "title": "From audio to working systems",
+        "title": "From voice or text to working steps",
         "steps": [
           {
-            "title": "Send an audio, get scope and price",
-            "description": "One audio in, one written document back. We reply within one business hour."
+            "title": "Send voice or text",
+            "description": "Tell us what you built and what needs to work next. We confirm receipt within one business hour."
           },
           {
-            "title": "The 15-minute conversation",
-            "description": "We walk through how you work today and what you want to achieve, in 15 minutes, in your words."
+            "title": "Analysis and a written proposal",
+            "description": "Every request is analyzed. When you provide an email, we send the written proposal there."
           },
           {
-            "title": "You approve it first",
-            "description": "Everything in writing on one page: what we'll build, how we'll care for it, and what it costs, signed by the person who builds it, all in under 2 days. You decide from there."
+            "title": "Work in steps, with people responsible",
+            "description": "We move through deployment, payments, and growth together, with real people staying responsible for each step."
           }
         ]
       },
       "cta": {
-        "title": "Bring the idea<br />and leave knowing what it costs",
-        "description": "Talk for 5 minutes, get what's next in writing in 2 days, signed by the person who builds it. No commitment.",
-        "startConsultation": "Send your audio"
+        "title": "Tell us what comes<br />after your app",
+        "description": "Send a voice note or text. We analyze every request and send a written proposal by email when you provide one.",
+        "startConsultation": "Send voice or text"
       },
       "included": "What you get",
       "idealFor": "Who it fits",
@@ -168,75 +168,75 @@
         "title": "Questions, asked plainly",
         "items": [
           {
-            "question": "How fast do you respond?",
-            "answer": "Within one business hour, directly from the owner who builds your system. Send a voice note or form after hours, and you'll hear back the next business morning."
+            "question": "How fast do you confirm receipt?",
+            "answer": "Within one business hour. Send a voice note or form after hours, and you'll get the acknowledgment the next business morning."
           },
           {
             "question": "What do I need to get started?",
-            "answer": "Just your voice: one audio is enough to start. Nothing to prepare. Reply within one business hour."
+            "answer": "A voice note or a short description of what you built and what needs to work next. Nothing to prepare."
           },
           {
             "question": "What exactly do I get?",
-            "answer": "A clear summary by email: what we understood from your audio, with scope and price, ready for you to approve."
+            "answer": "Every request is analyzed. If you provided an email, we send you a written proposal there. Without an email, the analysis still happens and we can pick it up when you contact us later."
           },
           {
             "question": "What if I don't know anything about technology?",
-            "answer": "Perfect. That's our job. We create the technical side and leave it working on its own for you. We explain it in plain words, and your audio comes back in writing. Tell us what you want to achieve and we build it with you."
+            "answer": "That's fine. We explain the technical side in plain words and stay responsible while your app is deployed, starts charging, and grows. Tell us what you want to achieve and we work through it with you."
           },
           {
-            "question": "Who actually does the work?",
-            "answer": "The two owners. The person who takes your call is the person who creates and cares. You always know who builds your technology."
+            "question": "Who is responsible for the work?",
+            "answer": "Crow Systems stays with you with named people responsible for the work. Carlos Rabago is CEO and Christian Camacho is CTO."
           },
           {
             "question": "What happens after the first contact?",
-            "answer": "We confirm your audio and start putting it in writing, invite you to a 15-minute conversation, and hand you your options and prices in writing in under 2 days, signed by the person who builds it. No commitment. You decide the next step."
+            "answer": "We confirm receipt, analyze your request, and send a written proposal by email when you provided one. From there, we move in steps with real people responsible, and you decide whether to continue."
           },
           {
             "question": "Do you work with businesses outside Mexico?",
             "answer": "Yes. We work with businesses in Mexico, the United States, and Canada. Almost everything is done remotely over video calls."
           },
           {
-            "question": "Can I cancel at any time?",
-            "answer": "Yes. Each phase has a clear scope and a clear price, and you decide whether to continue with the next one. No forced lock-in."
+            "question": "Can I stop between phases?",
+            "answer": "Yes. Each phase has a clear scope and a clear price, and you decide whether to continue with the next one. Your code and your data stay yours."
           },
           {
-            "question": "Do you care for my systems after building?",
-            "answer": "Yes. We stay on as long as you want us: we care for, maintain, and scale what we build, and everything keeps running on its own, at your business's pace."
+            "question": "Do you stay after deployment?",
+            "answer": "Yes. We stay on as long as you want us: maintaining, monitoring, and scaling what is running, at your business's pace."
           }
         ]
       },
       "carlosRabago": "Carlos Rabago",
-      "carlosRabagoTitle": "Managing Partner, Crow Systems",
-      "carlosRabagoQuote": "The best solution is usually the simplest. Listen, understand, and build something that holds up beats clever every time."
+      "carlosRabagoTitle": "CEO, Crow Systems",
+      "carlosRabagoQuote": "Building an app is quick now. What matters is whether it gets deployed, collects payments, and stays yours as the business grows."
     },
     "about": {
       "title": "About - CROW SYSTEMS",
-      "description": "Two owners who create, care for, and scale your business technology, in Mexico, the United States, and Canada.",
+      "description": "Crow Systems helps businesses deploy, charge for, and own what they build, with real people responsible for the work.",
       "whoWeAre": "Who We Are",
-      "heading": "Two owners who do the work. You always know who answers.",
-      "description1": "Crow Systems was born to build things right from the start. We watched good businesses overpay for software that doesn't fit how they work. One of us creates and cares for your systems: connections, security, and backups. The other builds the tools and records your business runs on. Together that's everything a growing business needs: just the two people who do the work.",
-      "description2": "We work directly with business owners who want real expertise. The person who builds your systems is the person who answers. When you call, you get an owner on the line, someone who creates and cares for your systems like their own. Before anything is built, what you asked for exists in writing, and you approve it first.",
+      "heading": "What happens after your app is built",
+      "description1": "Crow Systems works with businesses that already have an idea or an app and need it to work in the real world. Building the niche app has become quick. The lasting work is deploying it, setting up payments, connecting it to the rest of the business, and keeping the data and context in your hands. We take that on with named people who stay responsible.",
+      "description2": "We work in clear steps, with a written proposal by email when you share one. Every request is analyzed, and real people stay with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
       "meetTheTeam": "Meet the team",
-      "meetTheTeamIntro": "Crow Systems is just two people: the owners. Meet them and you'll know exactly who's behind the technology that works for you.",
+      "meetTheTeamIntro": "Crow Systems is a company with Carlos Rabago as CEO and Christian Camacho as CTO. Meet the people responsible for the work.",
       "founders": [
         {
-          "name": "Carlos Cardona",
-          "title": "Managing Partner · Connectivity & Security",
-          "role": "Creates and cares for your systems: connections, security, and backups that run on their own, so you sell every day.",
+          "name": "Carlos Rabago",
+          "title": "CEO · Crow Systems",
+          "role": "Keeps deployment, connectivity, security, and backups running so your app stays available as your business grows.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
-          "title": "Managing Partner · Custom Software",
-          "role": "Builds the tools and records your business runs on, tailored to how you actually work — and they run on their own so you can sell.",
+          "title": "CTO · Crow Systems",
+          "role": "Guides the software, integrations, and technical decisions that let your app scale and stay yours.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
       ],
       "missionVision": "Mission, Vision & Values",
       "mission": "Mission",
-      "missionText": "Growing businesses deserve direct access to the people who own and build their systems.",
+      "missionText": "Give businesses real people responsible for turning what they built into something that scales, charges, and belongs to them.",
       "vision": "Vision",
       "visionText": "Technology should be like good plumbing: you never notice it, because it just works. Every business, whatever its size, deserves that.",
       "values": "Values",
@@ -278,12 +278,12 @@
     },
     "contact": {
       "title": "Contact - CROW SYSTEMS",
-      "description": "Tell us what you want to achieve in your own words. We reply within one business hour.",
+      "description": "Tell us what your app needs to do next in your own words. We confirm receipt within one business hour.",
       "getInTouch": "Get In Touch",
       "heading": "Contact Us",
-      "description2": "Tell us what you want to achieve and we'll help you name the first step.",
+      "description2": "Tell us what comes after what you built and we'll help you name the first step.",
       "startConversation": "Let's talk",
-      "inquiryDescription": "Tell us what you want to achieve. We reply within one business hour with a plain answer.",
+      "inquiryDescription": "Tell us what you want to achieve. We confirm receipt within one business hour and analyze every request.",
       "inquiries": "Inquiries",
       "businessHours": "Business Hours",
       "regions": "Regions Served",
@@ -297,7 +297,7 @@
       "subjectRequired": "Subject is required",
       "messageRequired": "Message is required (min 10 characters)",
       "sending": "Sending...",
-      "success": "Thanks! We'll review your message and get back to you within one business hour.",
+      "success": "Thanks! We'll confirm receipt within one business hour and review your message.",
       "failed": "Submission failed. Please try again.",
       "draftRestored": "Saved on this device. Resume where you left off anytime.",
       "draftClear": "Clear draft",
@@ -316,15 +316,15 @@
       "monFri": "Mon - Fri: 08:00 - 18:00 PDT",
       "sat": "Sat: 10:00 - 14:00 PDT (On-call only)",
       "regionsText": "México, United States & Canada",
-      "consultingHeading": "Want systems that work for you instead?",
-      "consultingLink": "Tell us what you want to achieve →"
+      "consultingHeading": "Ready to move past the build?",
+      "consultingLink": "Send voice or text for a written proposal →"
     },
     "consulting": {
-      "title": "Send audio, get scope and price - CROW SYSTEMS",
-      "description": "Send one audio and get scope and price in writing. We reply within one business hour.",
-      "portal": "Your idea, in writing",
-      "heading": "Record your audio.<br />Get scope and price.",
-      "description2": "Send one audio and get a clear summary by email, with scope and price calculated for your case, for you to approve. Prefer typing? The short form works the same. Reply within 1 business hour, and you approve it in under 2 days, signed by the person who builds it.",
+      "title": "Send voice or text, get a written proposal - CROW SYSTEMS",
+      "description": "Every request is analyzed. Get a written proposal by email when you provide one, for the work that comes after building your app.",
+      "portal": "Your next step, in writing",
+      "heading": "Tell us what comes next.<br />Get a proposal in writing.",
+      "description2": "Record a voice note or write a few lines about what your app needs to scale, deploy, charge, or belong to you. We analyze every request. When you provide an email, we send the written proposal there, and real people stay responsible as the work moves forward in steps. Without an email, the analysis still happens and can be picked up when you contact us later.",
       "audioSubmission": "Record a Voice Note",
       "additionalContext": "Anything Else? ",
       "additionalContextOptional": "(Optional)",
@@ -332,12 +332,12 @@
       "submitAudio": "Send Voice Note",
       "uploading": "Uploading...",
       "submitted": "✓ Submitted!",
-      "audioSuccess": "✓ Your audio is in! We'll put it in writing and reply within 1 business hour.",
+      "audioSuccess": "✓ Your audio has been sent! We'll confirm receipt within 1 business hour and analyze your request. If you gave us an email, we'll send the written proposal there.",
       "recordDeleteLabel": "Delete recording",
       "recordStartLabel": "Start recording",
       "recordStopLabel": "Stop recording",
       "playLabel": "Play recording",
-      "consultSuccess": "Thank you! Your request has been submitted. We'll get in touch within 1 business hour.",
+      "consultSuccess": "Thank you! Your request has been submitted. We'll confirm receipt within 1 business hour and analyze it. If you gave us an email, we'll send the written proposal there.",
       "audioNoBlob": "Please record audio first.",
       "audioDeleteFail": "Nothing to delete.",
       "micError": "Microphone access denied.",
@@ -403,16 +403,16 @@
       "method": "What happens next",
       "steps": [
         {
-          "title": "You send audio, we write it down",
-          "desc": "Get it back in writing, with scope and price. Reply within one business hour."
+          "title": "Voice or text in",
+          "desc": "Tell us what you built and what needs to work next. We confirm receipt within one business hour."
         },
         {
-          "title": "The 15-minute conversation",
-          "desc": "Together we walk through how you work and what you want to achieve, and we show you what can run on its own. In 15 minutes, in your words."
+          "title": "Analysis and a written proposal",
+          "desc": "We analyze every request. If you gave us an email, we send the written proposal there. Otherwise the analysis is ready for when you contact us or link it to a future client."
         },
         {
-          "title": "You approve it first",
-          "desc": "Fixed-fee options in writing, in under 2 days. You decide what's next."
+          "title": "Incremental work with real people",
+          "desc": "Deployment, payments, context ownership, and growth move forward in steps, with real people responsible."
         }
       ],
       "officeHours": "Office Hours",
@@ -422,10 +422,10 @@
       "consultingSubject": "Project request",
       "consultingBody": "Hello, I'd like to start a project. My name is [name], my company is [company], and I'm interested in discussing [briefly describe what you want to achieve].",
       "securityTitle": "Your information is secure",
-      "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas stay yours. We'll sign a one-page NDA before starting if you'd like.",
+      "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas and your context stay yours. We'll sign a one-page NDA before starting if you'd like.",
       "marcusThorne": "Christian Camacho",
-      "managingPartner": "Managing Partner, Crow Systems",
-      "quote": "We built this process because the best solution is born from a good conversation. In 15 minutes we understand how you work and what you want to achieve, and we design the systems that will work for you."
+      "managingPartner": "CTO, Crow Systems",
+      "quote": "Building the app is only the start. We stay with you to deploy it, set up payments, keep your data and context yours, and see the next steps through together."
     },
     "privacy": {
       "title": "Privacy Policy - CROW SYSTEMS",
@@ -600,16 +600,16 @@
       "home": "Back to Home"
     },
     "flyer": {
-      "title": "CROW SYSTEMS - Corporate Flyer | Technology & Strategy",
-      "description": "Download our one-page flyer: what we do at Crow Systems, explained in plain words.",
+      "title": "CROW SYSTEMS - Corporate Flyer | Deployment & Growth",
+      "description": "Download our one-page flyer: what Crow Systems handles after your app is built, explained in plain words.",
       "downloadLabel": "Download as JPG",
       "content": {
-        "tagline": "Technology that works while you sleep",
+        "tagline": "What you built, running and growing",
         "hiringBadge": "We're hiring ✦",
         "eyebrow": "Your business, on solid ground",
-        "heading": "Technology that makes <em>your business</em> work better",
-        "heroDescription": "More customers find you, your systems run quietly, and your team sells more.",
-        "cta": "Start with a 15-minute conversation",
+        "heading": "Technology that keeps <em>your business</em> moving",
+        "heroDescription": "Deploy what you built, take payments, keep your data and context, and move forward with real people responsible.",
+        "cta": "Send voice or text for a written proposal",
         "service1Title": "Tools That Work Together",
         "service1Desc": "Your systems share data, so nothing is typed twice. No more lost time",
         "service2Title": "Always Open",
@@ -622,8 +622,8 @@
         "service5Desc": "Updated systems and one set of records. Decisions from real numbers, not guesswork",
         "service6Title": "Put It on Autopilot",
         "service6Desc": "The repetitive chores run themselves while your team does the thinking",
-        "footerHeadline": "We create, care for, and scale.<br>We build systems that hold up.",
-        "footerSubheadline": "Start with a free conversation. We'll show you what can run on its own in your business.",
+        "footerHeadline": "Deploy, charge, and own.<br>Real people stay responsible.",
+        "footerSubheadline": "Send a voice note or text. We analyze every request and send a written proposal by email when you provide one.",
         "qrLabel": "SCAN ME"
       }
     },
@@ -710,7 +710,7 @@
         "Your business online when it matters, with high availability",
         "Encrypted data, secure storage, and controlled access",
         "Capacity that grows with your business, without rebuilding",
-        "Monitoring with response in under an hour",
+        "Monitoring with a named person responsible",
         "Constant watch: everything runs without you touching it"
       ],
       "idealFor": "Businesses that sell every day, handle sensitive data, or are growing and want reliable capacity.",
@@ -738,7 +738,7 @@
       "title": "Software That Fits You",
       "shortTitle": "Custom Software",
       "description": "Tools that fit your business.",
-      "fullDescription": "Off-the-shelf software rarely fits the way your business actually works. We create custom web applications and internal tools that match your exact processes: customer portals, dashboards, internal systems, and integrations. We rely on proven, modern technology so the result is dependable and secure: they run on their own so your team can sell.",
+      "fullDescription": "We build and take responsibility for the tools your business runs on: customer portals, dashboards, internal systems, and integrations shaped around your real processes. We rely on proven, modern technology so the result is dependable, secure, and yours to keep as you scale.",
       "features": [
         "Software built around your real processes",
         "Customer portals and interfaces that are simple to use",
