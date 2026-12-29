@@ -442,7 +442,7 @@
           "intro": "We may collect the following information:",
           "items": [
             "Name and company information",
-            "Email address and phone number",
+            "Email address (optional) and phone number",
             "Consultation and project details",
             "Audio submissions (if provided)",
             "Technical browser and device information",
@@ -453,18 +453,20 @@
           "title": "3. How Information Is Used",
           "intro": "Collected information may be used to:",
           "items": [
-            "Respond to inquiries and consultation requests",
+            "Analyze every voice or text request through our API service, whether or not an email was provided",
+            "Deliver a written proposal by email only when the visitor has provided an email address",
+            "Use the analysis from a request without an email on later human contact or when linking the request to a future client",
             "Provide and improve our consulting services",
             "Improve website functionality and user experience",
-            "Process submissions and manage projects",
+            "Process submissions, review requests for fair use, and manage projects",
             "Send requested communications and updates",
             "Maintain security and reliability of our systems"
           ],
-          "extra": "Crow Systems does not sell personal information to third parties."
+          "extra": "Crow Systems does not sell personal information to third parties. Requests are reviewed for fair use; if a limit is reached, availability is explained in the human dialogue."
         },
         {
           "title": "4. Audio Submission Handling",
-          "content": "Audio recordings submitted through the website may be temporarily stored and processed for consultation review purposes. Users should avoid submitting highly sensitive, confidential, or regulated information unless a formal agreement is in place."
+          "content": "Audio recordings submitted through the website may be temporarily stored and processed for consultation review purposes and are analyzed whether or not an email is provided. Users should avoid submitting highly sensitive, confidential, or regulated information unless a formal agreement is in place."
         },
         {
           "title": "5. Cookies & Analytics",
@@ -545,7 +547,7 @@
         },
         {
           "title": "4. Consultation Requests",
-          "content": "Submitting a consultation request does not establish a formal business relationship or contractual agreement. Project work, pricing, timelines, and deliverables require separate written agreements. Our team will review your submission and respond within 1 business hour."
+          "content": "Submitting a consultation request, whether by voice or text, does not establish a formal business relationship or contractual agreement. Every request is analyzed by our API service whether or not an email is provided. When you provide an email, a written proposal is delivered by email as an invitation to proceed incrementally, with real people responsible, not as a contract; project work, pricing, timelines, and deliverables require separate written agreements. Without an email, no proposal email is sent, and the analysis remains available for later human contact or when linking the request to a future client. Requests are reviewed for fair use; if a limit is reached, availability is explained in the human dialogue. Our team will acknowledge receipt within 1 business hour."
         },
         {
           "title": "5. Audio Submissions",
@@ -555,7 +557,7 @@
             "The content does not violate laws or third-party rights.",
             "The content does not contain malicious or prohibited material."
           ],
-          "extra": "Crow Systems reserves the right to reject or remove inappropriate submissions. Audio recordings are handled securely and used solely for consultation review purposes."
+          "extra": "Crow Systems reserves the right to reject or remove inappropriate submissions. Audio recordings are handled securely, are analyzed whether or not an email is provided, and are used solely for consultation review purposes."
         },
         {
           "title": "6. Intellectual Property",

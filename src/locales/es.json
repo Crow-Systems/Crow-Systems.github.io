@@ -442,7 +442,7 @@
           "intro": "Podemos recopilar la siguiente información:",
           "items": [
             "Nombre e información de la empresa",
-            "Dirección de correo electrónico y número de teléfono",
+            "Direccion de correo electronico (opcional) y numero de telefono",
             "Detalles de consulta y proyecto",
             "Envíos de audio (si se proporcionan)",
             "Información técnica del navegador y dispositivo",
@@ -453,18 +453,20 @@
           "title": "3. Cómo se Utiliza la Información",
           "intro": "La información recopilada puede utilizarse para:",
           "items": [
-            "Responder a consultas y solicitudes de consultoría",
+            "Analizar cada solicitud de voz o texto a traves de nuestro servicio API, tanto si se proporciono un correo electronico como si no",
+            "Entregar una propuesta escrita por correo electronico solo cuando el visitante haya proporcionado una direccion de correo",
+            "Usar el analisis de una solicitud sin correo en un contacto humano posterior o al vincular la solicitud con un futuro cliente",
             "Proporcionar y mejorar nuestros servicios de consultoría",
             "Mejorar la funcionalidad del sitio web y la experiencia del usuario",
-            "Procesar envíos y gestionar proyectos",
+            "Procesar envíos, revisar las solicitudes por uso razonable y gestionar proyectos",
             "Enviar comunicaciones y actualizaciones solicitadas",
             "Mantener la seguridad y fiabilidad de nuestros sistemas"
           ],
-          "extra": "Crow Systems no vende información personal a terceros."
+          "extra": "Crow Systems no vende información personal a terceros. Las solicitudes se revisan por uso razonable; si se alcanza un limite, la disponibilidad se explica en el dialogo humano."
         },
         {
           "title": "4. Manejo de Envíos de Audio",
-          "content": "Las grabaciones de audio enviadas a través del sitio web pueden almacenarse y procesarse temporalmente con fines de revisión de consultas. Los usuarios deben evitar enviar información altamente sensible, confidencial o regulada a menos que exista un acuerdo formal."
+          "content": "Las grabaciones de audio enviadas a través del sitio web pueden almacenarse y procesarse temporalmente con fines de revisión de consultas y se analizan tanto si se proporciono un correo electronico como si no. Los usuarios deben evitar enviar información altamente sensible, confidencial o regulada a menos que exista un acuerdo formal."
         },
         {
           "title": "5. Cookies y Analítica",
@@ -545,7 +547,7 @@
         },
         {
           "title": "4. Solicitudes de Consultoría",
-          "content": "El envío de una solicitud de consultoría no establece una relación comercial formal ni un acuerdo contractual. El trabajo del proyecto, los precios, los cronogramas y los entregables requieren acuerdos escritos por separado. Nuestro equipo revisará tu solicitud y responderá dentro de 1 hora hábil."
+          "content": "El envío de una solicitud de consultoría, ya sea por voz o por texto, no establece una relación comercial formal ni un acuerdo contractual. Cada solicitud se analiza a traves de nuestro servicio API, tanto si se proporciono un correo electronico como si no. Cuando proporcionas un correo, se entrega una propuesta escrita por correo electronico como invitacion a avanzar de forma incremental, con personas reales responsables, y no como un contrato; el trabajo del proyecto, los precios, los cronogramas y los entregables requieren acuerdos escritos por separado. Sin correo electronico, no se envia ninguna propuesta por correo, y el analisis queda disponible para un contacto humano posterior o para vincular la solicitud con un futuro cliente. Las solicitudes se revisan por uso razonable; si se alcanza un limite, la disponibilidad se explica en el dialogo humano. Nuestro equipo confirmará la recepción dentro de 1 hora hábil."
         },
         {
           "title": "5. Envíos de Audio",
@@ -555,7 +557,7 @@
             "Que el contenido no viola leyes ni derechos de terceros.",
             "Que el contenido no contiene material malicioso o prohibido."
           ],
-          "extra": "Crow Systems se reserva el derecho de rechazar o eliminar envíos inapropiados. Las grabaciones de audio se manejan de forma segura y se utilizan únicamente para fines de revisión de consultas."
+          "extra": "Crow Systems se reserva el derecho de rechazar o eliminar envíos inapropiados. Las grabaciones de audio se manejan de forma segura, se analizan tanto si se proporciono un correo electronico como si no y se utilizan únicamente para fines de revisión de consultas."
         },
         {
           "title": "6. Propiedad Intelectual",
