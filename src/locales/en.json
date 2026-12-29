@@ -207,7 +207,7 @@
       },
       "carlosRabago": "Carlos Rabago",
       "carlosRabagoTitle": "CEO, Crow Systems",
-      "carlosRabagoQuote": "Building an app is quick now. What matters is whether it gets deployed, collects payments, and stays yours as the business grows."
+      "carlosRabagoQuote": "Good work is often the kind nobody notices. I like it when a system just keeps running and nobody has to call to ask why."
     },
     "about": {
       "title": "About - CROW SYSTEMS",
@@ -217,19 +217,19 @@
       "description1": "Crow Systems works with businesses that already have an idea or an app and need it to work in the real world. Building the niche app has become quick. The lasting work is deploying it, setting up payments, connecting it to the rest of the business, and keeping the data and context in your hands. We take that on with named people who stay responsible.",
       "description2": "We work in clear steps, starting from a written proposal. Every request is analyzed, and real people stay with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
       "meetTheTeam": "Meet the team",
-      "meetTheTeamIntro": "Crow Systems is a company with Carlos Rabago as CEO and Christian Camacho as CTO. Meet the people responsible for the work.",
+      "meetTheTeamIntro": "Meet the people responsible for the work.",
       "founders": [
         {
           "name": "Carlos Rabago",
           "title": "CEO · Crow Systems",
-          "role": "Keeps deployment, connectivity, security, and backups running so your app stays available as your business grows.",
+          "role": "Leads the company and stands behind what you build working and growing.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "CTO · Crow Systems",
-          "role": "Guides the software, integrations, and technical decisions that let your app scale and stay yours.",
+          "role": "Sets the technical direction so your app scales, charges, and stays yours.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -248,10 +248,10 @@
         "Write before building",
         "Build to last"
       ],
-      "expertise": "We create, care for, and scale",
+      "expertise": "We deploy, take payments, and scale",
       "networking": {
         "title": "Connectivity & Security",
-        "description": "We create reliable connections, security, and storage that work on their own so you sell every day.",
+        "description": "We keep reliable connections, security, and storage running so your app stays available as your business grows.",
         "items": [
           "You're always reachable: customers, staff, suppliers",
           "Team conversations that stay between your team",
@@ -425,7 +425,7 @@
       "securityDesc": "Everything you send is encrypted and locked down, voice notes included. Your ideas and your context stay yours. We'll sign a one-page NDA before starting if you'd like.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "CTO, Crow Systems",
-      "quote": "Building the app is only the start. We stay with you to deploy it, set up payments, keep your data and context yours, and see the next steps through together."
+      "quote": "I do better when someone tells me how they work before we talk about tools. It almost always changes the order of things."
     },
     "privacy": {
       "title": "Privacy Policy - CROW SYSTEMS",

@@ -207,7 +207,7 @@
       },
       "carlosRabago": "Carlos Rabago",
       "carlosRabagoTitle": "CEO, Crow Systems",
-      "carlosRabagoQuote": "Hoy construir una app es rápido. Lo que importa es que se despliegue, cobre y siga siendo tuya mientras crece el negocio."
+      "carlosRabagoQuote": "A veces el trabajo bueno es el que nadie nota. Me gusta cuando un sistema sigue andando y nadie tiene que llamar para preguntar por qué."
     },
     "about": {
       "title": "Nosotros - CROW SYSTEMS",
@@ -217,19 +217,19 @@
       "description1": "Crow Systems trabaja con negocios que ya tienen una idea o una app y necesitan que funcione en el mundo real. Construir una app de nicho se volvió rápido. El trabajo que permanece es desplegarla, organizar los cobros, conectarla con el resto del negocio y mantener los datos y el contexto en tus manos. Nos hacemos cargo con personas identificadas que se mantienen responsables.",
       "description2": "Trabajamos por etapas claras, a partir de una propuesta por escrito. Analizamos cada solicitud y personas reales te acompañan mientras se pone en marcha cada parte. Conservas tu código, tus cuentas y tus registros, para que sigas construyendo sin empezar de cero.",
       "meetTheTeam": "Conoce al equipo",
-      "meetTheTeamIntro": "Crow Systems es una empresa con Carlos Rabago como CEO y Christian Camacho como CTO. Conoce a las personas responsables del trabajo.",
+      "meetTheTeamIntro": "Conoce a las personas responsables del trabajo.",
       "founders": [
         {
           "name": "Carlos Rabago",
           "title": "CEO · Crow Systems",
-          "role": "Mantiene el despliegue, las conexiones, la seguridad y los respaldos para que tu app siga disponible mientras crece tu negocio.",
+          "role": "Dirige la empresa y responde por que lo que construyes siga funcionando y creciendo.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "CTO · Crow Systems",
-          "role": "Guía el software, las integraciones y las decisiones técnicas que permiten que tu app escale y siga siendo tuya.",
+          "role": "Define la dirección técnica para que tu app escale, cobre y siga siendo tuya.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -248,7 +248,7 @@
         "Escribir antes de construir",
         "Construir para durar"
       ],
-      "expertise": "Creamos, cuidamos y escalamos",
+      "expertise": "Desplegamos, cobramos y escalamos",
       "networking": {
         "title": "Conectividad y Seguridad",
         "description": "Creamos conexiones, seguridad y almacenamiento confiables: trabajan solos para que vendas todos los días.",
@@ -423,7 +423,7 @@
       "securityDesc": "Todo lo que envías va cifrado y bajo llave, audios incluidos. Tus ideas y tu contexto son tuyos. Firmamos un NDA de una página antes de empezar si lo prefieres.",
       "marcusThorne": "Christian Camacho",
       "managingPartner": "CTO, Crow Systems",
-      "quote": "Construir la app es solo el inicio. Nos quedamos contigo para desplegarla, organizar los cobros, conservar tus datos y tu contexto, y llevar las siguientes etapas contigo.",
+      "quote": "Me va mejor cuando la persona me cuenta cómo trabaja antes de que hablemos de herramientas. Casi siempre cambia el orden de las cosas.",
       "consultSuccess": "¡Gracias! Tu solicitud ha sido enviada. Confirmamos el recibo en 1 hora hábil y la analizamos. Si compartiste un correo, enviamos la propuesta por escrito ahí; si no, el análisis queda listo para retomarlo cuando nos contactes.",
       "audioNoBlob": "Por favor, graba audio primero."
     },
