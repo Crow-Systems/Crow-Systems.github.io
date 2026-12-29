@@ -699,13 +699,13 @@
           "term": "Data Reporting & Analytics"
         }
       ],
-      "cta": "I want to sell more and type less"
+      "cta": "Connect my systems"
     },
     "itInfrastructure": {
       "title": "Your systems cared for, every day",
       "shortTitle": "Systems Always Online",
       "description": "Cared-for systems so you sell every day.",
-      "fullDescription": "Your business foundation — servers, networks, storage, and security — running on its own, with us watching: monitoring, automatic backups, and fast recovery. Your systems stay online, your data stays protected, and you sell with peace of mind.",
+      "fullDescription": "Your business foundation (servers, networks, storage, and security) runs on its own, with us watching: monitoring, automatic backups, and fast recovery. Your systems stay online, your data stays protected, and you sell with peace of mind.",
       "features": [
         "Your business online when it matters, with high availability",
         "Encrypted data, secure storage, and controlled access",
@@ -732,7 +732,7 @@
           "term": "Linux Administration"
         }
       ],
-      "cta": "I want to sell every day"
+      "cta": "Keep my systems online"
     },
     "softwareSolutions": {
       "title": "Software That Fits You",
@@ -765,7 +765,7 @@
           "term": "Python"
         }
       ],
-      "cta": "I want tools that work for me"
+      "cta": "Get tools built for my business"
     },
     "technicalStrategy": {
       "title": "Clear Decisions to Grow",
@@ -802,7 +802,7 @@
           "term": "Data Architecture"
         }
       ],
-      "cta": "I want to decide with clarity"
+      "cta": "Get a clear plan"
     },
     "digitalTransformation": {
       "title": "Modernizing What Matters",
@@ -835,13 +835,13 @@
           "term": "Snowflake"
         }
       ],
-      "cta": "I want decisions from real numbers"
+      "cta": "Modernize with real numbers"
     },
     "automationConsulting": {
       "title": "Repetitive Work on Autopilot",
       "shortTitle": "Automation",
       "description": "Repetitive work runs itself, so your team thinks, not copies.",
-      "fullDescription": "Repetitive work — data entry, files, reports, and moves between tools — handles itself. We find what's worth automating and leave it running on proven tooling. Your team leaves routine behind and focuses on customers and decisions.",
+      "fullDescription": "Repetitive work (data entry, files, reports, and moves between tools) handles itself. We find what's worth automating and leave it running on proven tooling. Your team leaves routine behind and focuses on customers and decisions.",
       "features": [
         "Hours returned to your week",
         "Critical processes that come out right the first time",
@@ -864,7 +864,7 @@
           "term": "Terraform and Ansible"
         }
       ],
-      "cta": "I want my team's time back"
+      "cta": "Automate repetitive work"
     }
   }
 }

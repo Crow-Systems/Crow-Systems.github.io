@@ -699,13 +699,13 @@
           "term": "Reportes y Analítica de Datos"
         }
       ],
-      "cta": "Quiero vender más y capturar menos"
+      "cta": "Conectar mis sistemas"
     },
     "itInfrastructure": {
       "title": "Tus sistemas cuidados, todos los días",
       "shortTitle": "Sistemas en línea",
       "description": "Sistemas cuidados para que vendas todos los días.",
-      "fullDescription": "La base de tu negocio — servidores, redes, almacenamiento y seguridad — trabajando sola, con nosotros vigilando: monitoreo, respaldos automáticos y recuperación rápida. Tus sistemas están en línea, tus datos protegidos y tú vendes tranquilo.",
+      "fullDescription": "La base de tu negocio (servidores, redes, almacenamiento y seguridad) trabajando sola, con nosotros vigilando: monitoreo, respaldos automáticos y recuperación rápida. Tus sistemas están en línea, tus datos protegidos y tú vendes tranquilo.",
       "features": [
         "Tu negocio en línea cuando importa, con alta disponibilidad",
         "Datos cifrados, almacenamiento seguro y acceso controlado",
@@ -732,7 +732,7 @@
           "term": "Administración de Linux"
         }
       ],
-      "cta": "Quiero vender todos los días"
+      "cta": "Mantener mis sistemas en línea"
     },
     "softwareSolutions": {
       "title": "Software a tu medida",
@@ -765,7 +765,7 @@
           "term": "Python"
         }
       ],
-      "cta": "Quiero herramientas que trabajen por mí"
+      "cta": "Pedir herramientas a mi medida"
     },
     "technicalStrategy": {
       "title": "Decisiones claras para crecer",
@@ -802,7 +802,7 @@
           "term": "Arquitectura de Datos"
         }
       ],
-      "cta": "Quiero decidir con claridad"
+      "cta": "Pedir un plan claro"
     },
     "digitalTransformation": {
       "title": "Modernizar lo que importa",
@@ -835,13 +835,13 @@
           "term": "Snowflake"
         }
       ],
-      "cta": "Quiero decidir con números reales"
+      "cta": "Modernizar con datos reales"
     },
     "automationConsulting": {
       "title": "El trabajo repetitivo en piloto automático",
       "shortTitle": "Automatización",
       "description": "El trabajo repetitivo corre solo, para que tu equipo piense, no copie.",
-      "fullDescription": "El trabajo repetitivo — captura de datos, archivos, informes y movimientos entre herramientas — se hace solo. Identificamos qué vale la pena automatizar y lo dejamos corriendo con herramientas comprobadas. Tu equipo deja la rutina y se enfoca en los clientes y las decisiones que de verdad mueven el negocio.",
+      "fullDescription": "El trabajo repetitivo (captura de datos, archivos, informes y movimientos entre herramientas) se hace solo. Identificamos qué vale la pena automatizar y lo dejamos corriendo con herramientas comprobadas. Tu equipo deja la rutina y se enfoca en los clientes y las decisiones que de verdad mueven el negocio.",
       "features": [
         "Horas que vuelven a tu semana",
         "Procesos críticos que salen bien a la primera",
@@ -864,7 +864,7 @@
           "term": "Terraform y Ansible"
         }
       ],
-      "cta": "Quiero recuperar el tiempo de mi equipo"
+      "cta": "Automatizar el trabajo repetitivo"
     }
   }
 }
