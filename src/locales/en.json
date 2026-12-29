@@ -60,7 +60,7 @@
     "about": "About",
     "consulting": "Consulting",
     "contact": "Contact",
-    "getStarted": "Send voice or text"
+    "getStarted": "Get a proposal"
   },
   "footer": {
     "copyright": "© 2026 Crow Systems. Deployment, payments, and long-term ownership for what you build.",
@@ -76,12 +76,12 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Scale, deploy, and own what you build",
-      "description": "Building the app is the easy part. Send a voice note or text about what comes next and get a written proposal by email when you share one, with real people responsible for getting your idea running.",
+      "description": "Building the app is the easy part. Send a voice note or text about what comes next and get a written proposal, with real people responsible for getting your idea running.",
       "subtitle": "What comes after the app is built",
       "hero": {
         "title": "Built is the start.<br />We make it run and grow",
-        "description": "Building a niche app is quick these days. The work that follows is getting it deployed, taking payments, keeping your data and context yours, and having real people stay responsible while you put your idea into practice step by step. Send us a voice note or a few lines: we analyze every request and send a written proposal by email when you give us one.",
-        "startConsultation": "Send your audio",
+        "description": "Building a niche app is quick these days. The work that follows is getting it deployed, taking payments, keeping your data and context yours, and having real people stay responsible while you put your idea into practice step by step. Send us a voice note or a few lines and we will prepare a written proposal for you.",
+        "startConsultation": "Get a proposal",
         "exploreServices": "See what we do"
       },
       "stats": {
@@ -115,7 +115,7 @@
           },
           {
             "title": "We analyze and write",
-            "desc": "Every request is analyzed. You get a written proposal by email when you provide one."
+            "desc": "We analyze every request and prepare a written proposal."
           },
           {
             "title": "We move in steps",
@@ -125,14 +125,14 @@
       },
       "cta": {
         "title": "Get your next step in writing",
-        "description": "Send a voice note or text about what comes after your app. We analyze every request and send a written proposal by email when you provide one.",
-        "consultation": "Send your audio",
+        "description": "Send a voice note or text about what comes after your app and get a written proposal.",
+        "consultation": "Get a proposal",
         "services": "Meet the team"
       }
     },
     "services": {
       "title": "Services: deploy, charge, and grow after the build - CROW SYSTEMS",
-      "description": "Send a voice note or text about what comes after building your app. Get a written proposal by email when you provide one, with real people responsible for the work.",
+      "description": "Send a voice note or text about what comes after building your app. Get a written proposal, with real people responsible for the work.",
       "hero": {
         "subtitle": "Deploy · Charge · Own",
         "title": "Your app is built.<br />Now make it work for your business",
@@ -147,7 +147,7 @@
           },
           {
             "title": "Analysis and a written proposal",
-            "description": "Every request is analyzed. When you provide an email, we send the written proposal there."
+            "description": "We analyze every request and prepare a written proposal."
           },
           {
             "title": "Work in steps, with people responsible",
@@ -157,8 +157,8 @@
       },
       "cta": {
         "title": "Tell us what comes<br />after your app",
-        "description": "Send a voice note or text. We analyze every request and send a written proposal by email when you provide one.",
-        "startConsultation": "Send voice or text"
+        "description": "Send a voice note or text about what comes next and get a written proposal.",
+        "startConsultation": "Get a proposal"
       },
       "included": "What you get",
       "idealFor": "Who it fits",
@@ -215,7 +215,7 @@
       "whoWeAre": "Who We Are",
       "heading": "What happens after your app is built",
       "description1": "Crow Systems works with businesses that already have an idea or an app and need it to work in the real world. Building the niche app has become quick. The lasting work is deploying it, setting up payments, connecting it to the rest of the business, and keeping the data and context in your hands. We take that on with named people who stay responsible.",
-      "description2": "We work in clear steps, with a written proposal by email when you share one. Every request is analyzed, and real people stay with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
+      "description2": "We work in clear steps, starting from a written proposal. Every request is analyzed, and real people stay with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
       "meetTheTeam": "Meet the team",
       "meetTheTeamIntro": "Crow Systems is a company with Carlos Rabago as CEO and Christian Camacho as CTO. Meet the people responsible for the work.",
       "founders": [
@@ -317,7 +317,7 @@
       "sat": "Sat: 10:00 - 14:00 PDT (On-call only)",
       "regionsText": "México, United States & Canada",
       "consultingHeading": "Ready to move past the build?",
-      "consultingLink": "Send voice or text for a written proposal →"
+      "consultingLink": "Get a written proposal →"
     },
     "consulting": {
       "title": "Send voice or text, get a written proposal - CROW SYSTEMS",
@@ -332,12 +332,12 @@
       "submitAudio": "Send Voice Note",
       "uploading": "Uploading...",
       "submitted": "✓ Submitted!",
-      "audioSuccess": "✓ Your audio has been sent! We'll confirm receipt within 1 business hour and analyze your request. If you gave us an email, we'll send the written proposal there.",
+      "audioSuccess": "✓ Your audio has been sent! We'll confirm receipt within 1 business hour and analyze your request. If you gave us an email, we send the written proposal there; otherwise the analysis is ready for when you contact us.",
       "recordDeleteLabel": "Delete recording",
       "recordStartLabel": "Start recording",
       "recordStopLabel": "Stop recording",
       "playLabel": "Play recording",
-      "consultSuccess": "Thank you! Your request has been submitted. We'll confirm receipt within 1 business hour and analyze it. If you gave us an email, we'll send the written proposal there.",
+      "consultSuccess": "Thank you! Your request has been submitted. We'll confirm receipt within 1 business hour and analyze it. If you gave us an email, we send the written proposal there; otherwise the analysis is ready for when you contact us.",
       "audioNoBlob": "Please record audio first.",
       "audioDeleteFail": "Nothing to delete.",
       "micError": "Microphone access denied.",
@@ -609,7 +609,7 @@
         "eyebrow": "Your business, on solid ground",
         "heading": "Technology that keeps <em>your business</em> moving",
         "heroDescription": "Deploy what you built, take payments, keep your data and context, and move forward with real people responsible.",
-        "cta": "Send voice or text for a written proposal",
+        "cta": "Get a written proposal",
         "service1Title": "Tools That Work Together",
         "service1Desc": "Your systems share data, so nothing is typed twice. No more lost time",
         "service2Title": "Always Open",
@@ -623,7 +623,7 @@
         "service6Title": "Put It on Autopilot",
         "service6Desc": "The repetitive chores run themselves while your team does the thinking",
         "footerHeadline": "Deploy, charge, and own.<br>Real people stay responsible.",
-        "footerSubheadline": "Send a voice note or text. We analyze every request and send a written proposal by email when you provide one.",
+        "footerSubheadline": "Send a voice note or text and get a written proposal.",
         "qrLabel": "SCAN ME"
       }
     },

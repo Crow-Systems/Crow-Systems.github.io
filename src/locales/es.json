@@ -60,7 +60,7 @@
     "about": "Nosotros",
     "consulting": "Consultoría",
     "contact": "Contacto",
-    "getStarted": "Mandar audio o texto"
+    "getStarted": "Pedir propuesta"
   },
   "footer": {
     "copyright": "© 2026 Crow Systems. Despliegue, pagos y propiedad de lo que construyes.",
@@ -76,12 +76,12 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Escala, despliega y conserva lo que construyes",
-      "description": "Construir la app ya es lo sencillo. Manda un audio o un texto sobre lo que sigue y recibe una propuesta por escrito por correo cuando nos compartas uno, con personas reales responsables de que tu idea funcione.",
+      "description": "Construir la app ya es lo sencillo. Manda un audio o un texto sobre lo que sigue y recibe una propuesta por escrito, con personas reales responsables de que tu idea funcione.",
       "subtitle": "Lo que viene después de construir la app",
       "hero": {
         "title": "Construir es el inicio.<br />Nosotros lo ponemos a correr y crecer",
-        "description": "Hoy construir una app de nicho es rápido. El trabajo que sigue es desplegarla, cobrar, conservar tus datos y tu contexto, y contar con personas reales responsables mientras llevas tu idea a la práctica por etapas. Mándanos un audio o unas líneas: analizamos cada solicitud y enviamos una propuesta por escrito por correo cuando nos das uno.",
-        "startConsultation": "Mandar mi audio",
+        "description": "Hoy construir una app de nicho es rápido. El trabajo que sigue es desplegarla, cobrar, conservar tus datos y tu contexto, y contar con personas reales responsables mientras llevas tu idea a la práctica por etapas. Mándanos un audio o unas líneas y te preparamos una propuesta por escrito.",
+        "startConsultation": "Pedir propuesta",
         "exploreServices": "Ver qué hacemos"
       },
       "stats": {
@@ -115,7 +115,7 @@
           },
           {
             "title": "Analizamos y escribimos",
-            "desc": "Analizamos cada solicitud. Enviamos una propuesta por escrito por correo cuando nos compartes uno."
+            "desc": "Analizamos cada solicitud y preparamos una propuesta por escrito."
           },
           {
             "title": "Avanzamos por etapas",
@@ -125,14 +125,14 @@
       },
       "cta": {
         "title": "Tu siguiente paso, por escrito",
-        "description": "Manda un audio o un texto sobre lo que viene después de tu app. Analizamos cada solicitud y enviamos una propuesta por escrito por correo cuando nos compartes uno.",
-        "consultation": "Mandar mi audio",
+        "description": "Manda un audio o un texto sobre lo que viene después de tu app y recibe una propuesta por escrito.",
+        "consultation": "Pedir propuesta",
         "services": "Conocer al equipo"
       }
     },
     "services": {
       "title": "Servicios: despliega, cobra y crece después de construir - CROW SYSTEMS",
-      "description": "Manda un audio o un texto sobre lo que sigue después de construir tu app. Recibe una propuesta por escrito por correo cuando nos compartas uno, con personas reales responsables del trabajo.",
+      "description": "Manda un audio o un texto sobre lo que sigue después de construir tu app. Recibe una propuesta por escrito, con personas reales responsables del trabajo.",
       "hero": {
         "subtitle": "Desplegar · Cobrar · Ser dueño",
         "title": "Tu app ya está construida.<br />Ahora haz que trabaje para tu negocio",
@@ -147,7 +147,7 @@
           },
           {
             "title": "Análisis y propuesta por escrito",
-            "description": "Analizamos cada solicitud. Cuando nos compartes un correo, enviamos la propuesta por escrito ahí."
+            "description": "Analizamos cada solicitud y preparamos una propuesta por escrito."
           },
           {
             "title": "Trabajo por etapas con personas responsables",
@@ -157,8 +157,8 @@
       },
       "cta": {
         "title": "Cuéntanos qué viene<br />después de tu app",
-        "description": "Manda un audio o un texto. Analizamos cada solicitud y enviamos una propuesta por escrito por correo cuando nos compartes uno.",
-        "startConsultation": "Mandar audio o texto"
+        "description": "Manda un audio o un texto sobre lo que sigue y recibe una propuesta por escrito.",
+        "startConsultation": "Pedir propuesta"
       },
       "included": "Qué obtienes",
       "idealFor": "Para quién es",
@@ -215,7 +215,7 @@
       "whoWeAre": "Quiénes Somos",
       "heading": "Lo que viene después de construir tu app",
       "description1": "Crow Systems trabaja con negocios que ya tienen una idea o una app y necesitan que funcione en el mundo real. Construir una app de nicho se volvió rápido. El trabajo que permanece es desplegarla, organizar los cobros, conectarla con el resto del negocio y mantener los datos y el contexto en tus manos. Nos hacemos cargo con personas identificadas que se mantienen responsables.",
-      "description2": "Trabajamos por etapas claras, con una propuesta por escrito por correo cuando nos compartes uno. Analizamos cada solicitud y personas reales te acompañan mientras se pone en marcha cada parte. Conservas tu código, tus cuentas y tus registros, para que sigas construyendo sin empezar de cero.",
+      "description2": "Trabajamos por etapas claras, a partir de una propuesta por escrito. Analizamos cada solicitud y personas reales te acompañan mientras se pone en marcha cada parte. Conservas tu código, tus cuentas y tus registros, para que sigas construyendo sin empezar de cero.",
       "meetTheTeam": "Conoce al equipo",
       "meetTheTeamIntro": "Crow Systems es una empresa con Carlos Rabago como CEO y Christian Camacho como CTO. Conoce a las personas responsables del trabajo.",
       "founders": [
@@ -317,7 +317,7 @@
       "sat": "Sáb: 10:00 - 14:00 PDT (Solo bajo demanda)",
       "regionsText": "México, Estados Unidos y Canadá",
       "consultingHeading": "¿Listo para pasar a lo que sigue después de construir?",
-      "consultingLink": "Manda audio o texto para una propuesta por escrito →"
+      "consultingLink": "Pide una propuesta por escrito →"
     },
     "consulting": {
       "title": "Manda audio o texto, recibe una propuesta por escrito - CROW SYSTEMS",
@@ -332,7 +332,7 @@
       "submitAudio": "Enviar Audio",
       "uploading": "Subiendo...",
       "submitted": "✓ ¡Enviado!",
-      "audioSuccess": "✓ ¡Tu audio ha sido enviado! Confirmamos el recibo en 1 hora hábil y analizamos tu solicitud. Si nos diste un correo, enviamos la propuesta por escrito ahí.",
+      "audioSuccess": "✓ ¡Tu audio ha sido enviado! Confirmamos el recibo en 1 hora hábil y analizamos tu solicitud. Si compartiste un correo, enviamos la propuesta por escrito ahí; si no, el análisis queda listo para retomarlo cuando nos contactes.",
       "recordDeleteLabel": "Eliminar grabación",
       "recordStartLabel": "Iniciar grabación",
       "recordStopLabel": "Detener grabación",
@@ -424,7 +424,7 @@
       "marcusThorne": "Christian Camacho",
       "managingPartner": "CTO, Crow Systems",
       "quote": "Construir la app es solo el inicio. Nos quedamos contigo para desplegarla, organizar los cobros, conservar tus datos y tu contexto, y llevar las siguientes etapas contigo.",
-      "consultSuccess": "¡Gracias! Tu solicitud ha sido enviada. Confirmamos el recibo en 1 hora hábil y la analizamos. Si nos diste un correo, enviamos la propuesta por escrito ahí.",
+      "consultSuccess": "¡Gracias! Tu solicitud ha sido enviada. Confirmamos el recibo en 1 hora hábil y la analizamos. Si compartiste un correo, enviamos la propuesta por escrito ahí; si no, el análisis queda listo para retomarlo cuando nos contactes.",
       "audioNoBlob": "Por favor, graba audio primero."
     },
     "privacy": {
@@ -609,7 +609,7 @@
         "eyebrow": "Tu negocio, sobre terreno firme",
         "heading": "Tecnología que mantiene a <em>tu negocio</em> en marcha",
         "heroDescription": "Despliega lo que construiste, cobra, conserva tus datos y tu contexto, y avanza con personas reales responsables.",
-        "cta": "Manda audio o texto para una propuesta por escrito",
+        "cta": "Pide una propuesta por escrito",
         "service1Title": "Herramientas que trabajan juntas",
         "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces.",
         "service2Title": "Siempre Abierto",
@@ -623,7 +623,7 @@
         "service6Title": "Ponlo en Piloto Automático",
         "service6Desc": "Las tareas repetitivas corren solas mientras tu equipo piensa",
         "footerHeadline": "Despliega, cobra y conserva.<br>Personas reales responsables.",
-        "footerSubheadline": "Manda un audio o un texto. Analizamos cada solicitud y enviamos una propuesta por escrito por correo cuando nos compartes uno.",
+        "footerSubheadline": "Manda un audio o un texto y recibe una propuesta por escrito.",
         "qrLabel": "ESCANÉAME"
       }
     },
