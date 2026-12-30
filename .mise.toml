@@ -6,16 +6,125 @@ run = """set -a && . ./.env.prod && set +a && docker build \
   --build-arg UMAMI_RECORDER_WEBSITE_ID="$UMAMI_RECORDER_WEBSITE_ID" \
   ."""
 
-[tasks.deploy]
-run = """set -a && . ./.env.prod && set +a && docker compose up -d --build --force-recreate www www_cloudflare"""
+[ tasks.deploy ]
+description = "Publica imagen inmutable al registry y despliega por tag en el host (verify loop + rollback)"
+usage = '''
+flag "--tag <sha>" help="Tag inmutable a publicar y desplegar (default: SHA corto de HEAD)"
+'''
+run = '''
+set -eu
+. ./.env.deploy
+TAG="${usage_tag:-$(git rev-parse --short HEAD)}"
+mise run deploy:image --tag "$TAG"
+mise run deploy:remote --tag "$TAG"
+'''
+
+[ tasks."deploy:image" ]
+description = "Construye desde .env.prod del host y empuja <tag> + latest al registry"
+usage = '''
+flag "--tag <sha>" help="Tag inmutable (default: SHA corto de HEAD)"
+'''
+run = '''
+set -eu
+. ./.env.deploy
+: "${REGISTRY_HOST:?define REGISTRY_HOST en .env.deploy}"
+: "${DEPLOY_HOST:?define DEPLOY_HOST en .env.deploy}"
+: "${REGISTRY_IMAGE:=crowsys-www}"
+TAG="${usage_tag:-$(git rev-parse --short HEAD)}"
+ENV_PROD="$(mktemp)"
+trap 'rm -f "$ENV_PROD"' EXIT
+ssh -o BatchMode=yes "$DEPLOY_HOST" "cat \"${DEPLOY_DIR}/.env.prod\"" > "$ENV_PROD"
+set -a && . "$ENV_PROD" && set +a
+IMAGE="${REGISTRY_HOST}/${REGISTRY_IMAGE}"
+docker build \
+  --build-arg SITE_URL="$SITE_URL" \
+  --build-arg PUBLIC_UMAMI_BASE="$PUBLIC_UMAMI_BASE" \
+  --build-arg UMAMI_WEBSITE_ID="$UMAMI_WEBSITE_ID" \
+  --build-arg UMAMI_RECORDER_WEBSITE_ID="$UMAMI_RECORDER_WEBSITE_ID" \
+  -t "${IMAGE}:${TAG}" -t "${IMAGE}:latest" .
+docker push "${IMAGE}:${TAG}"
+docker push "${IMAGE}:latest"
+echo "PUBLISHED ${IMAGE}:${TAG} (latest)"
+'''
+
+[ tasks."deploy:remote" ]
+description = "Hace pull y flip del tag en el host sin checkout, corre gates y reporta rollback"
+usage = '''
+flag "--tag <sha>" help="Tag inmutable a desplegar o restaurar (default: latest)"
+flag "--prev <sha>" help="Tag anterior para rollback (default: tag actualmente activo)"
+'''
+run = '''
+set -eu
+. ./.env.deploy
+: "${REGISTRY_HOST:?define REGISTRY_HOST en .env.deploy}"
+: "${DEPLOY_HOST:?define DEPLOY_HOST en .env.deploy}"
+: "${DEPLOY_DIR:?define DEPLOY_DIR en .env.deploy}"
+: "${DEPLOY_SERVICE:=www}"
+: "${REGISTRY_IMAGE:=crowsys-www}"
+TAG="${usage_tag:-latest}"
+ENV_PROD="$(mktemp)"
+trap 'rm -f "$ENV_PROD"' EXIT
+ssh -o BatchMode=yes "$DEPLOY_HOST" "cat \"${DEPLOY_DIR}/.env.prod\"" > "$ENV_PROD"
+set -a && . "$ENV_PROD" && set +a
+IMAGE="${REGISTRY_HOST}/${REGISTRY_IMAGE}"
+PREV="${usage_prev:-$(ssh -o BatchMode=yes "$DEPLOY_HOST" \
+  "cd \"$DEPLOY_DIR\" && docker inspect \$(docker compose ps -q \"$DEPLOY_SERVICE\")" \
+  | python3 -c 'import json,sys; img=json.load(sys.stdin)[0]["Config"]["Image"]; print(img.rsplit(":",1)[-1] if ":" in img else "")' \
+  | tr -d '\r')}"
+PREV="${PREV:-latest}"
+
+ssh -o BatchMode=yes "$DEPLOY_HOST" \
+  "cd \"$DEPLOY_DIR\" && \
+   REGISTRY_HOST=\"$REGISTRY_HOST\" REGISTRY_IMAGE=\"$REGISTRY_IMAGE\" DEPLOY_TAG=\"$TAG\" \
+   docker compose pull \"$DEPLOY_SERVICE\" && \
+   REGISTRY_HOST=\"$REGISTRY_HOST\" REGISTRY_IMAGE=\"$REGISTRY_IMAGE\" DEPLOY_TAG=\"$TAG\" \
+   docker compose up -d --no-build --force-recreate \"$DEPLOY_SERVICE\""
+
+BASE="${PUBLIC_UMAMI_BASE:-/}"
+case "$BASE" in
+ "/"|"") ANALYTICS_PATH="/script.js" ;;
+ *) ANALYTICS_PATH="${BASE%/}/script.js" ;;
+esac
+CANONICAL="${SITE_URL%/}/"
+
+gate() {
+  name="$1"; shift
+  if "$@" >/dev/null 2>&1; then echo "PASS $name"; else echo "FAIL $name"; FAILED="$name"; return 1; fi
+}
+FAILED=""
+check_http() { code="$(curl -fsS --max-time 10 -o /dev/null -w '%{http_code}' "$1")"; [ "$code" = "200" ]; }
+check_canonical() { curl -fsS --max-time 10 "$SITE_URL" | grep -Fq "rel=\"canonical\" href=\"$CANONICAL\""; }
+check_compose_up() {
+  ssh -o BatchMode=yes "$DEPLOY_HOST" \
+    "cd \"$DEPLOY_DIR\" && docker compose ps --format json \"$DEPLOY_SERVICE\"" \
+    | python3 -c 'import json,sys; d=json.load(sys.stdin); d=d if isinstance(d,list) else [d]; sys.exit(0 if d and d[0]["State"]=="running" else 1)'
+}
+
+status=0
+gate "root 200" check_http "$SITE_URL" || status=1
+if [ "$status" -eq 0 ]; then
+  gate "canonical $CANONICAL" check_canonical || status=1
+  gate "robots.txt 200" check_http "${SITE_URL%/}/robots.txt" || status=1
+  gate "sitemap.xml 200" check_http "${SITE_URL%/}/sitemap.xml" || status=1
+  gate "analytics $ANALYTICS_PATH 200" check_http "${SITE_URL%/}${ANALYTICS_PATH}?v=${TAG}" || status=1
+  gate "compose service running" check_compose_up || status=1
+fi
+
+if [ "$status" -ne 0 ]; then
+  echo "VERIFY FAILED ($FAILED) on ${IMAGE}:${TAG}"
+  echo "ROLLBACK: mise run deploy:remote --tag '${PREV}'"
+  exit 1
+fi
+echo "VERIFY OK ${IMAGE}:${TAG}"
+'''
 
 # Playwright suite in both engines (chromium + firefox). The three happy-path
 # form tests need a live backend reachable by the CORS preflight; see
 # docs/how-to/run-tests.md.
-[tasks."test:e2e"]
+[ tasks."test:e2e" ]
 run = "bun run test:e2e"
 
 # Analytics-delivery differential against the deployed site, both engines:
 # zero CSP violations, meta/header hygiene, same-origin /umami ingest.
-[tasks."test:e2e:prod"]
+[ tasks."test:e2e:prod" ]
 run = """PLAYWRIGHT_BASE_URL=https://crowsystems.com.mx bunx playwright test e2e-tests/analytics-delivery.spec.ts"""
