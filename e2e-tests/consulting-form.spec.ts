@@ -115,6 +115,16 @@ test('audio mode submission reaches the backend, shows success and resets record
 test('audio mode submit without a recording shows the audio-required alert', async ({
   page,
 }) => {
+  let uploadRequests = 0;
+  await page.route('**/audio/upload', (route) => {
+    uploadRequests += 1;
+    void route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ success: true }),
+    });
+  });
+
   await page.goto('/consultoria/');
   await clearDrafts(page);
   await page.goto('/consultoria/');
@@ -127,4 +137,5 @@ test('audio mode submit without a recording shows the audio-required alert', asy
   await expect(page.locator('[role="alert"]')).toContainText(
     'Por favor, graba audio primero.',
   );
+  expect(uploadRequests).toBe(0);
 });
