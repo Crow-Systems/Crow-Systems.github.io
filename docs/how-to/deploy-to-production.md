@@ -2,56 +2,73 @@
 
 ## Goal
 
-Publish the site to `https://crowsystems.com.mx`. Builds are static, served by
-Caddy inside Docker behind a Cloudflare Tunnel (see the
+Publish the site to `https://crowsystems.com.mx`. Builds are static and baked
+into a Docker image served by Caddy behind a Cloudflare Tunnel (see the
 [architecture explanation](../explanation/site-hosting-architecture.md)).
+
+The image is built on the local workstation, pushed to a private registry,
+and pulled on the production host by tag — **no checkout or build on the
+deploy host**.
 
 ## Prerequisites
 
-- The `Crow-Systems/Crow-Systems.github.io` repo checked out.
-
-  > Note: this is the org's special-name repo and hosts the GitHub Pages
-  > **redirect bridge** (301-equivalent redirects to `.com.mx`). The site
-  > itself is not served from Pages — deployment below targets the
-  > caddy/Cloudflare stack.
-- `mise` available, Docker available, and the Cloudflare tunnel reachable.
-- `.env.prod` with `SITE_URL=https://crowsystems.com.mx` and the traffic/analytics
-  variables it documents (`.env.example` is the template).
+- Local checkout of this repo with `mise`, Docker, and SSH access to the deploy host.
+- `.env.deploy` in the repo root (gitignored; template keys in `.env.example`):
+  `REGISTRY_HOST`, `REGISTRY_IMAGE`, `DEPLOY_HOST`, `DEPLOY_DIR`, `DEPLOY_SERVICE`.
+  Docker auth for `REGISTRY_HOST` must be configured locally and on the deploy host.
+- On the deploy host: `docker-compose.yml` using
+  `image: ${REGISTRY_HOST}/${REGISTRY_IMAGE:-crowsys-www}:${DEPLOY_TAG:-latest}`,
+  plus `.env.prod`, `.env` (with `REGISTRY_HOST` and `REGISTRY_IMAGE` for compose
+  interpolation), `.cloudflare/`, and the existing `www` network. Tunnel and
+  credentials are never touched by a deploy.
+- `.env.prod` on the deploy host is the **single source of truth** for both build
+  args (`SITE_URL`, `PUBLIC_UMAMI_BASE`, `UMAMI_WEBSITE_ID`,
+  `UMAMI_RECORDER_WEBSITE_ID`) and runtime environment. `deploy:image` fetches it
+  over SSH into a temporary file that is removed on exit.
 
 ## Steps
 
-1. **Build and deploy**:
+1. **Build, push, flip and verify** from the local checkout:
    ```bash
-   mise run deploy
+   mise run deploy                    # tag defaults to short HEAD SHA
+   mise run deploy --tag <sha>        # explicit immutable tag
    ```
-   This sources `.env.prod`, builds the Docker image (`SITE_URL` becomes every
-   canonical/hreflang/sitemap URL), and runs `docker compose up -d --build`.
+   This runs `deploy:image` (build + push `<tag>` and `latest`) followed by
+   `deploy:remote` (SSH pull + recreate only `DEPLOY_SERVICE` + verification).
 
-2. **Verify the build output** before relying on it:
+2. **Verify loop**: every `deploy:remote` checks, with a 10s timeout each:
+   - `SITE_URL` returns 200 and declares `rel="canonical" href="<SITE_URL>/"`;
+   - `robots.txt` and `sitemap.xml` return 200;
+   - analytics script derived from `PUBLIC_UMAMI_BASE` (`/script.js` when empty
+     or `/`, `<base>/script.js` for a path prefix) returns 200 using a tag
+     cache-buster to bypass edge cache;
+   - `docker compose ps` reports the service as `running`.
+
+   Every gate prints `PASS` or `FAIL`. A failing gate exits non-zero, names the
+   failing check, and prints the exact rollback command:
    ```bash
-   bun run build          # same output, local
+   mise run deploy:remote --tag <previous-tag>
+   ```
+   Re-run the cycle after any fix; each iteration records the deployed tag and
+   gate results so the next session starts from observed state.
+
+3. **Individual phases** (useful when diagnosing a failed gate):
+   ```bash
+   mise run deploy:image --tag <sha>   # publish only
+   mise run deploy:remote --tag <sha>  # flip + verify only
+   ```
+
+4. **Verify the sitemap** if canonical-affecting config changed (`SITE_URL`, routes):
+   ```bash
    cut -d'>' -f2 dist/sitemap.xml | grep -o 'https://[^<]*' | head
    ```
-   Every URL must be `https://crowsystems.com.mx/...`. If `.env.prod` isn't
-   sourced, build output falls back to the `https://crowsystems.com.mx` default
-   in `astro.config.ts`.
-
-3. **Verify the live site**:
-   ```bash
-   curl -s https://crowsystems.com.mx/robots.txt          # 200, Sitemap line present
-   curl -s -o /dev/null -w "%{http_code}\n" https://crowsystems.com.mx/sitemap.xml   # 200
-   curl -s https://crowsystems.com.mx/ | grep -o 'rel="canonical" href="[^"]*"'
-   # → rel="canonical" href="https://crowsystems.com.mx/"
-   ```
+   Every URL must match the configured `SITE_URL`.
 
 ## After deploying
 
-- If you changed canonical-affecting config (`SITE_URL`, routes): submit the
-  sitemap in Google Search Console and use URL Inspection → *Request indexing*
-  on the homepage. Expect days-to-weeks for a young domain.
-- Keep the redirect bridge ([`scripts/generate-redirects.mjs`](../../scripts/generate-redirects.mjs))
-  up to date with the route list in `dist/sitemap.xml` — the old host's
-  authority transfers to `.com.mx` through it. Re-publishing it is
-  `git push` to `main` (workflow in `.github/workflows/deploy.yml`).
-- Never point GitHub Pages at the real site build: the bridge must stay
+- If you changed canonical-affecting config, submit the sitemap in Google Search
+  Console and use URL Inspection → *Request indexing* on the homepage.
+- Keep the redirect bridge (`scripts/generate-redirects.mjs`) up to date with the
+  route list in `dist/sitemap.xml` — re-publishing it is `git push` to `main`.
+- Never point GitHub Pages at the real site build; the bridge must stay
   redirect-only, or the duplicate-host conflict returns.
