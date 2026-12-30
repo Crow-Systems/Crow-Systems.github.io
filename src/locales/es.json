@@ -60,7 +60,7 @@
     "about": "Nosotros",
     "consulting": "Consultoría",
     "contact": "Contacto",
-    "getStarted": "Pedir propuesta"
+    "getStarted": "Empezar"
   },
   "footer": {
     "copyright": "© 2026 Crow Systems. Despliegue, pagos y propiedad de lo que construyes.",
@@ -76,12 +76,12 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Escala, despliega y conserva lo que construyes",
-      "description": "Construir la app ya es lo sencillo. Manda un audio o un texto sobre lo que sigue y recibe una propuesta por escrito, con personas reales responsables de que tu idea funcione.",
+      "description": "Construir la app ya es lo sencillo. Lo que sigue es hacer que funcione, crezca y siga siendo tuya, con personas reales responsables de cada paso.",
       "subtitle": "Lo que viene después de construir la app",
       "hero": {
         "title": "Construir es el inicio.<br />Nosotros lo ponemos a correr y crecer",
-        "description": "Hoy construir una app de nicho es rápido. El trabajo que sigue es desplegarla, cobrar, conservar tus datos y tu contexto, y contar con personas reales responsables mientras llevas tu idea a la práctica por etapas. Mándanos un audio o unas líneas y te preparamos una propuesta por escrito.",
-        "startConsultation": "Pedir propuesta",
+        "description": "Hoy construir una app de nicho es rápido. El trabajo que sigue es desplegarla, cobrar, conservar tus datos y tu contexto, y contar con personas reales responsables mientras llevas tu idea a la práctica por etapas.",
+        "startConsultation": "Empezar",
         "exploreServices": "Ver qué hacemos"
       },
       "stats": {
@@ -107,58 +107,58 @@
         }
       },
       "howItWorks": {
-        "title": "Cómo trabajamos",
+        "title": "Lo que sigue",
         "steps": [
           {
-            "title": "Mandas audio o texto",
-            "desc": "Cuéntanos qué construiste y qué necesitas que funcione después."
+            "title": "En producción",
+            "desc": "Tu app en línea, con monitoreo y respaldos en su lugar."
           },
           {
-            "title": "Analizamos y escribimos",
-            "desc": "Analizamos cada solicitud y preparamos una propuesta por escrito."
+            "title": "Bajo tu control",
+            "desc": "Tu código, tus cuentas y tu contexto siguen siendo tuyos."
           },
           {
-            "title": "Avanzamos por etapas",
-            "desc": "Personas reales se hacen responsables del despliegue, los cobros y el crecimiento."
+            "title": "Con personas responsables",
+            "desc": "Alguien identificado se queda al pendiente de cada etapa."
           }
         ]
       },
       "cta": {
         "title": "Tu siguiente paso, por escrito",
-        "description": "Manda un audio o un texto sobre lo que viene después de tu app y recibe una propuesta por escrito.",
-        "consultation": "Pedir propuesta",
+        "description": "Tu app ya está. Aquí empieza lo que la mantiene en marcha, la hace crecer y la deja en tus manos.",
+        "consultation": "Empezar",
         "services": "Conocer al equipo"
       }
     },
     "services": {
       "title": "Servicios: despliega, cobra y crece después de construir - CROW SYSTEMS",
-      "description": "Manda un audio o un texto sobre lo que sigue después de construir tu app. Recibe una propuesta por escrito, con personas reales responsables del trabajo.",
+      "description": "Después de construir tu app viene lo que la sostiene: despliegue, pagos, contexto propio y personas reales responsables del trabajo.",
       "hero": {
         "subtitle": "Desplegar · Cobrar · Ser dueño",
         "title": "Tu app ya está construida.<br />Ahora haz que trabaje para tu negocio",
         "description": "Nos encargamos de lo que viene: despliegue, pagos, conexiones con el resto de tus herramientas, propiedad de tus datos y tu contexto, y personas reales responsables mientras llevas tu idea a la práctica por etapas. Palabras sencillas, para que siempre sepas qué tienes y qué sigue."
       },
       "process": {
-        "title": "Del audio o texto a pasos que funcionan",
+        "title": "Lo que hace falta después",
         "steps": [
           {
-            "title": "Mandas audio o texto",
-            "description": "Cuéntanos qué construiste y qué necesitas que funcione después. Confirmamos el recibo en una hora hábil."
+            "title": "Que siga en línea",
+            "description": "Despliegue, monitoreo y respaldos que trabajan sin que los toques."
           },
           {
-            "title": "Análisis y propuesta por escrito",
-            "description": "Analizamos cada solicitud y preparamos una propuesta por escrito."
+            "title": "Que sea tuyo",
+            "description": "Tus datos, tu contexto y tus cuentas bajo tu control mientras creces."
           },
           {
-            "title": "Trabajo por etapas con personas responsables",
-            "description": "Avanzamos juntos en despliegue, pagos y crecimiento, con personas reales responsables de cada paso."
+            "title": "Que alguien responda",
+            "description": "Personas identificadas se hacen cargo de cada etapa contigo."
           }
         ]
       },
       "cta": {
         "title": "Cuéntanos qué viene<br />después de tu app",
-        "description": "Manda un audio o un texto sobre lo que sigue y recibe una propuesta por escrito.",
-        "startConsultation": "Pedir propuesta"
+        "description": "Despliegue, pagos y propiedad de lo que construiste, con personas reales al pendiente.",
+        "startConsultation": "Empezar"
       },
       "included": "Qué obtienes",
       "idealFor": "Para quién es",
@@ -215,21 +215,20 @@
       "whoWeAre": "Quiénes Somos",
       "heading": "Lo que viene después de construir tu app",
       "description1": "Crow Systems trabaja con negocios que ya tienen una idea o una app y necesitan que funcione en el mundo real. Construir una app de nicho se volvió rápido. El trabajo que permanece es desplegarla, organizar los cobros, conectarla con el resto del negocio y mantener los datos y el contexto en tus manos. Nos hacemos cargo con personas identificadas que se mantienen responsables.",
-      "description2": "Trabajamos por etapas claras, a partir de una propuesta por escrito. Analizamos cada solicitud y personas reales te acompañan mientras se pone en marcha cada parte. Conservas tu código, tus cuentas y tus registros, para que sigas construyendo sin empezar de cero.",
+      "description2": "Trabajamos por etapas claras, con personas reales que te acompañan mientras se pone en marcha cada parte. Conservas tu código, tus cuentas y tus registros, para que sigas construyendo sin empezar de cero.",
       "meetTheTeam": "Conoce al equipo",
-      "meetTheTeamIntro": "Conoce a las personas responsables del trabajo.",
       "founders": [
         {
           "name": "Carlos Rabago",
           "title": "CEO · Crow Systems",
-          "role": "Dirige la empresa y responde por que lo que construyes siga funcionando y creciendo.",
+          "role": "Se ocupa de que la empresa cumpla lo que acuerda y de que cada cliente tenga un interlocutor claro.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "CTO · Crow Systems",
-          "role": "Define la dirección técnica para que tu app escale, cobre y siga siendo tuya.",
+          "role": "Marca la arquitectura y las decisiones técnicas, y acompaña al equipo mientras la solución crece.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -317,14 +316,14 @@
       "sat": "Sáb: 10:00 - 14:00 PDT (Solo bajo demanda)",
       "regionsText": "México, Estados Unidos y Canadá",
       "consultingHeading": "¿Listo para pasar a lo que sigue después de construir?",
-      "consultingLink": "Pide una propuesta por escrito →"
+      "consultingLink": "Cuéntanos qué sigue →"
     },
     "consulting": {
-      "title": "Manda audio o texto, recibe una propuesta por escrito - CROW SYSTEMS",
-      "description": "Analizamos cada solicitud. Recibe una propuesta por escrito por correo cuando nos compartas uno, para el trabajo que sigue después de construir tu app.",
-      "portal": "Tu siguiente paso, por escrito",
-      "heading": "Cuéntanos qué sigue.<br />Recibe una propuesta por escrito.",
-      "description2": "Graba un audio o escribe unas líneas sobre lo que tu app necesita para escalar, desplegarse, cobrar o ser tuya. Analizamos cada solicitud. Cuando nos compartes un correo, enviamos la propuesta por escrito ahí, y personas reales se hacen responsables mientras el trabajo avanza por etapas. Sin correo, el análisis también se hace y puede retomarse cuando nos contactes o cuando liguemos la solicitud a un futuro cliente.",
+      "title": "Lo que sigue después de construir tu app - CROW SYSTEMS",
+      "description": "Despliegue, pagos, contexto propio y personas reales responsables de que tu app siga funcionando y creciendo.",
+      "portal": "Por escrito",
+      "heading": "Cuéntanos qué sigue.<br />Nosotros lo ponemos en marcha.",
+      "description2": "Cada solicitud se analiza y una persona real te responde por correo cuando nos dejas uno. El trabajo avanza por etapas, a tu ritmo y con tu código y tus datos en tus manos.",
       "audioSubmission": "Grabar un Audio",
       "additionalContext": "¿Algo más? ",
       "additionalContextOptional": "(Opcional)",
@@ -609,7 +608,7 @@
         "eyebrow": "Tu negocio, sobre terreno firme",
         "heading": "Tecnología que mantiene a <em>tu negocio</em> en marcha",
         "heroDescription": "Despliega lo que construiste, cobra, conserva tus datos y tu contexto, y avanza con personas reales responsables.",
-        "cta": "Pide una propuesta por escrito",
+        "cta": "Cuéntanos qué sigue",
         "service1Title": "Herramientas que trabajan juntas",
         "service1Desc": "Tus sistemas comparten datos, para que no captures lo mismo dos veces.",
         "service2Title": "Siempre Abierto",
@@ -623,7 +622,7 @@
         "service6Title": "Ponlo en Piloto Automático",
         "service6Desc": "Las tareas repetitivas corren solas mientras tu equipo piensa",
         "footerHeadline": "Despliega, cobra y conserva.<br>Personas reales responsables.",
-        "footerSubheadline": "Manda un audio o un texto y recibe una propuesta por escrito.",
+        "footerSubheadline": "Lo que construiste, corriendo, cobrando y en tus manos.",
         "qrLabel": "ESCANÉAME"
       }
     },

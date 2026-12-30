@@ -60,7 +60,7 @@
     "about": "About",
     "consulting": "Consulting",
     "contact": "Contact",
-    "getStarted": "Get a proposal"
+    "getStarted": "Start here"
   },
   "footer": {
     "copyright": "© 2026 Crow Systems. Deployment, payments, and long-term ownership for what you build.",
@@ -76,12 +76,12 @@
   "pages": {
     "index": {
       "title": "CROW SYSTEMS - Scale, deploy, and own what you build",
-      "description": "Building the app is the easy part. Send a voice note or text about what comes next and get a written proposal, with real people responsible for getting your idea running.",
+      "description": "Building the app is the easy part. What follows is making it run, grow, and stay yours, with real people responsible for each step.",
       "subtitle": "What comes after the app is built",
       "hero": {
         "title": "Built is the start.<br />We make it run and grow",
-        "description": "Building a niche app is quick these days. The work that follows is getting it deployed, taking payments, keeping your data and context yours, and having real people stay responsible while you put your idea into practice step by step. Send us a voice note or a few lines and we will prepare a written proposal for you.",
-        "startConsultation": "Get a proposal",
+        "description": "Building a niche app is quick these days. The work that follows is getting it deployed, taking payments, keeping your data and context yours, and having real people stay responsible while you put your idea into practice step by step.",
+        "startConsultation": "Start here",
         "exploreServices": "See what we do"
       },
       "stats": {
@@ -107,58 +107,58 @@
         }
       },
       "howItWorks": {
-        "title": "How we work",
+        "title": "What follows",
         "steps": [
           {
-            "title": "Send voice or text",
-            "desc": "Tell us what you built and what needs to work next."
+            "title": "In production",
+            "desc": "Your app live, with monitoring and backups in place."
           },
           {
-            "title": "We analyze and write",
-            "desc": "We analyze every request and prepare a written proposal."
+            "title": "In your hands",
+            "desc": "Your code, your accounts, and your context stay yours."
           },
           {
-            "title": "We move in steps",
-            "desc": "Real people stay responsible as deployment, payments, and growth are put in place."
+            "title": "With people responsible",
+            "desc": "A named person stays with each step."
           }
         ]
       },
       "cta": {
         "title": "Get your next step in writing",
-        "description": "Send a voice note or text about what comes after your app and get a written proposal.",
-        "consultation": "Get a proposal",
+        "description": "Your app is built. Here is what keeps it running, helps it grow, and keeps it in your hands.",
+        "consultation": "Start here",
         "services": "Meet the team"
       }
     },
     "services": {
       "title": "Services: deploy, charge, and grow after the build - CROW SYSTEMS",
-      "description": "Send a voice note or text about what comes after building your app. Get a written proposal, with real people responsible for the work.",
+      "description": "After building your app comes what sustains it: deployment, payments, your own context, and real people responsible for the work.",
       "hero": {
         "subtitle": "Deploy · Charge · Own",
         "title": "Your app is built.<br />Now make it work for your business",
         "description": "We handle what follows: deployment, payments, connections to the rest of your tools, owning your data and context, and real people staying responsible as you put your idea into practice in steps. Plain words, so you always know what you have and what comes next."
       },
       "process": {
-        "title": "From voice or text to working steps",
+        "title": "What your app needs next",
         "steps": [
           {
-            "title": "Send voice or text",
-            "description": "Tell us what you built and what needs to work next. We confirm receipt within one business hour."
+            "title": "Stay online",
+            "description": "Deployment, monitoring, and backups that run without you touching them."
           },
           {
-            "title": "Analysis and a written proposal",
-            "description": "We analyze every request and prepare a written proposal."
+            "title": "Stay yours",
+            "description": "Your data, your context, and your accounts under your control as you grow."
           },
           {
-            "title": "Work in steps, with people responsible",
-            "description": "We move through deployment, payments, and growth together, with real people staying responsible for each step."
+            "title": "Have someone answer",
+            "description": "Named people take responsibility for each step with you."
           }
         ]
       },
       "cta": {
         "title": "Tell us what comes<br />after your app",
-        "description": "Send a voice note or text about what comes next and get a written proposal.",
-        "startConsultation": "Get a proposal"
+        "description": "Deployment, payments, and ownership of what you built, with real people looking after it.",
+        "startConsultation": "Start here"
       },
       "included": "What you get",
       "idealFor": "Who it fits",
@@ -215,21 +215,20 @@
       "whoWeAre": "Who We Are",
       "heading": "What happens after your app is built",
       "description1": "Crow Systems works with businesses that already have an idea or an app and need it to work in the real world. Building the niche app has become quick. The lasting work is deploying it, setting up payments, connecting it to the rest of the business, and keeping the data and context in your hands. We take that on with named people who stay responsible.",
-      "description2": "We work in clear steps, starting from a written proposal. Every request is analyzed, and real people stay with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
+      "description2": "We work in clear steps, with real people staying with you while each part is put in place. You keep your code, your accounts, and your records, so you can keep building without starting over.",
       "meetTheTeam": "Meet the team",
-      "meetTheTeamIntro": "Meet the people responsible for the work.",
       "founders": [
         {
           "name": "Carlos Rabago",
           "title": "CEO · Crow Systems",
-          "role": "Leads the company and stands behind what you build working and growing.",
+          "role": "Sees that the company delivers what it agrees to and that every client has a clear point of contact.",
           "photo": "/carlos-cardona-lg.webp",
           "linkedin": "https://www.linkedin.com/in/carlos-rabago-0a62b6184/"
         },
         {
           "name": "Christian Camacho",
           "title": "CTO · Crow Systems",
-          "role": "Sets the technical direction so your app scales, charges, and stays yours.",
+          "role": "Sets the architecture and technical decisions, and stays with the team as the solution grows.",
           "photo": "/christian-camacho-lg.webp",
           "linkedin": "https://www.linkedin.com/in/chriscadev/"
         }
@@ -317,14 +316,14 @@
       "sat": "Sat: 10:00 - 14:00 PDT (On-call only)",
       "regionsText": "México, United States & Canada",
       "consultingHeading": "Ready to move past the build?",
-      "consultingLink": "Get a written proposal →"
+      "consultingLink": "Tell us what comes next →"
     },
     "consulting": {
-      "title": "Send voice or text, get a written proposal - CROW SYSTEMS",
-      "description": "Every request is analyzed. Get a written proposal by email when you provide one, for the work that comes after building your app.",
-      "portal": "Your next step, in writing",
-      "heading": "Tell us what comes next.<br />Get a proposal in writing.",
-      "description2": "Record a voice note or write a few lines about what your app needs to scale, deploy, charge, or belong to you. We analyze every request. When you provide an email, we send the written proposal there, and real people stay responsible as the work moves forward in steps. Without an email, the analysis still happens and can be picked up when you contact us later.",
+      "title": "What comes after building your app - CROW SYSTEMS",
+      "description": "Deployment, payments, your own context, and real people responsible for keeping your app running and growing.",
+      "portal": "In writing",
+      "heading": "Tell us what comes next.<br />We put it in motion.",
+      "description2": "Every request is analyzed, and a real person replies by email when you leave one. The work moves forward in steps, at your pace, with your code and your data in your hands.",
       "audioSubmission": "Record a Voice Note",
       "additionalContext": "Anything Else? ",
       "additionalContextOptional": "(Optional)",
@@ -609,7 +608,7 @@
         "eyebrow": "Your business, on solid ground",
         "heading": "Technology that keeps <em>your business</em> moving",
         "heroDescription": "Deploy what you built, take payments, keep your data and context, and move forward with real people responsible.",
-        "cta": "Get a written proposal",
+        "cta": "Tell us what comes next",
         "service1Title": "Tools That Work Together",
         "service1Desc": "Your systems share data, so nothing is typed twice. No more lost time",
         "service2Title": "Always Open",
@@ -623,7 +622,7 @@
         "service6Title": "Put It on Autopilot",
         "service6Desc": "The repetitive chores run themselves while your team does the thinking",
         "footerHeadline": "Deploy, charge, and own.<br>Real people stay responsible.",
-        "footerSubheadline": "Send a voice note or text and get a written proposal.",
+        "footerSubheadline": "What you built, running, charging, and in your hands.",
         "qrLabel": "SCAN ME"
       }
     },
