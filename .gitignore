@@ -14,6 +14,7 @@ build/
 .env.*.local
 .env.production
 .env.prod
+.env.deploy
 .env.development
 .env.dev
 
