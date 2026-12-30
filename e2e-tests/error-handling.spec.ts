@@ -28,8 +28,7 @@ async function contactError(page: Parameters<typeof test>[0]['page'], errorType:
     );
   }
   await page.goto('/contacto/');
-  // React hydrates lazily; Astro stamps client-render-time only after hydration.
-  // Wait for it so the onSubmit handler is bound before we click.
+  // Wait for the island's client module to hydrate so onSubmit is bound before we click.
   await waitForHydration(page);
   await page.fill('#cnt-name', 'E2E Error');
   await page.fill('#cnt-email', 'e2e@example.com');
