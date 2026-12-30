@@ -190,12 +190,7 @@ const services = serviceKeys.map((key) => data.services[key]);
           const desc = data.pages.services.process.steps[i]?.description;
           return (
             <div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/30 text-center hover:border-primary/50 transition-all hover:shadow-md">
-              <div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6">
-                <span class="font-heading text-xl font-bold text-primary">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <h4 class="font-heading text-lg font-bold text-on-surface mb-3">
+              <h4 class="font-heading text-lg font-bold text-primary-dark mb-3">
                 {title}
               </h4>
               <p class="text-on-surface-variant text-sm font-body leading-relaxed">
